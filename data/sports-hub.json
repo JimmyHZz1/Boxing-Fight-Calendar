@@ -4008,7 +4008,17 @@
             {
               "rank": 11,
               "name": "Jan Błachowicz",
-              "image_url": null
+              "image_url": "./assets/images/ufc/jan-bachowicz.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Jan_B%C5%82achowicz_MMA.jpg",
+              "image_credit": "Wikimedia Commons · Betsson Polska · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Jan Błachowicz",
+              "image_verified_at": "2026-11-28T23:53:34Z",
+              "image_local_path": "assets/images/ufc/jan-bachowicz.jpg"
             },
             {
               "rank": 12,
@@ -5432,58 +5442,63 @@
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
     "attempted": 4,
-    "found": 127,
-    "missing": 868,
-    "rejected": 0,
+    "found": 128,
+    "missing": 867,
+    "rejected": 1,
     "by_sport": {
       "ufc": {
         "attempted": 4,
-        "found": 0,
-        "missing": 4,
+        "found": 1,
+        "missing": 3,
         "rejected": 0
       }
     },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
     "search_details": [
       {
-        "name": "Bogdan Guskov",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Azamat Murzakanov",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Robert Whittaker",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Jan Błachowicz",
-        "queries": 1,
+        "queries": 3,
+        "candidate_files": 4,
+        "accepted": 3,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Abdul Rakhman Yakhyaev",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Alonzo Menifield",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Reinier de Ridder",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-11-28T18:05:30Z",
-    "library_entries": 122,
-    "newly_found": 0,
-    "cumulative_attempted": 455,
-    "cumulative_found": 122,
-    "cumulative_missing": 333,
-    "cumulative_rejected": 375,
-    "batch_number": 82,
-    "last_batch_at": "2026-11-28T18:05:30Z",
-    "last_successful_batch_at": "2026-11-28T18:05:30Z",
-    "last_rate_limited_at": "2026-11-28T18:05:30Z",
+    "checked_at": "2026-11-28T23:53:34Z",
+    "library_entries": 123,
+    "newly_found": 1,
+    "cumulative_attempted": 459,
+    "cumulative_found": 123,
+    "cumulative_missing": 336,
+    "cumulative_rejected": 376,
+    "batch_number": 83,
+    "last_batch_at": "2026-11-28T23:53:34Z",
+    "last_successful_batch_at": "2026-11-28T23:53:34Z",
+    "last_rate_limited_at": "2026-11-28T23:53:34Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 601,
@@ -5507,8 +5522,8 @@
       },
       "ufc": {
         "total": 206,
-        "with_image": 33,
-        "missing": 173
+        "with_image": 34,
+        "missing": 172
       },
       "speedway GP riders": {
         "total": 21,
