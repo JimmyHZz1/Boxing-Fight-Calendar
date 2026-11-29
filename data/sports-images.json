@@ -1826,9 +1826,39 @@
       "image_match_method": "category:Category:Max Holloway",
       "image_verified_at": "2026-11-29T15:49:08Z",
       "image_local_path": "assets/images/ufc/max-holloway.jpg"
+    },
+    "paddy pimblett": {
+      "name": "Paddy Pimblett",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/paddy-pimblett.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_(cropped).jpg",
+      "image_credit": "Wikimedia Commons · James English · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Paddy Pimblett",
+      "image_verified_at": "2026-11-29T22:34:20Z",
+      "image_local_path": "assets/images/ufc/paddy-pimblett.jpg"
+    },
+    "benoit saint denis": {
+      "name": "Benoît Saint Denis",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/benoit-saint-denis.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bandages_Benoit_SAINT_DENIS.jpg",
+      "image_credit": "Wikimedia Commons · Gowdu59 · CC0",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Benoît Saint Denis",
+      "image_verified_at": "2026-11-29T22:34:20Z",
+      "image_local_path": "assets/images/ufc/benoit-saint-denis.jpg"
     }
   },
-  "updated_at": "2026-11-29T15:49:08Z",
+  "updated_at": "2026-11-29T22:34:20Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -1985,9 +2015,9 @@
     "arman tsarukyan": "2026-11-29T15:49:08Z",
     "charles oliveira": "2026-11-29T15:49:08Z",
     "max holloway": "2026-11-29T15:49:08Z",
-    "paddy pimblett": "2026-11-11T14:44:21Z",
-    "benoit saint denis": "2026-11-11T14:44:21Z",
-    "quillan salkilld": "2026-11-11T14:44:21Z",
+    "paddy pimblett": "2026-11-29T22:34:20Z",
+    "benoit saint denis": "2026-11-29T22:34:20Z",
+    "quillan salkilld": "2026-11-29T22:34:20Z",
     "mauricio ruffy": "2026-11-11T14:44:21Z",
     "salahdine parnasse": "2026-11-11T14:44:21Z",
     "mateusz gamrot": "2026-11-11T15:17:19Z",
@@ -2218,24 +2248,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 85,
+    "batch_number": 86,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 467,
-    "cumulative_found": 128,
-    "cumulative_missing": 339,
-    "cumulative_rejected": 408,
-    "last_batch_at": "2026-11-29T15:49:08Z",
-    "last_successful_batch_at": "2026-11-29T15:49:08Z",
-    "last_rate_limited_at": "2026-11-29T15:49:08Z",
+    "cumulative_attempted": 471,
+    "cumulative_found": 130,
+    "cumulative_missing": 341,
+    "cumulative_rejected": 420,
+    "last_batch_at": "2026-11-29T22:34:20Z",
+    "last_successful_batch_at": "2026-11-29T22:34:20Z",
+    "last_rate_limited_at": "2026-11-29T22:34:20Z",
     "history": [
-      {
-        "batch": 56,
-        "at": "2026-11-20T01:06:03Z",
-        "attempted": 4,
-        "found": 1,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 57,
         "at": "2026-11-20T08:58:01Z",
@@ -2466,6 +2488,14 @@
         "attempted": 4,
         "found": 3,
         "missing": 1,
+        "rate_limited": true
+      },
+      {
+        "batch": 86,
+        "at": "2026-11-29T22:34:20Z",
+        "attempted": 4,
+        "found": 2,
+        "missing": 2,
         "rate_limited": true
       }
     ],

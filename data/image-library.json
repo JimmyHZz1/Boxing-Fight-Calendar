@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T15:49:08Z",
+  "updated_at": "2026-11-29T22:34:20Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1344,6 +1344,28 @@
       "creator": "Wikimedia Commons · Cpl. Samantha Sanchez · Public domain",
       "attribution": "Wikimedia Commons · Cpl. Samantha Sanchez · Public domain",
       "verified_at": "2026-11-29T15:49:08Z",
+      "sport": "ufc"
+    },
+    "paddy pimblett": {
+      "name": "Paddy Pimblett",
+      "path": "assets/images/ufc/paddy-pimblett.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_(cropped).jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · James English · CC BY 3.0",
+      "attribution": "Wikimedia Commons · James English · CC BY 3.0",
+      "verified_at": "2026-11-29T22:34:20Z",
+      "sport": "ufc"
+    },
+    "benoit saint denis": {
+      "name": "Benoît Saint Denis",
+      "path": "assets/images/ufc/benoit-saint-denis.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bandages_Benoit_SAINT_DENIS.jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "creator": "Wikimedia Commons · Gowdu59 · CC0",
+      "attribution": "Wikimedia Commons · Gowdu59 · CC0",
+      "verified_at": "2026-11-29T22:34:20Z",
       "sport": "ufc"
     }
   },

@@ -4124,12 +4124,32 @@
             {
               "rank": 5,
               "name": "Paddy Pimblett",
-              "image_url": null
+              "image_url": "./assets/images/ufc/paddy-pimblett.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · James English · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Paddy Pimblett",
+              "image_verified_at": "2026-11-29T22:34:20Z",
+              "image_local_path": "assets/images/ufc/paddy-pimblett.jpg"
             },
             {
               "rank": 6,
               "name": "Benoît Saint Denis",
-              "image_url": null
+              "image_url": "./assets/images/ufc/benoit-saint-denis.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Bandages_Benoit_SAINT_DENIS.jpg",
+              "image_credit": "Wikimedia Commons · Gowdu59 · CC0",
+              "image_license": "CC0",
+              "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Benoît Saint Denis",
+              "image_verified_at": "2026-11-29T22:34:20Z",
+              "image_local_path": "assets/images/ufc/benoit-saint-denis.jpg"
             },
             {
               "rank": 7,
@@ -5492,45 +5512,43 @@
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
     "attempted": 4,
-    "found": 122,
-    "missing": 823,
-    "rejected": 8,
+    "found": 124,
+    "missing": 821,
+    "rejected": 12,
     "by_sport": {
       "ufc": {
         "attempted": 4,
-        "found": 3,
-        "missing": 1,
+        "found": 2,
+        "missing": 2,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Arman Tsarukyan",
+        "name": "Paddy Pimblett",
         "queries": 3,
         "candidate_files": 2,
         "accepted": 2,
         "rejections": {}
       },
       {
-        "name": "Charles Oliveira",
+        "name": "Benoît Saint Denis",
         "queries": 3,
-        "candidate_files": 22,
+        "candidate_files": 30,
         "accepted": 18,
         "rejections": {
-          "exact_name_pair_not_matched": 4
+          "exact_name_pair_not_matched": 12
         }
       },
       {
-        "name": "Max Holloway",
+        "name": "Quillan Salkilld",
         "queries": 3,
-        "candidate_files": 20,
-        "accepted": 16,
-        "rejections": {
-          "exact_name_pair_not_matched": 4
-        }
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
       },
       {
-        "name": "Paddy Pimblett",
+        "name": "Mauricio Ruffy",
         "queries": 1,
         "candidate_files": 0,
         "accepted": 0,
@@ -5538,19 +5556,19 @@
       }
     ],
     "rejection_reasons": {
-      "exact_name_pair_not_matched": 8
+      "exact_name_pair_not_matched": 12
     },
-    "checked_at": "2026-11-29T15:49:08Z",
-    "library_entries": 128,
-    "newly_found": 3,
-    "cumulative_attempted": 467,
-    "cumulative_found": 128,
-    "cumulative_missing": 339,
-    "cumulative_rejected": 408,
-    "batch_number": 85,
-    "last_batch_at": "2026-11-29T15:49:08Z",
-    "last_successful_batch_at": "2026-11-29T15:49:08Z",
-    "last_rate_limited_at": "2026-11-29T15:49:08Z",
+    "checked_at": "2026-11-29T22:34:20Z",
+    "library_entries": 130,
+    "newly_found": 2,
+    "cumulative_attempted": 471,
+    "cumulative_found": 130,
+    "cumulative_missing": 341,
+    "cumulative_rejected": 420,
+    "batch_number": 86,
+    "last_batch_at": "2026-11-29T22:34:20Z",
+    "last_successful_batch_at": "2026-11-29T22:34:20Z",
+    "last_rate_limited_at": "2026-11-29T22:34:20Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 551,
@@ -5574,8 +5592,8 @@
       },
       "ufc": {
         "total": 206,
-        "with_image": 39,
-        "missing": 167
+        "with_image": 41,
+        "missing": 165
       },
       "speedway GP riders": {
         "total": 21,
