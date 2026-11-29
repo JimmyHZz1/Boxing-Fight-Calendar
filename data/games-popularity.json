@@ -1,33 +1,10 @@
 {
   "schema_version": 1,
   "provider": "IGDB PopScore",
-  "updated_at": "2026-11-28T15:26:50.791Z",
+  "updated_at": "2026-11-29T15:28:46.663Z",
   "status": "ok",
   "methodology": "Daily relative ranking across the upcoming PC and console release list. Weighted IGDB Visits (30%), Want to Play (40%), Playing (15%), Played (5%) and Twitch Hours Watched (10%). Steam-only player, review and sales signals are deliberately excluded so console-only games are not penalised. Missing metrics are omitted and remaining weights are renormalised.",
   "games": [
-    {
-      "slug": "monster-hunter-wilds-switch-2",
-      "title": "Monster Hunter Wilds",
-      "release_date": "2026-12-04",
-      "platforms": [
-        "Nintendo Switch 2"
-      ],
-      "verification_status": "estimated",
-      "igdb_game_id": 279661,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar2q59.jpg",
-      "igdb_logo_url": null,
-      "logo_url": null,
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar2q59.jpg",
-      "popularity_score": 97,
-      "popularity_signals": [
-        "want to play",
-        "visits",
-        "playing",
-        "played"
-      ],
-      "popularity_coverage": 4,
-      "popularity_rank": 1
-    },
     {
       "slug": "silver-palace",
       "title": "Silver Palace",
@@ -48,6 +25,29 @@
         "visits"
       ],
       "popularity_coverage": 2,
+      "popularity_rank": 1
+    },
+    {
+      "slug": "monster-hunter-wilds-switch-2",
+      "title": "Monster Hunter Wilds",
+      "release_date": "2026-12-04",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "verification_status": "estimated",
+      "igdb_game_id": 279661,
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar2q59.jpg",
+      "igdb_logo_url": null,
+      "logo_url": null,
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar2q59.jpg",
+      "popularity_score": 92,
+      "popularity_signals": [
+        "want to play",
+        "visits",
+        "playing",
+        "played"
+      ],
+      "popularity_coverage": 4,
       "popularity_rank": 2
     },
     {
@@ -75,6 +75,27 @@
       "popularity_rank": 3
     },
     {
+      "slug": "warhammer-40000-dawn-of-war-iv",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "release_date": "2026-12-03",
+      "platforms": [
+        "PC"
+      ],
+      "verification_status": "verified",
+      "igdb_game_id": 361859,
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6ox1.jpg",
+      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar41cc.jpg",
+      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar41cc.jpg",
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6ox1.jpg",
+      "popularity_score": 68,
+      "popularity_signals": [
+        "want to play",
+        "visits"
+      ],
+      "popularity_coverage": 2,
+      "popularity_rank": 4
+    },
+    {
       "slug": "rayman-legends-retold",
       "title": "Rayman Legends Retold",
       "release_date": "2026-12-03",
@@ -93,7 +114,7 @@
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 4
+      "popularity_rank": 5
     },
     {
       "slug": "final-fantasy-vii-revelation",
@@ -111,28 +132,7 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62e8.jpg",
-      "popularity_score": 62,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 5
-    },
-    {
-      "slug": "warhammer-40000-dawn-of-war-iv",
-      "title": "Warhammer 40,000: Dawn of War IV",
-      "release_date": "2026-12-03",
-      "platforms": [
-        "PC"
-      ],
-      "verification_status": "verified",
-      "igdb_game_id": 361859,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6ox1.jpg",
-      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar41cc.jpg",
-      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar41cc.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6ox1.jpg",
-      "popularity_score": 61,
+      "popularity_score": 58,
       "popularity_signals": [
         "want to play",
         "visits"
@@ -165,27 +165,6 @@
       "popularity_rank": 7
     },
     {
-      "slug": "there-are-no-ghosts",
-      "title": "There Are No Ghosts at the Grand",
-      "release_date": "2026-12-16",
-      "platforms": [
-        "PC"
-      ],
-      "verification_status": "estimated",
-      "igdb_game_id": 347841,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "igdb_logo_url": null,
-      "logo_url": null,
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "popularity_score": 40,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 8
-    },
-    {
       "slug": "dragon-quest-monsters-the-withered-world",
       "title": "DRAGON QUEST MONSTERS: The Withered World",
       "release_date": "2026-12-03",
@@ -208,7 +187,7 @@
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 9
+      "popularity_rank": 8
     },
     {
       "slug": "stage-tour",
@@ -226,6 +205,27 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5n09.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5n09.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6lhk.jpg",
+      "popularity_score": 37,
+      "popularity_signals": [
+        "want to play",
+        "visits"
+      ],
+      "popularity_coverage": 2,
+      "popularity_rank": 9
+    },
+    {
+      "slug": "there-are-no-ghosts",
+      "title": "There Are No Ghosts at the Grand",
+      "release_date": "2026-12-16",
+      "platforms": [
+        "PC"
+      ],
+      "verification_status": "estimated",
+      "igdb_game_id": 347841,
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
+      "igdb_logo_url": null,
+      "logo_url": null,
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
       "popularity_score": 37,
       "popularity_signals": [
         "want to play",
@@ -250,13 +250,34 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo10cy.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo10cy.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar72ui.jpg",
-      "popularity_score": 20,
+      "popularity_score": 24,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
       "popularity_rank": 11
+    },
+    {
+      "slug": "xenoblade-chronicles-3-switch-2",
+      "title": "Xenoblade Chronicles 3: Switch 2 Edition",
+      "release_date": "2026-12-03",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "verification_status": "estimated",
+      "igdb_game_id": 405448,
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6b87.jpg",
+      "igdb_logo_url": null,
+      "logo_url": null,
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6b87.jpg",
+      "popularity_score": 7,
+      "popularity_signals": [
+        "want to play",
+        "visits"
+      ],
+      "popularity_coverage": 2,
+      "popularity_rank": 12
     },
     {
       "slug": "romancing-saga-3-destinies-united",
@@ -275,28 +296,7 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6keu.jpg",
-      "popularity_score": 8,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 12
-    },
-    {
-      "slug": "xenoblade-chronicles-3-switch-2",
-      "title": "Xenoblade Chronicles 3: Switch 2 Edition",
-      "release_date": "2026-12-03",
-      "platforms": [
-        "Nintendo Switch 2"
-      ],
-      "verification_status": "estimated",
-      "igdb_game_id": 405448,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6b87.jpg",
-      "igdb_logo_url": null,
-      "logo_url": null,
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6b87.jpg",
-      "popularity_score": 0,
+      "popularity_score": 5,
       "popularity_signals": [
         "want to play",
         "visits"
