@@ -1781,9 +1781,54 @@
       "image_match_method": "category:Category:Ilia Topuria",
       "image_verified_at": "2026-11-29T06:26:13Z",
       "image_local_path": "assets/images/ufc/ilia-topuria.jpg"
+    },
+    "arman tsarukyan": {
+      "name": "Arman Tsarukyan",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/arman-tsarukyan.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Arman_Tsarukyan_2019.jpg",
+      "image_credit": "Wikimedia Commons · inFocus media · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Arman Tsarukyan",
+      "image_verified_at": "2026-11-29T15:49:08Z",
+      "image_local_path": "assets/images/ufc/arman-tsarukyan.jpg"
+    },
+    "charles oliveira": {
+      "name": "Charles Oliveira",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/charles-oliveira.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Charles_Do_Bronx_Oliveira.jpg",
+      "image_credit": "Wikimedia Commons · Rhdesantana · CC BY-SA 3.0",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Charles Oliveira",
+      "image_verified_at": "2026-11-29T15:49:08Z",
+      "image_local_path": "assets/images/ufc/charles-oliveira.jpg"
+    },
+    "max holloway": {
+      "name": "Max Holloway",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/max-holloway.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Blue_Angels%27_VIP_Rider_Max_Holloway_(1)_(cropped).jpg",
+      "image_credit": "Wikimedia Commons · Cpl. Samantha Sanchez · Public domain",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Max Holloway",
+      "image_verified_at": "2026-11-29T15:49:08Z",
+      "image_local_path": "assets/images/ufc/max-holloway.jpg"
     }
   },
-  "updated_at": "2026-11-29T13:25:53Z",
+  "updated_at": "2026-11-29T15:49:08Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -1937,9 +1982,9 @@
     "reinier de ridder": "2026-11-29T06:26:13Z",
     "justin gaethje": "2026-11-29T06:26:13Z",
     "ilia topuria": "2026-11-29T06:26:13Z",
-    "arman tsarukyan": "2026-11-11T12:13:51Z",
-    "charles oliveira": "2026-11-11T12:13:51Z",
-    "max holloway": "2026-11-11T12:13:51Z",
+    "arman tsarukyan": "2026-11-29T15:49:08Z",
+    "charles oliveira": "2026-11-29T15:49:08Z",
+    "max holloway": "2026-11-29T15:49:08Z",
     "paddy pimblett": "2026-11-11T14:44:21Z",
     "benoit saint denis": "2026-11-11T14:44:21Z",
     "quillan salkilld": "2026-11-11T14:44:21Z",
@@ -2173,24 +2218,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 84,
+    "batch_number": 85,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 463,
-    "cumulative_found": 125,
-    "cumulative_missing": 338,
-    "cumulative_rejected": 400,
-    "last_batch_at": "2026-11-29T06:26:13Z",
-    "last_successful_batch_at": "2026-11-29T06:26:13Z",
-    "last_rate_limited_at": "2026-11-29T06:26:13Z",
+    "cumulative_attempted": 467,
+    "cumulative_found": 128,
+    "cumulative_missing": 339,
+    "cumulative_rejected": 408,
+    "last_batch_at": "2026-11-29T15:49:08Z",
+    "last_successful_batch_at": "2026-11-29T15:49:08Z",
+    "last_rate_limited_at": "2026-11-29T15:49:08Z",
     "history": [
-      {
-        "batch": 55,
-        "at": "2026-11-19T18:31:43Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 56,
         "at": "2026-11-20T01:06:03Z",
@@ -2421,6 +2458,14 @@
         "attempted": 4,
         "found": 2,
         "missing": 2,
+        "rate_limited": true
+      },
+      {
+        "batch": 85,
+        "at": "2026-11-29T15:49:08Z",
+        "attempted": 4,
+        "found": 3,
+        "missing": 1,
         "rate_limited": true
       }
     ],

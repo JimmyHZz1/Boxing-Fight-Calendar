@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T06:26:13Z",
+  "updated_at": "2026-11-29T15:49:08Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1311,6 +1311,39 @@
       "creator": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
       "attribution": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
       "verified_at": "2026-11-29T06:26:13Z",
+      "sport": "ufc"
+    },
+    "arman tsarukyan": {
+      "name": "Arman Tsarukyan",
+      "path": "assets/images/ufc/arman-tsarukyan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arman_Tsarukyan_2019.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · inFocus media · CC BY 3.0",
+      "attribution": "Wikimedia Commons · inFocus media · CC BY 3.0",
+      "verified_at": "2026-11-29T15:49:08Z",
+      "sport": "ufc"
+    },
+    "charles oliveira": {
+      "name": "Charles Oliveira",
+      "path": "assets/images/ufc/charles-oliveira.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Do_Bronx_Oliveira.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Wikimedia Commons · Rhdesantana · CC BY-SA 3.0",
+      "attribution": "Wikimedia Commons · Rhdesantana · CC BY-SA 3.0",
+      "verified_at": "2026-11-29T15:49:08Z",
+      "sport": "ufc"
+    },
+    "max holloway": {
+      "name": "Max Holloway",
+      "path": "assets/images/ufc/max-holloway.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Angels%27_VIP_Rider_Max_Holloway_(1)_(cropped).jpg",
+      "licence": "Public domain",
+      "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "creator": "Wikimedia Commons · Cpl. Samantha Sanchez · Public domain",
+      "attribution": "Wikimedia Commons · Cpl. Samantha Sanchez · Public domain",
+      "verified_at": "2026-11-29T15:49:08Z",
       "sport": "ufc"
     }
   },

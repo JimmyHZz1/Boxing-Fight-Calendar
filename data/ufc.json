@@ -1019,7 +1019,9 @@
           "referee": null,
           "bonus": null,
           "fighter2_image": "./assets/images/ufc/diego-lopes.jpg",
-          "fighter2_image_credit": "Wikimedia Commons · Sailko · CC BY 3.0"
+          "fighter2_image_credit": "Wikimedia Commons · Sailko · CC BY 3.0",
+          "fighter1_image": "./assets/images/ufc/charles-oliveira.jpg",
+          "fighter1_image_credit": "Wikimedia Commons · Rhdesantana · CC BY-SA 3.0"
         },
         {
           "id": 93367,

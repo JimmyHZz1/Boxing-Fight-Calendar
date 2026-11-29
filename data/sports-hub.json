@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4059,17 +4079,47 @@
             {
               "rank": 2,
               "name": "Arman Tsarukyan",
-              "image_url": null
+              "image_url": "./assets/images/ufc/arman-tsarukyan.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Arman_Tsarukyan_2019.jpg",
+              "image_credit": "Wikimedia Commons · inFocus media · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Arman Tsarukyan",
+              "image_verified_at": "2026-11-29T15:49:08Z",
+              "image_local_path": "assets/images/ufc/arman-tsarukyan.jpg"
             },
             {
               "rank": 3,
               "name": "Charles Oliveira",
-              "image_url": null
+              "image_url": "./assets/images/ufc/charles-oliveira.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Charles_Do_Bronx_Oliveira.jpg",
+              "image_credit": "Wikimedia Commons · Rhdesantana · CC BY-SA 3.0",
+              "image_license": "CC BY-SA 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Charles Oliveira",
+              "image_verified_at": "2026-11-29T15:49:08Z",
+              "image_local_path": "assets/images/ufc/charles-oliveira.jpg"
             },
             {
               "rank": 4,
               "name": "Max Holloway",
-              "image_url": null
+              "image_url": "./assets/images/ufc/max-holloway.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Blue_Angels%27_VIP_Rider_Max_Holloway_(1)_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Cpl. Samantha Sanchez · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Max Holloway",
+              "image_verified_at": "2026-11-29T15:49:08Z",
+              "image_local_path": "assets/images/ufc/max-holloway.jpg"
             },
             {
               "rank": 5,
@@ -5441,32 +5491,96 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 463,
-    "found": 120,
-    "missing": 432,
-    "rejected": 400,
-    "by_sport": {},
-    "newly_found": 0,
+    "attempted": 4,
+    "found": 122,
+    "missing": 823,
+    "rejected": 8,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 3,
+        "missing": 1,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Arman Tsarukyan",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 2,
+        "rejections": {}
+      },
+      {
+        "name": "Charles Oliveira",
+        "queries": 3,
+        "candidate_files": 22,
+        "accepted": 18,
+        "rejections": {
+          "exact_name_pair_not_matched": 4
+        }
+      },
+      {
+        "name": "Max Holloway",
+        "queries": 3,
+        "candidate_files": 20,
+        "accepted": 16,
+        "rejections": {
+          "exact_name_pair_not_matched": 4
+        }
+      },
+      {
+        "name": "Paddy Pimblett",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 8
+    },
+    "checked_at": "2026-11-29T15:49:08Z",
+    "library_entries": 128,
+    "newly_found": 3,
+    "cumulative_attempted": 467,
+    "cumulative_found": 128,
+    "cumulative_missing": 339,
+    "cumulative_rejected": 408,
+    "batch_number": 85,
+    "last_batch_at": "2026-11-29T15:49:08Z",
+    "last_successful_batch_at": "2026-11-29T15:49:08Z",
+    "last_rate_limited_at": "2026-11-29T15:49:08Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 551,
+        "with_image": 0,
+        "missing": 551
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 36,
-        "missing": 170
+        "with_image": 39,
+        "missing": 167
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5474,16 +5588,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-11-29T13:25:53Z",
-    "library_entries": 125,
-    "cumulative_found": 125,
-    "cumulative_missing": 338,
-    "cumulative_rejected": 400,
-    "batch_number": 84,
-    "last_batch_at": "2026-11-29T06:26:13Z",
-    "last_successful_batch_at": "2026-11-29T06:26:13Z",
-    "last_rate_limited_at": "2026-11-29T06:26:13Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-11-29T13:25:53Z"
