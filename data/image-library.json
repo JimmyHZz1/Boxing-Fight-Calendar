@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T23:53:34Z",
+  "updated_at": "2026-11-29T06:26:13Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1289,6 +1289,28 @@
       "creator": "Wikimedia Commons · Betsson Polska · CC BY 3.0",
       "attribution": "Wikimedia Commons · Betsson Polska · CC BY 3.0",
       "verified_at": "2026-11-28T23:53:34Z",
+      "sport": "ufc"
+    },
+    "justin gaethje": {
+      "name": "Justin Gaethje",
+      "path": "assets/images/ufc/justin-gaethje.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Justin_Gaethje.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Wikimedia Commons · Richard Norris · CC BY-SA 4.0",
+      "attribution": "Wikimedia Commons · Richard Norris · CC BY-SA 4.0",
+      "verified_at": "2026-11-29T06:26:13Z",
+      "sport": "ufc"
+    },
+    "ilia topuria": {
+      "name": "Ilia Topuria",
+      "path": "assets/images/ufc/ilia-topuria.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ilia_Topuria_at_the_Orbeliani_Palace_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "creator": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
+      "attribution": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
+      "verified_at": "2026-11-29T06:26:13Z",
       "sport": "ufc"
     }
   },

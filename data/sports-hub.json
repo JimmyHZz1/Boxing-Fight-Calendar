@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4029,12 +4049,32 @@
             {
               "rank": 0,
               "name": "Justin Gaethje",
-              "image_url": null
+              "image_url": "./assets/images/ufc/justin-gaethje.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Justin_Gaethje.jpg",
+              "image_credit": "Wikimedia Commons · Richard Norris · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Justin Gaethje",
+              "image_verified_at": "2026-11-29T06:26:13Z",
+              "image_local_path": "assets/images/ufc/justin-gaethje.jpg"
             },
             {
               "rank": 1,
               "name": "Ilia Topuria",
-              "image_url": null
+              "image_url": "./assets/images/ufc/ilia-topuria.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Ilia_Topuria_at_the_Orbeliani_Palace_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
+              "image_license": "CC BY 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Ilia Topuria",
+              "image_verified_at": "2026-11-29T06:26:13Z",
+              "image_local_path": "assets/images/ufc/ilia-topuria.jpg"
             },
             {
               "rank": 2,
@@ -5421,32 +5461,98 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 459,
-    "found": 118,
-    "missing": 434,
-    "rejected": 376,
-    "by_sport": {},
-    "newly_found": 0,
+    "attempted": 4,
+    "found": 119,
+    "missing": 763,
+    "rejected": 24,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 2,
+        "missing": 2,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 24
+    },
+    "search_details": [
+      {
+        "name": "Reinier de Ridder",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 2
+        }
+      },
+      {
+        "name": "Justin Gaethje",
+        "queries": 3,
+        "candidate_files": 9,
+        "accepted": 6,
+        "rejections": {
+          "exact_name_pair_not_matched": 3
+        }
+      },
+      {
+        "name": "Ilia Topuria",
+        "queries": 3,
+        "candidate_files": 27,
+        "accepted": 8,
+        "rejections": {
+          "exact_name_pair_not_matched": 19
+        }
+      },
+      {
+        "name": "Arman Tsarukyan",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-11-29T06:26:13Z",
+    "library_entries": 125,
+    "newly_found": 2,
+    "cumulative_attempted": 463,
+    "cumulative_found": 125,
+    "cumulative_missing": 338,
+    "cumulative_rejected": 400,
+    "batch_number": 84,
+    "last_batch_at": "2026-11-29T06:26:13Z",
+    "last_successful_batch_at": "2026-11-29T06:26:13Z",
+    "last_rate_limited_at": "2026-11-29T06:26:13Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 488,
+        "with_image": 0,
+        "missing": 488
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 34,
-        "missing": 172
+        "with_image": 36,
+        "missing": 170
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5454,16 +5560,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-11-29T01:18:18Z",
-    "library_entries": 123,
-    "cumulative_found": 123,
-    "cumulative_missing": 336,
-    "cumulative_rejected": 376,
-    "batch_number": 83,
-    "last_batch_at": "2026-11-28T23:53:34Z",
-    "last_successful_batch_at": "2026-11-28T23:53:34Z",
-    "last_rate_limited_at": "2026-11-28T23:53:34Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-11-29T01:18:18Z"

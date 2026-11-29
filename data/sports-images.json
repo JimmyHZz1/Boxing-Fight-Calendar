@@ -1751,9 +1751,39 @@
       "image_match_method": "category:Category:Jan Błachowicz",
       "image_verified_at": "2026-11-28T23:53:34Z",
       "image_local_path": "assets/images/ufc/jan-bachowicz.jpg"
+    },
+    "justin gaethje": {
+      "name": "Justin Gaethje",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/justin-gaethje.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Justin_Gaethje.jpg",
+      "image_credit": "Wikimedia Commons · Richard Norris · CC BY-SA 4.0",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Justin Gaethje",
+      "image_verified_at": "2026-11-29T06:26:13Z",
+      "image_local_path": "assets/images/ufc/justin-gaethje.jpg"
+    },
+    "ilia topuria": {
+      "name": "Ilia Topuria",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/ilia-topuria.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ilia_Topuria_at_the_Orbeliani_Palace_(cropped).jpg",
+      "image_credit": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Ilia Topuria",
+      "image_verified_at": "2026-11-29T06:26:13Z",
+      "image_local_path": "assets/images/ufc/ilia-topuria.jpg"
     }
   },
-  "updated_at": "2026-11-29T01:18:18Z",
+  "updated_at": "2026-11-29T06:26:13Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -1904,9 +1934,9 @@
     "johnny walker": "2026-11-26T15:38:07Z",
     "abdul rakhman yakhyaev": "2026-11-28T23:53:34Z",
     "alonzo menifield": "2026-11-28T23:53:34Z",
-    "reinier de ridder": "2026-11-11T07:30:35Z",
-    "justin gaethje": "2026-11-11T12:13:51Z",
-    "ilia topuria": "2026-11-11T12:13:51Z",
+    "reinier de ridder": "2026-11-29T06:26:13Z",
+    "justin gaethje": "2026-11-29T06:26:13Z",
+    "ilia topuria": "2026-11-29T06:26:13Z",
     "arman tsarukyan": "2026-11-11T12:13:51Z",
     "charles oliveira": "2026-11-11T12:13:51Z",
     "max holloway": "2026-11-11T12:13:51Z",
@@ -2143,24 +2173,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 83,
+    "batch_number": 84,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 459,
-    "cumulative_found": 123,
-    "cumulative_missing": 336,
-    "cumulative_rejected": 376,
-    "last_batch_at": "2026-11-28T23:53:34Z",
-    "last_successful_batch_at": "2026-11-28T23:53:34Z",
-    "last_rate_limited_at": "2026-11-28T23:53:34Z",
+    "cumulative_attempted": 463,
+    "cumulative_found": 125,
+    "cumulative_missing": 338,
+    "cumulative_rejected": 400,
+    "last_batch_at": "2026-11-29T06:26:13Z",
+    "last_successful_batch_at": "2026-11-29T06:26:13Z",
+    "last_rate_limited_at": "2026-11-29T06:26:13Z",
     "history": [
-      {
-        "batch": 54,
-        "at": "2026-11-19T09:16:10Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": true
-      },
       {
         "batch": 55,
         "at": "2026-11-19T18:31:43Z",
@@ -2391,6 +2413,14 @@
         "attempted": 4,
         "found": 1,
         "missing": 3,
+        "rate_limited": true
+      },
+      {
+        "batch": 84,
+        "at": "2026-11-29T06:26:13Z",
+        "attempted": 4,
+        "found": 2,
+        "missing": 2,
         "rate_limited": true
       }
     ],
