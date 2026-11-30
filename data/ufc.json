@@ -726,7 +726,7 @@
         {
           "id": 94124,
           "ordering": 7,
-          "card_section": "prelims",
+          "card_section": "main",
           "sport": "mma",
           "weight_class": "Featherweight",
           "division_slug": "featherweight",
@@ -966,6 +966,37 @@
             "nickname": null,
             "nationality": "Brazil",
             "country_code": "BR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 94736,
+          "ordering": 15,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Middleweight",
+          "division_slug": "middleweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 10601,
+            "slug": "anvarbek-daniyalbekov",
+            "name": "Anvarbek Daniyalbekov",
+            "nickname": null,
+            "nationality": "Russia",
+            "country_code": "RU"
+          },
+          "fighter_b": {
+            "id": 246,
+            "slug": "robert-bryczek",
+            "name": "Robert Bryczek",
+            "nickname": null,
+            "nationality": "Poland",
+            "country_code": "PL"
           },
           "result": null,
           "referee": null,
@@ -1311,6 +1342,68 @@
           "result": null,
           "referee": null,
           "bonus": null
+        },
+        {
+          "id": 94734,
+          "ordering": 9,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Lightweight",
+          "division_slug": "lightweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 517,
+            "slug": "chase-hooper",
+            "name": "Chase Hooper",
+            "nickname": "The Dream",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 428,
+            "slug": "chris-padilla",
+            "name": "Chris Padilla",
+            "nickname": "Taco",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 94735,
+          "ordering": 10,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Bantamweight",
+          "division_slug": "bantamweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 191,
+            "slug": "chris-gutierrez",
+            "name": "Chris Gutierrez",
+            "nickname": "El Guapo",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 70,
+            "slug": "cody-haddon",
+            "name": "Cody Haddon",
+            "nickname": null,
+            "nationality": "Australia",
+            "country_code": "AU"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
         }
       ],
       "source": "UFCalendar"
@@ -1413,5 +1506,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-11-29T22:41:04Z"
+  "last_updated": "2026-11-30T08:26:52Z"
 }
