@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T04:00:51Z",
+  "updated_at": "2026-11-30T15:59:26Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1399,6 +1399,17 @@
       "creator": "Wikimedia Commons · Roger Gor · CC BY 3.0",
       "attribution": "Wikimedia Commons · Roger Gor · CC BY 3.0",
       "verified_at": "2026-11-30T04:00:51Z",
+      "sport": "ufc"
+    },
+    "renato moicano": {
+      "name": "Renato Moicano",
+      "path": "assets/images/ufc/renato-moicano.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Renato_Moicano_2024.png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · Show Me The Money · CC BY 3.0",
+      "attribution": "Wikimedia Commons · Show Me The Money · CC BY 3.0",
+      "verified_at": "2026-11-30T15:59:26Z",
       "sport": "ufc"
     }
   },

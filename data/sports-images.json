@@ -1901,9 +1901,24 @@
       "image_match_method": "category:Category:Mateusz Gamrot",
       "image_verified_at": "2026-11-30T04:00:51Z",
       "image_local_path": "assets/images/ufc/mateusz-gamrot.jpg"
+    },
+    "renato moicano": {
+      "name": "Renato Moicano",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/renato-moicano.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Renato_Moicano_2024.png",
+      "image_credit": "Wikimedia Commons · Show Me The Money · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Renato Moicano",
+      "image_verified_at": "2026-11-30T15:59:26Z",
+      "image_local_path": "assets/images/ufc/renato-moicano.png"
     }
   },
-  "updated_at": "2026-11-30T08:26:52Z",
+  "updated_at": "2026-11-30T15:59:26Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2067,9 +2082,9 @@
     "salahdine parnasse": "2026-11-30T04:00:51Z",
     "mateusz gamrot": "2026-11-30T04:00:51Z",
     "rafael fiziev": "2026-11-30T04:00:51Z",
-    "tom nolan": "2026-11-11T15:17:19Z",
-    "renato moicano": "2026-11-11T15:17:19Z",
-    "dan hooker": "2026-11-11T15:17:19Z",
+    "tom nolan": "2026-11-30T15:59:26Z",
+    "renato moicano": "2026-11-30T15:59:26Z",
+    "dan hooker": "2026-11-30T15:59:26Z",
     "islam makhachev": "2026-11-11T15:30:44Z",
     "sean strickland": "2026-11-11T15:30:44Z",
     "khamzat chimaev": "2026-11-11T15:30:44Z",
@@ -2293,24 +2308,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 87,
+    "batch_number": 88,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 476,
-    "cumulative_found": 133,
-    "cumulative_missing": 343,
-    "cumulative_rejected": 429,
-    "last_batch_at": "2026-11-30T04:00:51Z",
-    "last_successful_batch_at": "2026-11-30T04:00:51Z",
-    "last_rate_limited_at": "2026-11-30T04:00:51Z",
+    "cumulative_attempted": 480,
+    "cumulative_found": 134,
+    "cumulative_missing": 346,
+    "cumulative_rejected": 430,
+    "last_batch_at": "2026-11-30T15:59:26Z",
+    "last_successful_batch_at": "2026-11-30T15:59:26Z",
+    "last_rate_limited_at": "2026-11-30T15:59:26Z",
     "history": [
-      {
-        "batch": 58,
-        "at": "2026-11-20T17:42:19Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": true
-      },
       {
         "batch": 59,
         "at": "2026-11-20T23:48:19Z",
@@ -2541,6 +2548,14 @@
         "attempted": 5,
         "found": 3,
         "missing": 2,
+        "rate_limited": true
+      },
+      {
+        "batch": 88,
+        "at": "2026-11-30T15:59:26Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
         "rate_limited": true
       }
     ],
