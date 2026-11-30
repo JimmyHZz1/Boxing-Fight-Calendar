@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4139,17 +4159,47 @@
             {
               "rank": 8,
               "name": "Mauricio Ruffy",
-              "image_url": null
+              "image_url": "./assets/images/ufc/mauricio-ruffy.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Maur%C3%ADcio_Ruffy_2025.jpg",
+              "image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Maurício Ruffy",
+              "image_verified_at": "2026-11-30T04:00:51Z",
+              "image_local_path": "assets/images/ufc/mauricio-ruffy.jpg"
             },
             {
               "rank": 9,
               "name": "Salahdine Parnasse",
-              "image_url": null
+              "image_url": "./assets/images/ufc/salahdine-parnasse.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Salahdine_Parnasse.png",
+              "image_credit": "Wikimedia Commons · Atch Academy · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Salahdine Parnasse",
+              "image_verified_at": "2026-11-30T04:00:51Z",
+              "image_local_path": "assets/images/ufc/salahdine-parnasse.png"
             },
             {
               "rank": 10,
               "name": "Mateusz Gamrot",
-              "image_url": null
+              "image_url": "./assets/images/ufc/mateusz-gamrot.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Mateusz_Gamrot_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Roger Gor · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Mateusz Gamrot",
+              "image_verified_at": "2026-11-30T04:00:51Z",
+              "image_local_path": "assets/images/ufc/mateusz-gamrot.jpg"
             },
             {
               "rank": 11,
@@ -5491,32 +5541,107 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 471,
-    "found": 125,
-    "missing": 427,
-    "rejected": 420,
-    "by_sport": {},
-    "newly_found": 0,
+    "attempted": 5,
+    "found": 127,
+    "missing": 816,
+    "rejected": 9,
+    "by_sport": {
+      "ufc": {
+        "attempted": 5,
+        "found": 3,
+        "missing": 2,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 9
+    },
+    "search_details": [
+      {
+        "name": "Mauricio Ruffy",
+        "queries": 3,
+        "candidate_files": 7,
+        "accepted": 1,
+        "rejections": {
+          "exact_name_pair_not_matched": 6
+        }
+      },
+      {
+        "name": "Salahdine Parnasse",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 1,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Mateusz Gamrot",
+        "queries": 3,
+        "candidate_files": 3,
+        "accepted": 2,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Rafael Fiziev",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Tom Nolan",
+        "queries": 0,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-11-30T04:00:51Z",
+    "library_entries": 133,
+    "newly_found": 3,
+    "cumulative_attempted": 476,
+    "cumulative_found": 133,
+    "cumulative_missing": 343,
+    "cumulative_rejected": 429,
+    "batch_number": 87,
+    "last_batch_at": "2026-11-30T04:00:51Z",
+    "last_successful_batch_at": "2026-11-30T04:00:51Z",
+    "last_rate_limited_at": "2026-11-30T04:00:51Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 549,
+        "with_image": 0,
+        "missing": 549
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 41,
-        "missing": 165
+        "with_image": 44,
+        "missing": 162
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5524,16 +5649,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-11-29T22:41:04Z",
-    "library_entries": 130,
-    "cumulative_found": 130,
-    "cumulative_missing": 341,
-    "cumulative_rejected": 420,
-    "batch_number": 86,
-    "last_batch_at": "2026-11-29T22:34:20Z",
-    "last_successful_batch_at": "2026-11-29T22:34:20Z",
-    "last_rate_limited_at": "2026-11-29T22:34:20Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-11-29T22:41:04Z"
