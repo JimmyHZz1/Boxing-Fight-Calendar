@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T15:59:26Z",
+  "updated_at": "2026-12-01T06:42:28Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1410,6 +1410,39 @@
       "creator": "Wikimedia Commons · Show Me The Money · CC BY 3.0",
       "attribution": "Wikimedia Commons · Show Me The Money · CC BY 3.0",
       "verified_at": "2026-11-30T15:59:26Z",
+      "sport": "ufc"
+    },
+    "islam makhachev": {
+      "name": "Islam Makhachev",
+      "path": "assets/images/ufc/islam-makhachev.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Islam_Makhachev_2022_UFC_belt_(cropped).png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · Новости ННТ · CC BY 3.0",
+      "attribution": "Wikimedia Commons · Новости ННТ · CC BY 3.0",
+      "verified_at": "2026-12-01T06:42:28Z",
+      "sport": "ufc"
+    },
+    "sean strickland": {
+      "name": "Sean Strickland",
+      "path": "assets/images/ufc/sean-strickland.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_2022.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+      "attribution": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+      "verified_at": "2026-12-01T06:42:28Z",
+      "sport": "ufc"
+    },
+    "khamzat chimaev": {
+      "name": "Khamzat Chimaev",
+      "path": "assets/images/ufc/khamzat-chimaev.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ADAM_SHAMSIEV_AND_KHAMZAT_CHIMAEV.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Wikimedia Commons · Adam Tunniev · CC BY-SA 4.0",
+      "attribution": "Wikimedia Commons · Adam Tunniev · CC BY-SA 4.0",
+      "verified_at": "2026-12-01T06:42:28Z",
       "sport": "ufc"
     }
   },

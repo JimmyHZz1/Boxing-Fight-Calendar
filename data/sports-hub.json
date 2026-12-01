@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4225,27 +4245,77 @@
             {
               "rank": 1,
               "name": "Islam Makhachev",
-              "image_url": null
+              "image_url": "./assets/images/ufc/islam-makhachev.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Islam_Makhachev_2022_UFC_belt_(cropped).png",
+              "image_credit": "Wikimedia Commons · Новости ННТ · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Islam Makhachev",
+              "image_verified_at": "2026-12-01T06:42:28Z",
+              "image_local_path": "assets/images/ufc/islam-makhachev.png"
             },
             {
               "rank": 2,
               "name": "Alexander Volkanovski",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alexander-volkanovski.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alexander_Volkanovski_at_UFC_232.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Alexander Volkanovski",
+              "image_verified_at": "2026-11-09T00:11:07Z",
+              "image_local_path": "assets/images/ufc/alexander-volkanovski.jpg",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 3,
               "name": "Petr Yan",
-              "image_url": null
+              "image_url": "./assets/images/ufc/petr-yan.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Petr_Yan_at_Kremlin_award_ceremonies_with_president_Putin.jpg",
+              "image_credit": "Wikimedia Commons · kremlin.ru · CC BY 4.0",
+              "image_license": "CC BY 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Petr Yan",
+              "image_verified_at": "2026-11-08T20:18:56Z",
+              "image_local_path": "assets/images/ufc/petr-yan.jpg",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 4,
               "name": "Justin Gaethje",
-              "image_url": null
+              "image_url": "./assets/images/ufc/justin-gaethje.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Justin_Gaethje.jpg",
+              "image_credit": "Wikimedia Commons · Richard Norris · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Justin Gaethje",
+              "image_verified_at": "2026-11-29T06:26:13Z",
+              "image_local_path": "assets/images/ufc/justin-gaethje.jpg"
             },
             {
               "rank": 5,
               "name": "Ilia Topuria",
-              "image_url": null
+              "image_url": "./assets/images/ufc/ilia-topuria.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Ilia_Topuria_at_the_Orbeliani_Palace_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · საქართველოს პრეზიდენტის ადმინისტრაცია · CC BY 4.0",
+              "image_license": "CC BY 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Ilia Topuria",
+              "image_verified_at": "2026-11-29T06:26:13Z",
+              "image_local_path": "assets/images/ufc/ilia-topuria.jpg"
             },
             {
               "rank": 6,
@@ -4255,12 +4325,32 @@
             {
               "rank": 7,
               "name": "Sean Strickland",
-              "image_url": null
+              "image_url": "./assets/images/ufc/sean-strickland.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_2022.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Sean Strickland",
+              "image_verified_at": "2026-12-01T06:42:28Z",
+              "image_local_path": "assets/images/ufc/sean-strickland.jpg"
             },
             {
               "rank": 8,
               "name": "Ciryl Gane",
-              "image_url": null
+              "image_url": "./assets/images/ufc/ciryl-gane.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Ciryl_Gane_en_visite_au_centre_d%27entra%C3%AEnement_du_MHSC_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · MHSC TV - Montpellier Hérault Sport Club · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Ciryl Gane",
+              "image_verified_at": "2026-11-25T23:14:05Z",
+              "image_local_path": "assets/images/ufc/ciryl-gane.jpg"
             },
             {
               "rank": 9,
@@ -4270,27 +4360,77 @@
             {
               "rank": 10,
               "name": "Merab Dvalishvili",
-              "image_url": null
+              "image_url": "./assets/images/ufc/merab-dvalishvili.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Merab_Dvalishvili_at_UFC_316.jpg",
+              "image_credit": "Wikimedia Commons · Margo Martin · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Merab Dvalishvili",
+              "image_verified_at": "2026-11-08T20:18:56Z",
+              "image_local_path": "assets/images/ufc/merab-dvalishvili.jpg",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 11,
               "name": "Alex Pereira",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alex-pereira.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alex_Pereira_in_Natal.JPG",
+              "image_credit": "Wikimedia Commons · Alexanderps · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alex Pereira",
+              "image_verified_at": "2026-11-28T01:49:11Z",
+              "image_local_path": "assets/images/ufc/alex-pereira.jpg"
             },
             {
               "rank": 12,
               "name": "Khamzat Chimaev",
-              "image_url": null
+              "image_url": "./assets/images/ufc/khamzat-chimaev.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:ADAM_SHAMSIEV_AND_KHAMZAT_CHIMAEV.jpg",
+              "image_credit": "Wikimedia Commons · Adam Tunniev · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Khamzat Chimaev",
+              "image_verified_at": "2026-12-01T06:42:28Z",
+              "image_local_path": "assets/images/ufc/khamzat-chimaev.jpg"
             },
             {
               "rank": 13,
               "name": "Arman Tsarukyan",
-              "image_url": null
+              "image_url": "./assets/images/ufc/arman-tsarukyan.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Arman_Tsarukyan_2019.jpg",
+              "image_credit": "Wikimedia Commons · inFocus media · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Arman Tsarukyan",
+              "image_verified_at": "2026-11-29T15:49:08Z",
+              "image_local_path": "assets/images/ufc/arman-tsarukyan.jpg"
             },
             {
               "rank": 14,
               "name": "Alexandre Pantoja",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alexandre-pantoja.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alexandre_Pantoja.png",
+              "image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alexandre Pantoja",
+              "image_verified_at": "2026-11-24T10:17:56Z",
+              "image_local_path": "assets/images/ufc/alexandre-pantoja.png"
             },
             {
               "rank": 15,
@@ -4306,12 +4446,32 @@
             {
               "rank": 0,
               "name": "Sean Strickland",
-              "image_url": null
+              "image_url": "./assets/images/ufc/sean-strickland.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_2022.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Sean Strickland",
+              "image_verified_at": "2026-12-01T06:42:28Z",
+              "image_local_path": "assets/images/ufc/sean-strickland.jpg"
             },
             {
               "rank": 1,
               "name": "Khamzat Chimaev",
-              "image_url": null
+              "image_url": "./assets/images/ufc/khamzat-chimaev.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:ADAM_SHAMSIEV_AND_KHAMZAT_CHIMAEV.jpg",
+              "image_credit": "Wikimedia Commons · Adam Tunniev · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Khamzat Chimaev",
+              "image_verified_at": "2026-12-01T06:42:28Z",
+              "image_local_path": "assets/images/ufc/khamzat-chimaev.jpg"
             },
             {
               "rank": 2,
@@ -4392,7 +4552,17 @@
             {
               "rank": 0,
               "name": "Islam Makhachev",
-              "image_url": null
+              "image_url": "./assets/images/ufc/islam-makhachev.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Islam_Makhachev_2022_UFC_belt_(cropped).png",
+              "image_credit": "Wikimedia Commons · Новости ННТ · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Islam Makhachev",
+              "image_verified_at": "2026-12-01T06:42:28Z",
+              "image_local_path": "assets/images/ufc/islam-makhachev.png"
             },
             {
               "rank": 1,
@@ -5531,32 +5701,96 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 480,
-    "found": 129,
-    "missing": 423,
-    "rejected": 430,
-    "by_sport": {},
-    "newly_found": 0,
+    "attempted": 4,
+    "found": 143,
+    "missing": 820,
+    "rejected": 4,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 3,
+        "missing": 1,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 4
+    },
+    "search_details": [
+      {
+        "name": "Islam Makhachev",
+        "queries": 3,
+        "candidate_files": 12,
+        "accepted": 9,
+        "rejections": {
+          "exact_name_pair_not_matched": 3
+        }
+      },
+      {
+        "name": "Sean Strickland",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 2,
+        "rejections": {}
+      },
+      {
+        "name": "Khamzat Chimaev",
+        "queries": 3,
+        "candidate_files": 4,
+        "accepted": 3,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Dricus Du Plessis",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-01T06:42:28Z",
+    "library_entries": 137,
+    "newly_found": 3,
+    "cumulative_attempted": 484,
+    "cumulative_found": 137,
+    "cumulative_missing": 347,
+    "cumulative_rejected": 434,
+    "batch_number": 89,
+    "last_batch_at": "2026-12-01T06:42:28Z",
+    "last_successful_batch_at": "2026-12-01T06:42:28Z",
+    "last_rate_limited_at": "2026-12-01T06:42:28Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 569,
+        "with_image": 0,
+        "missing": 569
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 45,
-        "missing": 161
+        "with_image": 60,
+        "missing": 146
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5564,16 +5798,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-01T02:08:04Z",
-    "library_entries": 134,
-    "cumulative_found": 134,
-    "cumulative_missing": 346,
-    "cumulative_rejected": 430,
-    "batch_number": 88,
-    "last_batch_at": "2026-11-30T15:59:26Z",
-    "last_successful_batch_at": "2026-11-30T15:59:26Z",
-    "last_rate_limited_at": "2026-11-30T15:59:26Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-01T02:08:04Z"

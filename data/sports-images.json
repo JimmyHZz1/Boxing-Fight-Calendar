@@ -1916,9 +1916,54 @@
       "image_match_method": "category:Category:Renato Moicano",
       "image_verified_at": "2026-11-30T15:59:26Z",
       "image_local_path": "assets/images/ufc/renato-moicano.png"
+    },
+    "islam makhachev": {
+      "name": "Islam Makhachev",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/islam-makhachev.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Islam_Makhachev_2022_UFC_belt_(cropped).png",
+      "image_credit": "Wikimedia Commons · Новости ННТ · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Islam Makhachev",
+      "image_verified_at": "2026-12-01T06:42:28Z",
+      "image_local_path": "assets/images/ufc/islam-makhachev.png"
+    },
+    "sean strickland": {
+      "name": "Sean Strickland",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/sean-strickland.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sean_Strickland_2022.jpg",
+      "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Sean Strickland",
+      "image_verified_at": "2026-12-01T06:42:28Z",
+      "image_local_path": "assets/images/ufc/sean-strickland.jpg"
+    },
+    "khamzat chimaev": {
+      "name": "Khamzat Chimaev",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/khamzat-chimaev.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:ADAM_SHAMSIEV_AND_KHAMZAT_CHIMAEV.jpg",
+      "image_credit": "Wikimedia Commons · Adam Tunniev · CC BY-SA 4.0",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Khamzat Chimaev",
+      "image_verified_at": "2026-12-01T06:42:28Z",
+      "image_local_path": "assets/images/ufc/khamzat-chimaev.jpg"
     }
   },
-  "updated_at": "2026-12-01T02:08:04Z",
+  "updated_at": "2026-12-01T06:42:28Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2085,9 +2130,9 @@
     "tom nolan": "2026-11-30T15:59:26Z",
     "renato moicano": "2026-11-30T15:59:26Z",
     "dan hooker": "2026-11-30T15:59:26Z",
-    "islam makhachev": "2026-11-11T15:30:44Z",
-    "sean strickland": "2026-11-11T15:30:44Z",
-    "khamzat chimaev": "2026-11-11T15:30:44Z",
+    "islam makhachev": "2026-12-01T06:42:28Z",
+    "sean strickland": "2026-12-01T06:42:28Z",
+    "khamzat chimaev": "2026-12-01T06:42:28Z",
     "dricus du plessis": "2026-11-11T15:30:44Z",
     "nassourdine imavov": "2026-11-11T15:30:44Z",
     "brendan allen": "2026-11-11T15:44:36Z",
@@ -2308,24 +2353,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 88,
+    "batch_number": 89,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 480,
-    "cumulative_found": 134,
-    "cumulative_missing": 346,
-    "cumulative_rejected": 430,
-    "last_batch_at": "2026-11-30T15:59:26Z",
-    "last_successful_batch_at": "2026-11-30T15:59:26Z",
-    "last_rate_limited_at": "2026-11-30T15:59:26Z",
+    "cumulative_attempted": 484,
+    "cumulative_found": 137,
+    "cumulative_missing": 347,
+    "cumulative_rejected": 434,
+    "last_batch_at": "2026-12-01T06:42:28Z",
+    "last_successful_batch_at": "2026-12-01T06:42:28Z",
+    "last_rate_limited_at": "2026-12-01T06:42:28Z",
     "history": [
-      {
-        "batch": 59,
-        "at": "2026-11-20T23:48:19Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 60,
         "at": "2026-11-21T06:16:26Z",
@@ -2556,6 +2593,14 @@
         "attempted": 4,
         "found": 1,
         "missing": 3,
+        "rate_limited": true
+      },
+      {
+        "batch": 89,
+        "at": "2026-12-01T06:42:28Z",
+        "attempted": 4,
+        "found": 3,
+        "missing": 1,
         "rate_limited": true
       }
     ],
