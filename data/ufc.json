@@ -600,31 +600,31 @@
           "bonus": null
         },
         {
-          "id": 93764,
+          "id": 94124,
           "ordering": 3,
           "card_section": "main",
           "sport": "mma",
-          "weight_class": "Welterweight",
-          "division_slug": "welterweight",
+          "weight_class": "Featherweight",
+          "division_slug": "featherweight",
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
           "status": "announced",
           "fighter_a": {
-            "id": 22100,
-            "slug": "levan-chokheli",
-            "name": "Levan Chokheli",
+            "id": 377,
+            "slug": "luke-riley",
+            "name": "Luke Riley",
             "nickname": null,
-            "nationality": "Georgia",
-            "country_code": "GE"
+            "nationality": "England",
+            "country_code": null
           },
           "fighter_b": {
-            "id": 2869,
-            "slug": "islam-dulatov",
-            "name": "Islam Dulatov",
-            "nickname": "The Ripper",
-            "nationality": "Germany",
-            "country_code": "DE"
+            "id": 2768,
+            "slug": "gabriel-santos",
+            "name": "Gabriel Santos",
+            "nickname": "Mosquitinho",
+            "nationality": "Brazil",
+            "country_code": "BR"
           },
           "result": null,
           "referee": null,
@@ -656,6 +656,37 @@
             "nickname": null,
             "nationality": "Portugal",
             "country_code": "PT"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93764,
+          "ordering": 4,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Welterweight",
+          "division_slug": "welterweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 22100,
+            "slug": "levan-chokheli",
+            "name": "Levan Chokheli",
+            "nickname": null,
+            "nationality": "Georgia",
+            "country_code": "GE"
+          },
+          "fighter_b": {
+            "id": 2869,
+            "slug": "islam-dulatov",
+            "name": "Islam Dulatov",
+            "nickname": "The Ripper",
+            "nationality": "Germany",
+            "country_code": "DE"
           },
           "result": null,
           "referee": null,
@@ -724,70 +755,8 @@
           "bonus": null
         },
         {
-          "id": 94124,
-          "ordering": 7,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Featherweight",
-          "division_slug": "featherweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 377,
-            "slug": "luke-riley",
-            "name": "Luke Riley",
-            "nickname": null,
-            "nationality": "England",
-            "country_code": null
-          },
-          "fighter_b": {
-            "id": 2768,
-            "slug": "gabriel-santos",
-            "name": "Gabriel Santos",
-            "nickname": "Mosquitinho",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93767,
-          "ordering": 8,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Flyweight",
-          "division_slug": "flyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 158,
-            "slug": "bruno-silva",
-            "name": "Bruno Silva",
-            "nickname": "Bulldog",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "fighter_b": {
-            "id": 170,
-            "slug": "jafel-filho",
-            "name": "Jafel Filho",
-            "nickname": "Pastor",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
           "id": 93768,
-          "ordering": 9,
+          "ordering": 7,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Light Heavyweight",
@@ -817,101 +786,8 @@
           "bonus": null
         },
         {
-          "id": 93769,
-          "ordering": 10,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Middleweight",
-          "division_slug": "middleweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 20,
-            "slug": "marco-tulio",
-            "name": "Marco Tulio",
-            "nickname": "Matuto",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "fighter_b": {
-            "id": 439,
-            "slug": "junyong-park",
-            "name": "JunYong Park",
-            "nickname": "The Iron Turtle",
-            "nationality": "South Korea",
-            "country_code": "KR"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93770,
-          "ordering": 11,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Bantamweight",
-          "division_slug": "bantamweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 13256,
-            "slug": "pavel-andrusca",
-            "name": "Pavel Andrusca",
-            "nickname": null,
-            "nationality": "Moldova",
-            "country_code": "MD"
-          },
-          "fighter_b": {
-            "id": 34990,
-            "slug": "mehemmedeli-osmanli",
-            "name": "Mehemmedeli Osmanli",
-            "nickname": "The Ineffable",
-            "nationality": "Azerbaijan",
-            "country_code": "AZ"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93771,
-          "ordering": 12,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Middleweight",
-          "division_slug": "middleweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 52343,
-            "slug": "modestino-rodrigues",
-            "name": "Modestino Rodrigues",
-            "nickname": "The Slenderman",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "fighter_b": {
-            "id": 32933,
-            "slug": "matthieu-duclos",
-            "name": "Matthieu Duclos",
-            "nickname": null,
-            "nationality": "France",
-            "country_code": "FR"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
           "id": 93772,
-          "ordering": 13,
+          "ordering": 8,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Bantamweight",
@@ -942,7 +818,7 @@
         },
         {
           "id": 94125,
-          "ordering": 14,
+          "ordering": 9,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Lightweight",
@@ -972,8 +848,132 @@
           "bonus": null
         },
         {
+          "id": 93771,
+          "ordering": 10,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Middleweight",
+          "division_slug": "middleweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 52343,
+            "slug": "modestino-rodrigues",
+            "name": "Modestino Rodrigues",
+            "nickname": "The Slenderman",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "fighter_b": {
+            "id": 32933,
+            "slug": "matthieu-duclos",
+            "name": "Matthieu Duclos",
+            "nickname": null,
+            "nationality": "France",
+            "country_code": "FR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93767,
+          "ordering": 11,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Flyweight",
+          "division_slug": "flyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 158,
+            "slug": "bruno-silva",
+            "name": "Bruno Silva",
+            "nickname": "Bulldog",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "fighter_b": {
+            "id": 170,
+            "slug": "jafel-filho",
+            "name": "Jafel Filho",
+            "nickname": "Pastor",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93770,
+          "ordering": 12,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Bantamweight",
+          "division_slug": "bantamweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 13256,
+            "slug": "pavel-andrusca",
+            "name": "Pavel Andrusca",
+            "nickname": null,
+            "nationality": "Moldova",
+            "country_code": "MD"
+          },
+          "fighter_b": {
+            "id": 34990,
+            "slug": "mehemmedeli-osmanli",
+            "name": "Mehemmedeli Osmanli",
+            "nickname": "The Ineffable",
+            "nationality": "Azerbaijan",
+            "country_code": "AZ"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93769,
+          "ordering": 13,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Middleweight",
+          "division_slug": "middleweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 20,
+            "slug": "marco-tulio",
+            "name": "Marco Tulio",
+            "nickname": "Matuto",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "fighter_b": {
+            "id": 439,
+            "slug": "junyong-park",
+            "name": "JunYong Park",
+            "nickname": "The Iron Turtle",
+            "nationality": "South Korea",
+            "country_code": "KR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
           "id": 94736,
-          "ordering": 15,
+          "ordering": 14,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Middleweight",
@@ -986,7 +986,7 @@
             "id": 10601,
             "slug": "anvarbek-daniyalbekov",
             "name": "Anvarbek Daniyalbekov",
-            "nickname": null,
+            "nickname": "The Destroyer",
             "nationality": "Russia",
             "country_code": "RU"
           },
@@ -1506,5 +1506,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-11-30T08:26:52Z"
+  "last_updated": "2026-12-01T02:08:04Z"
 }
