@@ -1961,9 +1961,24 @@
       "image_match_method": "category:Category:Khamzat Chimaev",
       "image_verified_at": "2026-12-01T06:42:28Z",
       "image_local_path": "assets/images/ufc/khamzat-chimaev.jpg"
+    },
+    "nassourdine imavov": {
+      "name": "Nassourdine Imavov",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/nassourdine-imavov.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Nassourdine_Imavov_2024.png",
+      "image_credit": "Wikimedia Commons · ZACK · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Nassourdine Imavov",
+      "image_verified_at": "2026-12-02T04:08:10Z",
+      "image_local_path": "assets/images/ufc/nassourdine-imavov.png"
     }
   },
-  "updated_at": "2026-12-01T22:40:54Z",
+  "updated_at": "2026-12-02T04:08:10Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2133,8 +2148,8 @@
     "islam makhachev": "2026-12-01T06:42:28Z",
     "sean strickland": "2026-12-01T06:42:28Z",
     "khamzat chimaev": "2026-12-01T06:42:28Z",
-    "dricus du plessis": "2026-11-11T15:30:44Z",
-    "nassourdine imavov": "2026-11-11T15:30:44Z",
+    "dricus du plessis": "2026-12-02T04:08:10Z",
+    "nassourdine imavov": "2026-12-02T04:08:10Z",
     "brendan allen": "2026-11-11T15:44:36Z",
     "caio borralho": "2026-11-11T15:44:36Z",
     "joe pyfer": "2026-11-11T15:44:36Z",
@@ -2255,7 +2270,7 @@
     "golovkin": "2026-11-17T19:40:30Z",
     "lara": "2026-11-17T19:40:30Z",
     "alimkhanuly": "2026-11-17T19:40:30Z",
-    "david onama": "2026-11-18T02:14:27Z",
+    "david onama": "2026-12-02T04:08:10Z",
     "kevin holland": "2026-11-18T02:14:27Z",
     "amanda nunes": "2026-11-18T02:14:27Z",
     "cp freshmart": "2026-11-18T10:32:47Z",
@@ -2353,24 +2368,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 89,
+    "batch_number": 90,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 484,
-    "cumulative_found": 137,
-    "cumulative_missing": 347,
-    "cumulative_rejected": 434,
-    "last_batch_at": "2026-12-01T06:42:28Z",
-    "last_successful_batch_at": "2026-12-01T06:42:28Z",
-    "last_rate_limited_at": "2026-12-01T06:42:28Z",
+    "cumulative_attempted": 488,
+    "cumulative_found": 138,
+    "cumulative_missing": 350,
+    "cumulative_rejected": 435,
+    "last_batch_at": "2026-12-02T04:08:10Z",
+    "last_successful_batch_at": "2026-12-02T04:08:10Z",
+    "last_rate_limited_at": "2026-12-02T04:08:10Z",
     "history": [
-      {
-        "batch": 60,
-        "at": "2026-11-21T06:16:26Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": true
-      },
       {
         "batch": 61,
         "at": "2026-11-21T14:52:44Z",
@@ -2601,6 +2608,14 @@
         "attempted": 4,
         "found": 3,
         "missing": 1,
+        "rate_limited": true
+      },
+      {
+        "batch": 90,
+        "at": "2026-12-02T04:08:10Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
         "rate_limited": true
       }
     ],
