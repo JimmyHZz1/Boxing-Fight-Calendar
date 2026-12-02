@@ -1127,8 +1127,8 @@
           "ordering": 4,
           "card_section": "main",
           "sport": "mma",
-          "weight_class": "Middleweight",
-          "division_slug": "middleweight",
+          "weight_class": "Light Heavyweight",
+          "division_slug": "light-heavyweight",
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
@@ -1251,101 +1251,8 @@
           "bonus": null
         },
         {
-          "id": 94146,
-          "ordering": 6,
-          "card_section": "early_prelims",
-          "sport": "mma",
-          "weight_class": "Women's Bantamweight",
-          "division_slug": "womens-bantamweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 42,
-            "slug": "jacqueline-cavalcanti",
-            "name": "Jacqueline Cavalcanti",
-            "nickname": "The Nightmare",
-            "nationality": "Portugal",
-            "country_code": "PT"
-          },
-          "fighter_b": {
-            "id": 218,
-            "slug": "michelle-montague",
-            "name": "Michelle Montague",
-            "nickname": "The Wild One",
-            "nationality": "New Zealand",
-            "country_code": "NZ"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93487,
-          "ordering": 7,
-          "card_section": "early_prelims",
-          "sport": "mma",
-          "weight_class": "Light Heavyweight",
-          "division_slug": "light-heavyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 34008,
-            "slug": "quentin-pasley",
-            "name": "Quentin Pasley",
-            "nickname": null,
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 322,
-            "slug": "junior-tafa",
-            "name": "Junior Tafa",
-            "nickname": "The Juggernaut",
-            "nationality": "New Zealand",
-            "country_code": "NZ"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 94147,
-          "ordering": 8,
-          "card_section": "early_prelims",
-          "sport": "mma",
-          "weight_class": "Flyweight",
-          "division_slug": "flyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 31848,
-            "slug": "roque-conceicao",
-            "name": "Roque Conceição",
-            "nickname": "Moreira Junior",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "fighter_b": {
-            "id": 11849,
-            "slug": "nilson-rojas",
-            "name": "Nilson Rojas",
-            "nickname": "El Rayo",
-            "nationality": "Peru",
-            "country_code": "PE"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
           "id": 94734,
-          "ordering": 9,
+          "ordering": 6,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Lightweight",
@@ -1376,7 +1283,7 @@
         },
         {
           "id": 94735,
-          "ordering": 10,
+          "ordering": 7,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Bantamweight",
@@ -1400,6 +1307,99 @@
             "nickname": null,
             "nationality": "Australia",
             "country_code": "AU"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 94146,
+          "ordering": 8,
+          "card_section": "early_prelims",
+          "sport": "mma",
+          "weight_class": "Women's Bantamweight",
+          "division_slug": "womens-bantamweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 42,
+            "slug": "jacqueline-cavalcanti",
+            "name": "Jacqueline Cavalcanti",
+            "nickname": "The Nightmare",
+            "nationality": "Portugal",
+            "country_code": "PT"
+          },
+          "fighter_b": {
+            "id": 218,
+            "slug": "michelle-montague",
+            "name": "Michelle Montague",
+            "nickname": "The Wild One",
+            "nationality": "New Zealand",
+            "country_code": "NZ"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93487,
+          "ordering": 9,
+          "card_section": "early_prelims",
+          "sport": "mma",
+          "weight_class": "Light Heavyweight",
+          "division_slug": "light-heavyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 34008,
+            "slug": "quentin-pasley",
+            "name": "Quentin Pasley",
+            "nickname": null,
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 322,
+            "slug": "junior-tafa",
+            "name": "Junior Tafa",
+            "nickname": "The Juggernaut",
+            "nationality": "New Zealand",
+            "country_code": "NZ"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 94147,
+          "ordering": 10,
+          "card_section": "early_prelims",
+          "sport": "mma",
+          "weight_class": "Flyweight",
+          "division_slug": "flyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 31848,
+            "slug": "roque-conceicao",
+            "name": "Roque Conceição",
+            "nickname": "Moreira Junior",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "fighter_b": {
+            "id": 11849,
+            "slug": "nilson-rojas",
+            "name": "Nilson Rojas",
+            "nickname": "El Rayo",
+            "nationality": "Peru",
+            "country_code": "PE"
           },
           "result": null,
           "referee": null,
@@ -1506,5 +1506,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-01T22:40:54Z"
+  "last_updated": "2026-12-02T21:36:38Z"
 }
