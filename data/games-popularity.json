@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "IGDB PopScore",
-  "updated_at": "2026-11-30T19:02:08.202Z",
+  "updated_at": "2026-12-02T02:11:54.609Z",
   "status": "ok",
   "methodology": "Daily relative ranking across the upcoming PC and console release list. Weighted IGDB Visits (30%), Want to Play (40%), Playing (15%), Played (5%) and Twitch Hours Watched (10%). Steam-only player, review and sales signals are deliberately excluded so console-only games are not penalised. Missing metrics are omitted and remaining weights are renormalised.",
   "games": [
@@ -40,7 +40,7 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar2q59.jpg",
-      "popularity_score": 86,
+      "popularity_score": 88,
       "popularity_signals": [
         "want to play",
         "visits",
@@ -49,30 +49,6 @@
       ],
       "popularity_coverage": 4,
       "popularity_rank": 2
-    },
-    {
-      "slug": "hela-of-mice-and-magic",
-      "title": "Hela: of Mice & Magic",
-      "release_date": "2026-12-01",
-      "platforms": [
-        "PC",
-        "PlayStation 5",
-        "Xbox Series X|S",
-        "Nintendo Switch 2"
-      ],
-      "verification_status": "verified",
-      "igdb_game_id": 314449,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6r3h.jpg",
-      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo11ng.jpg",
-      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo11ng.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6r3h.jpg",
-      "popularity_score": 75,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 3
     },
     {
       "slug": "rayman-legends-retold",
@@ -87,13 +63,13 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5zbq.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5zbq.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5zbq.jpg",
-      "popularity_score": 74,
+      "popularity_score": 77,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 4
+      "popularity_rank": 3
     },
     {
       "slug": "warhammer-40000-dawn-of-war-iv",
@@ -108,13 +84,13 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar41cc.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar41cc.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6ox1.jpg",
-      "popularity_score": 68,
+      "popularity_score": 75,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 5
+      "popularity_rank": 4
     },
     {
       "slug": "final-fantasy-vii-revelation",
@@ -133,6 +109,31 @@
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62e8.jpg",
       "popularity_score": 58,
+      "popularity_signals": [
+        "want to play",
+        "visits"
+      ],
+      "popularity_coverage": 2,
+      "popularity_rank": 5
+    },
+    {
+      "slug": "dragon-quest-monsters-the-withered-world",
+      "title": "DRAGON QUEST MONSTERS: The Withered World",
+      "release_date": "2026-12-03",
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "Nintendo Switch"
+      ],
+      "verification_status": "verified",
+      "igdb_game_id": 403174,
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar74w7.jpg",
+      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5xzb.jpg",
+      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5xzb.jpg",
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar74w7.jpg",
+      "popularity_score": 47,
       "popularity_signals": [
         "want to play",
         "visits"
@@ -165,31 +166,6 @@
       "popularity_rank": 7
     },
     {
-      "slug": "dragon-quest-monsters-the-withered-world",
-      "title": "DRAGON QUEST MONSTERS: The Withered World",
-      "release_date": "2026-12-03",
-      "platforms": [
-        "PC",
-        "PlayStation 5",
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "Nintendo Switch"
-      ],
-      "verification_status": "verified",
-      "igdb_game_id": 403174,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5xzb.jpg",
-      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5xzb.jpg",
-      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5xzb.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5xzb.jpg",
-      "popularity_score": 43,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 8
-    },
-    {
       "slug": "stage-tour",
       "title": "Stage Tour",
       "release_date": "2026-12-10",
@@ -205,7 +181,31 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5n09.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5n09.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6lhk.jpg",
-      "popularity_score": 33,
+      "popularity_score": 36,
+      "popularity_signals": [
+        "want to play",
+        "visits"
+      ],
+      "popularity_coverage": 2,
+      "popularity_rank": 8
+    },
+    {
+      "slug": "aeterna-lucis",
+      "title": "Aeterna Lucis",
+      "release_date": "2026-12-03",
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "verification_status": "verified",
+      "igdb_game_id": 280572,
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar72ui.jpg",
+      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo10cy.jpg",
+      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo10cy.jpg",
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar72ui.jpg",
+      "popularity_score": 34,
       "popularity_signals": [
         "want to play",
         "visits"
@@ -226,37 +226,13 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "popularity_score": 33,
+      "popularity_score": 31,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
       "popularity_rank": 10
-    },
-    {
-      "slug": "aeterna-lucis",
-      "title": "Aeterna Lucis",
-      "release_date": "2026-12-03",
-      "platforms": [
-        "PC",
-        "PlayStation 5",
-        "Xbox Series X|S",
-        "Nintendo Switch"
-      ],
-      "verification_status": "verified",
-      "igdb_game_id": 280572,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar72ui.jpg",
-      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo10cy.jpg",
-      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lo10cy.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar72ui.jpg",
-      "popularity_score": 27,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 11
     },
     {
       "slug": "romancing-saga-3-destinies-united",
@@ -275,13 +251,13 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6keu.jpg",
-      "popularity_score": 8,
+      "popularity_score": 9,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 12
+      "popularity_rank": 11
     },
     {
       "slug": "xenoblade-chronicles-3-switch-2",
@@ -296,13 +272,13 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6b87.jpg",
-      "popularity_score": 7,
+      "popularity_score": 8,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 13
+      "popularity_rank": 12
     },
     {
       "slug": "attack-on-titan-3",
