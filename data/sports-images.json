@@ -1976,9 +1976,24 @@
       "image_match_method": "category:Category:Nassourdine Imavov",
       "image_verified_at": "2026-12-02T04:08:10Z",
       "image_local_path": "assets/images/ufc/nassourdine-imavov.png"
+    },
+    "caio borralho": {
+      "name": "Caio Borralho",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/caio-borralho.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Caio_Borralho_2025.jpg",
+      "image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Caio Borralho",
+      "image_verified_at": "2026-12-03T04:10:03Z",
+      "image_local_path": "assets/images/ufc/caio-borralho.jpg"
     }
   },
-  "updated_at": "2026-12-02T21:36:38Z",
+  "updated_at": "2026-12-03T04:10:03Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2150,8 +2165,8 @@
     "khamzat chimaev": "2026-12-01T06:42:28Z",
     "dricus du plessis": "2026-12-02T04:08:10Z",
     "nassourdine imavov": "2026-12-02T04:08:10Z",
-    "brendan allen": "2026-11-11T15:44:36Z",
-    "caio borralho": "2026-11-11T15:44:36Z",
+    "brendan allen": "2026-12-03T04:10:03Z",
+    "caio borralho": "2026-12-03T04:10:03Z",
     "joe pyfer": "2026-11-11T15:44:36Z",
     "gregory rodrigues": "2026-11-11T15:44:36Z",
     "anthony hernandez": "2026-11-11T15:44:36Z",
@@ -2368,24 +2383,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 90,
+    "batch_number": 91,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 488,
-    "cumulative_found": 138,
-    "cumulative_missing": 350,
-    "cumulative_rejected": 435,
-    "last_batch_at": "2026-12-02T04:08:10Z",
-    "last_successful_batch_at": "2026-12-02T04:08:10Z",
-    "last_rate_limited_at": "2026-12-02T04:08:10Z",
+    "cumulative_attempted": 491,
+    "cumulative_found": 139,
+    "cumulative_missing": 352,
+    "cumulative_rejected": 438,
+    "last_batch_at": "2026-12-03T04:10:03Z",
+    "last_successful_batch_at": "2026-12-03T04:10:03Z",
+    "last_rate_limited_at": "2026-12-03T04:10:03Z",
     "history": [
-      {
-        "batch": 61,
-        "at": "2026-11-21T14:52:44Z",
-        "attempted": 5,
-        "found": 1,
-        "missing": 4,
-        "rate_limited": false
-      },
       {
         "batch": 62,
         "at": "2026-11-21T20:49:15Z",
@@ -2616,6 +2623,14 @@
         "attempted": 4,
         "found": 1,
         "missing": 3,
+        "rate_limited": true
+      },
+      {
+        "batch": 91,
+        "at": "2026-12-03T04:10:03Z",
+        "attempted": 3,
+        "found": 1,
+        "missing": 2,
         "rate_limited": true
       }
     ],

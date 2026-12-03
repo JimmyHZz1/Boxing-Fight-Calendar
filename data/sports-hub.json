@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4481,7 +4501,17 @@
             {
               "rank": 5,
               "name": "Caio Borralho",
-              "image_url": null
+              "image_url": "./assets/images/ufc/caio-borralho.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Caio_Borralho_2025.jpg",
+              "image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Caio Borralho",
+              "image_verified_at": "2026-12-03T04:10:03Z",
+              "image_local_path": "assets/images/ufc/caio-borralho.jpg"
             },
             {
               "rank": 6,
@@ -5691,32 +5721,91 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 488,
+    "attempted": 3,
     "found": 145,
-    "missing": 407,
-    "rejected": 435,
-    "by_sport": {},
-    "newly_found": 0,
+    "missing": 847,
+    "rejected": 3,
+    "by_sport": {
+      "ufc": {
+        "attempted": 3,
+        "found": 1,
+        "missing": 2,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 3
+    },
+    "search_details": [
+      {
+        "name": "Brendan Allen",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Caio Borralho",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 1,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Joe Pyfer",
+        "queries": 3,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      }
+    ],
+    "checked_at": "2026-12-03T04:10:03Z",
+    "library_entries": 139,
+    "newly_found": 1,
+    "cumulative_attempted": 491,
+    "cumulative_found": 139,
+    "cumulative_missing": 352,
+    "cumulative_rejected": 438,
+    "batch_number": 91,
+    "last_batch_at": "2026-12-03T04:10:03Z",
+    "last_successful_batch_at": "2026-12-03T04:10:03Z",
+    "last_rate_limited_at": "2026-12-03T04:10:03Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 598,
+        "with_image": 0,
+        "missing": 598
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 61,
-        "missing": 145
+        "with_image": 62,
+        "missing": 144
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5724,16 +5813,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-02T21:36:38Z",
-    "library_entries": 138,
-    "cumulative_found": 138,
-    "cumulative_missing": 350,
-    "cumulative_rejected": 435,
-    "batch_number": 90,
-    "last_batch_at": "2026-12-02T04:08:10Z",
-    "last_successful_batch_at": "2026-12-02T04:08:10Z",
-    "last_rate_limited_at": "2026-12-02T04:08:10Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-02T21:36:38Z"

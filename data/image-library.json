@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T04:08:10Z",
+  "updated_at": "2026-12-03T04:10:03Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1454,6 +1454,17 @@
       "creator": "Wikimedia Commons · ZACK · CC BY 3.0",
       "attribution": "Wikimedia Commons · ZACK · CC BY 3.0",
       "verified_at": "2026-12-02T04:08:10Z",
+      "sport": "ufc"
+    },
+    "caio borralho": {
+      "name": "Caio Borralho",
+      "path": "assets/images/ufc/caio-borralho.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caio_Borralho_2025.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+      "attribution": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+      "verified_at": "2026-12-03T04:10:03Z",
       "sport": "ufc"
     }
   },
