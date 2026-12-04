@@ -1,9 +1,9 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-04T13:53:34Z",
-  "provider_as_of": "2026-12-04T13:53:33Z",
+  "last_updated": "2026-12-04T23:16:09Z",
+  "provider_as_of": "2026-12-04T23:16:09Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 59,
+  "count_events": 58,
   "count_bouts": 350,
   "count_confirmed_events": 56,
   "count_confirmed_bouts": 341,
@@ -16,7 +16,7 @@
       "date": "2026-12-04T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_2sxwv0pw",
+          "id": "fx_r7cmv9z9",
           "fighter1": "Bobby Faulkner",
           "fighter2": "Elliot Whale",
           "date": "2026-12-04",
@@ -1379,7 +1379,7 @@
       "date": "2026-12-05T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_7d40xdfc",
+          "id": "fx_pgcvcgsp",
           "fighter1": "Nikita Tszyu",
           "fighter2": "Roberto Valenzuela Jr",
           "date": "2026-12-05",
@@ -1415,7 +1415,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_pgcvcgsp",
+          "id": "fx_r03m57yk",
           "fighter1": "Litzy Adilene Vazquez Ochoa",
           "fighter2": "Stephanie Pineiro Aquino",
           "date": "2026-12-05",
@@ -1427,7 +1427,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_r03m57yk",
+          "id": "fx_j01326pb",
           "fighter1": "David Benavidez",
           "fighter2": "Michal Cieslak",
           "date": "2026-12-05",
@@ -1457,6 +1457,18 @@
           "date": "2026-12-05",
           "start_time_utc": "22:20",
           "start_datetime_utc": "2026-12-05T22:20:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_x7gkt33z",
+          "fighter1": "Joshua James Pagan",
+          "fighter2": "Orlando Gonzalez-Ruiz",
+          "date": "2026-12-05",
+          "start_time_utc": "23:00",
+          "start_datetime_utc": "2026-12-05T23:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -2476,7 +2488,7 @@
       "city": "Wolverhampton",
       "country": "GB",
       "country_code": null,
-      "start_time_utc": "2026-12-05T17:00Z",
+      "start_time_utc": "2026-12-05T16:30Z",
       "broadcasters": [
         {
           "name": "DAZN",
@@ -3755,27 +3767,6 @@
       "data_source": "Boxerbook"
     },
     {
-      "id": "boxingdata-2026-12-06",
-      "name": "Additional scheduled bouts — Sun 6 Dec",
-      "date": "2026-12-06T12:00:00Z",
-      "bouts": [
-        {
-          "id": "fx_f31r4026",
-          "fighter1": "Ashleyann Lozada",
-          "fighter2": "Veronica Tosi",
-          "date": "2026-12-06",
-          "start_time_utc": "02:10",
-          "start_datetime_utc": "2026-12-06T02:10:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        }
-      ],
-      "data_source": "Boxing Data API",
-      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
-    },
-    {
       "id": "boxerbook-23549",
       "source_id": 23549,
       "name": "London boxing event",
@@ -3786,7 +3777,7 @@
       "city": "London",
       "country": "GB",
       "country_code": null,
-      "start_time_utc": "2026-12-06T19:10Z",
+      "start_time_utc": "2026-12-06T17:00Z",
       "broadcasters": [
         {
           "name": "DAZN",
