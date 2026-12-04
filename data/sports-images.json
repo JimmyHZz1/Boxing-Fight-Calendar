@@ -1991,9 +1991,24 @@
       "image_match_method": "category:Category:Caio Borralho",
       "image_verified_at": "2026-12-03T04:10:03Z",
       "image_local_path": "assets/images/ufc/caio-borralho.jpg"
+    },
+    "anthony hernandez": {
+      "name": "Anthony Hernandez",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/anthony-hernandez.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Anthony_Hernandez_(Gibraltar).jpg",
+      "image_credit": "Wikimedia Commons · InfoGibraltar · CC BY 2.0",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Anthony Hernandez",
+      "image_verified_at": "2026-12-04T05:28:56Z",
+      "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
     }
   },
-  "updated_at": "2026-12-04T01:07:23Z",
+  "updated_at": "2026-12-04T05:28:56Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2167,9 +2182,9 @@
     "nassourdine imavov": "2026-12-02T04:08:10Z",
     "brendan allen": "2026-12-03T04:10:03Z",
     "caio borralho": "2026-12-03T04:10:03Z",
-    "joe pyfer": "2026-11-11T15:44:36Z",
-    "gregory rodrigues": "2026-11-11T15:44:36Z",
-    "anthony hernandez": "2026-11-11T15:44:36Z",
+    "joe pyfer": "2026-12-04T05:28:56Z",
+    "gregory rodrigues": "2026-12-04T05:28:56Z",
+    "anthony hernandez": "2026-12-04T05:28:56Z",
     "israel adesanya": "2026-11-11T17:57:00Z",
     "christian leroy duncan": "2026-11-11T17:57:00Z",
     "abus magomedov": "2026-11-11T17:57:00Z",
@@ -2383,24 +2398,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 91,
+    "batch_number": 92,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 491,
-    "cumulative_found": 139,
-    "cumulative_missing": 352,
-    "cumulative_rejected": 438,
-    "last_batch_at": "2026-12-03T04:10:03Z",
-    "last_successful_batch_at": "2026-12-03T04:10:03Z",
-    "last_rate_limited_at": "2026-12-03T04:10:03Z",
+    "cumulative_attempted": 495,
+    "cumulative_found": 140,
+    "cumulative_missing": 355,
+    "cumulative_rejected": 440,
+    "last_batch_at": "2026-12-04T05:28:56Z",
+    "last_successful_batch_at": "2026-12-04T05:28:56Z",
+    "last_rate_limited_at": "2026-12-04T05:28:56Z",
     "history": [
-      {
-        "batch": 62,
-        "at": "2026-11-21T20:49:15Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 63,
         "at": "2026-11-22T01:02:28Z",
@@ -2631,6 +2638,14 @@
         "attempted": 3,
         "found": 1,
         "missing": 2,
+        "rate_limited": true
+      },
+      {
+        "batch": 92,
+        "at": "2026-12-04T05:28:56Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
         "rate_limited": true
       }
     ],

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T04:10:03Z",
+  "updated_at": "2026-12-04T05:28:56Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1465,6 +1465,17 @@
       "creator": "Wikimedia Commons · Sexto Round · CC BY 3.0",
       "attribution": "Wikimedia Commons · Sexto Round · CC BY 3.0",
       "verified_at": "2026-12-03T04:10:03Z",
+      "sport": "ufc"
+    },
+    "anthony hernandez": {
+      "name": "Anthony Hernandez",
+      "path": "assets/images/ufc/anthony-hernandez.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Hernandez_(Gibraltar).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "creator": "Wikimedia Commons · InfoGibraltar · CC BY 2.0",
+      "attribution": "Wikimedia Commons · InfoGibraltar · CC BY 2.0",
+      "verified_at": "2026-12-04T05:28:56Z",
       "sport": "ufc"
     }
   },
