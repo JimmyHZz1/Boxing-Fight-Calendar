@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4822,7 +4842,17 @@
             {
               "rank": 5,
               "name": "Luana Santos",
-              "image_url": null
+              "image_url": "./assets/images/ufc/luana-santos.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Luana_Santos_at_the_UFC_by_Maritza_Sanchez_01.jpg",
+              "image_credit": "Wikimedia Commons · Maritza Sanchez · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Luana Santos",
+              "image_verified_at": "2026-11-13T00:39:21Z",
+              "image_local_path": "assets/images/ufc/luana-santos.jpg"
             },
             {
               "rank": 6,
@@ -5821,32 +5851,89 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 508,
+    "attempted": 4,
     "found": 158,
-    "missing": 394,
-    "rejected": 440,
-    "by_sport": {},
+    "missing": 833,
+    "rejected": 0,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Joaquin Buckley",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Joselyne Edwards",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Ailin Perez",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Yana Santos",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-05T13:04:17Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 512,
+    "cumulative_found": 140,
+    "cumulative_missing": 372,
+    "cumulative_rejected": 440,
+    "batch_number": 96,
+    "last_batch_at": "2026-12-05T13:04:17Z",
+    "last_successful_batch_at": "2026-12-05T13:04:17Z",
+    "last_rate_limited_at": "2026-12-05T13:04:17Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 597,
+        "with_image": 0,
+        "missing": 597
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 74,
-        "missing": 132
+        "with_image": 75,
+        "missing": 131
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5854,16 +5941,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-05T07:49:31Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 368,
-    "cumulative_rejected": 440,
-    "batch_number": 95,
-    "last_batch_at": "2026-12-05T03:45:03Z",
-    "last_successful_batch_at": "2026-12-05T03:45:03Z",
-    "last_rate_limited_at": "2026-12-05T03:45:03Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-05T07:49:31Z"
