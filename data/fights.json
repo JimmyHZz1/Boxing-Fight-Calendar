@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-05T07:49:31Z",
-  "provider_as_of": "2026-12-05T07:49:30Z",
+  "last_updated": "2026-12-05T17:14:31Z",
+  "provider_as_of": "2026-12-05T17:14:31Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 56,
-  "count_bouts": 316,
+  "count_bouts": 317,
   "count_confirmed_events": 51,
-  "count_confirmed_bouts": 300,
-  "count_additional_bouts": 16,
+  "count_confirmed_bouts": 299,
+  "count_additional_bouts": 18,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -15,18 +15,6 @@
       "name": "Additional scheduled bouts — Sat 5 Dec",
       "date": "2026-12-05T12:00:00Z",
       "bouts": [
-        {
-          "id": "fx_pgcvcgsp",
-          "fighter1": "Nikita Tszyu",
-          "fighter2": "Roberto Valenzuela Jr",
-          "date": "2026-12-05",
-          "start_time_utc": "01:05",
-          "start_datetime_utc": "2026-12-05T01:05:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
         {
           "id": "fx_k8dnzzmf",
           "fighter1": "Luis Reynaldo Nunez",
@@ -40,24 +28,12 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_3f415ema",
+          "id": "fx_13hhvk7a",
           "fighter1": "Litzy Adilene Vazquez Ochoa",
           "fighter2": "Stephanie Pineiro Aquino",
           "date": "2026-12-05",
           "start_time_utc": "03:40",
           "start_datetime_utc": "2026-12-05T03:40:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_svwak3jn",
-          "fighter1": "David Benavidez",
-          "fighter2": "Michal Cieslak",
-          "date": "2026-12-05",
-          "start_time_utc": "04:15",
-          "start_datetime_utc": "2026-12-05T04:15:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -76,7 +52,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_dqng28ve",
+          "id": "fx_0zs8kzj6",
           "fighter1": "Eric Priest",
           "fighter2": "Luis Alberto Hernandez Ramos",
           "date": "2026-12-05",
@@ -88,7 +64,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_x7gkt33z",
+          "id": "fx_dqng28ve",
           "fighter1": "Joshua James Pagan",
           "fighter2": "Orlando Gonzalez-Ruiz",
           "date": "2026-12-05",
@@ -362,7 +338,7 @@
       "city": "Bayamon",
       "country": "PR",
       "country_code": null,
-      "start_time_utc": "2026-12-05T22:00Z",
+      "start_time_utc": "2026-12-05T21:00Z",
       "broadcasters": [
         {
           "name": "Wynn Records Network",
@@ -1195,7 +1171,7 @@
           "fighter2_image": null,
           "fighter1_nationality": null,
           "fighter2_nationality": null,
-          "record1": "21-2-1",
+          "record1": "27-2-1",
           "record2": "18-4-1",
           "date": "2026-12-05",
           "start_time_utc": null,
@@ -1321,7 +1297,7 @@
           "fighter2_image": null,
           "fighter1_nationality": null,
           "fighter2_nationality": null,
-          "record1": "5-0-0",
+          "record1": "7-0-0",
           "record2": "0-1-0",
           "date": "2026-12-05",
           "start_time_utc": null,
@@ -1369,7 +1345,7 @@
           "start_time_utc": null,
           "start_datetime_utc": null,
           "weight_class": null,
-          "rounds": null,
+          "rounds": 8,
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/209913/kevin-fernando-zarate-vs-pat-mccormack",
@@ -1860,27 +1836,6 @@
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/209550/efrain-cruz-vs-julio-ocampo-hernandez",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        },
-        {
-          "id": 209848,
-          "fighter1": "Eric Allen Kim Priest",
-          "fighter2": "Luis Hernandez Ramos",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": null,
-          "fighter2_nationality": null,
-          "record1": "12-0-1",
-          "record2": "0-3-0",
-          "date": "2026-12-05",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": "smid",
-          "rounds": 8,
-          "title_text": null,
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209848/eric-allen-kim-priest-vs-luis-hernandez-ramos",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -2419,11 +2374,59 @@
       "bouts": [
         {
           "id": "fx_f31r4026",
+          "fighter1": "Nikita Tszyu",
+          "fighter2": "Roberto Valenzuela Jr",
+          "date": "2026-12-06",
+          "start_time_utc": "01:05",
+          "start_datetime_utc": "2026-12-06T01:05:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_p1v41905",
+          "fighter1": "Emiliano Vargas",
+          "fighter2": "Omar Juarez",
+          "date": "2026-12-06",
+          "start_time_utc": "02:25",
+          "start_datetime_utc": "2026-12-06T02:25:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_7xfa0g5v",
           "fighter1": "Joshua Pagan",
           "fighter2": "Orlando Gomez",
           "date": "2026-12-06",
           "start_time_utc": "02:50",
           "start_datetime_utc": "2026-12-06T02:50:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_pw6cjm2f",
+          "fighter1": "Brian Mendoza",
+          "fighter2": "Vergil Ortiz Jr",
+          "date": "2026-12-06",
+          "start_time_utc": "03:15",
+          "start_datetime_utc": "2026-12-06T03:15:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_3ch3dy9z",
+          "fighter1": "David Benavidez",
+          "fighter2": "Michal Cieslak",
+          "date": "2026-12-06",
+          "start_time_utc": "04:15",
+          "start_datetime_utc": "2026-12-06T04:15:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -2526,7 +2529,7 @@
           "date": "2026-12-06",
           "start_time_utc": null,
           "start_datetime_utc": null,
-          "weight_class": null,
+          "weight_class": "w_sfly",
           "rounds": 10,
           "title_text": null,
           "status": "scheduled",
@@ -4681,7 +4684,7 @@
           "fighter2_image": null,
           "fighter1_nationality": "MX",
           "fighter2_nationality": "GB",
-          "record1": "32-3-2",
+          "record1": "31-3-2",
           "record2": "20-2-0",
           "date": "2026-12-11",
           "start_time_utc": null,
@@ -5228,7 +5231,7 @@
           "fighter2_image": null,
           "fighter1_nationality": null,
           "fighter2_nationality": "CA",
-          "record1": "0-6-0",
+          "record1": "0-5-0",
           "record2": "4-0-0",
           "date": "2026-12-11",
           "start_time_utc": null,
@@ -7772,7 +7775,23 @@
       "country": "AE",
       "country_code": null,
       "start_time_utc": "2026-12-24T18:00Z",
-      "broadcasters": [],
+      "broadcasters": [
+        {
+          "name": "Prime Video",
+          "region": "US",
+          "url": null
+        },
+        {
+          "name": "DAZN",
+          "region": "US",
+          "url": "https://boxerbook.com/go/dazn?s=ai"
+        },
+        {
+          "name": "DAZN PPV",
+          "region": "US",
+          "url": "https://boxerbook.com/go/dazn-ppv?s=ai"
+        }
+      ],
       "bouts": [
         {
           "id": 194105,

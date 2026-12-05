@@ -890,7 +890,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 52343,
             "slug": "modestino-rodrigues",
@@ -907,8 +907,18 @@
             "nationality": "France",
             "country_code": "FR"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 32933,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
+          },
+          "referee": "Marc Goddard",
           "bonus": null
         },
         {
@@ -921,7 +931,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 158,
             "slug": "bruno-silva",
@@ -938,8 +948,18 @@
             "nationality": "Brazil",
             "country_code": "BR"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 170,
+            "method": "Submission",
+            "method_normalized": "submission",
+            "finish_detail": "Triangle Choke",
+            "finish_position": "bottom guard",
+            "round": 1,
+            "time": "3:23",
+            "time_seconds": 203,
+            "details": "Triangle Choke From Bottom Guard"
+          },
+          "referee": "Aaron Wallace",
           "bonus": null
         },
         {
@@ -952,7 +972,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 13256,
             "slug": "pavel-andrusca",
@@ -969,8 +989,18 @@
             "nationality": "Azerbaijan",
             "country_code": "AZ"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 13256,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
+          },
+          "referee": "Kerry Hatley",
           "bonus": null
         },
         {
@@ -983,7 +1013,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 20,
             "slug": "marco-tulio",
@@ -1000,8 +1030,18 @@
             "nationality": "South Korea",
             "country_code": "KR"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 439,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
+          },
+          "referee": "Loïc Pora",
           "bonus": null
         },
         {
@@ -1014,7 +1054,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 10601,
             "slug": "anvarbek-daniyalbekov",
@@ -1031,8 +1071,18 @@
             "nationality": "Poland",
             "country_code": "PL"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 10601,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "27 - 30. 27 - 30. 26 - 30."
+          },
+          "referee": "Eric McMahon",
           "bonus": null
         }
       ],
@@ -1602,5 +1652,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-05T07:49:31Z"
+  "last_updated": "2026-12-05T17:14:31Z"
 }
