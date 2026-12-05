@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -5841,32 +5861,89 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 512,
-    "found": 160,
-    "missing": 392,
-    "rejected": 440,
-    "by_sport": {},
+    "attempted": 4,
+    "found": 159,
+    "missing": 832,
+    "rejected": 0,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Yana Santos",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Bia Mesquita",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Jacqueline Cavalcanti",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Karol Rosa",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-05T21:25:16Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 516,
+    "cumulative_found": 140,
+    "cumulative_missing": 376,
+    "cumulative_rejected": 440,
+    "batch_number": 97,
+    "last_batch_at": "2026-12-05T21:25:16Z",
+    "last_successful_batch_at": "2026-12-05T21:25:16Z",
+    "last_rate_limited_at": "2026-12-05T21:25:16Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 597,
+        "with_image": 0,
+        "missing": 597
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
         "with_image": 76,
         "missing": 130
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5874,16 +5951,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-05T17:14:31Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 372,
-    "cumulative_rejected": 440,
-    "batch_number": 96,
-    "last_batch_at": "2026-12-05T13:04:17Z",
-    "last_successful_batch_at": "2026-12-05T13:04:17Z",
-    "last_rate_limited_at": "2026-12-05T13:04:17Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-05T17:14:31Z"
