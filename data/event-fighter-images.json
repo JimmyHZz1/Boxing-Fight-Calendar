@@ -268,8 +268,53 @@
       "image_match_method": "category:Category:Charles Oliveira",
       "image_verified_at": "2026-11-29T15:49:08Z",
       "image_local_path": "assets/images/ufc/charles-oliveira.jpg"
+    },
+    "yair rodriguez": {
+      "name": "Yair Rodriguez",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/yair-rodriguez.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Carrera_con_Yair_%22Pantera%22_Rodr%C3%ADguez_-i---i-_(30139082833).jpg",
+      "image_credit": "Wikimedia Commons · Gobierno CDMX · CC0",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source": "Wikimedia Commons",
+      "image_match_score": 1,
+      "image_match_method": "category:Category:Yair Rodríguez",
+      "image_verified_at": "2026-11-09T06:14:52Z",
+      "image_local_path": "assets/images/ufc/yair-rodriguez.jpg",
+      "image_source_class": "licensed-third-party"
+    },
+    "steve garcia": {
+      "name": "Steve Garcia",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/steve-garcia.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Steve_Garcia_GalaxyCon_Oklahoma_City_052026-2.jpg",
+      "image_credit": "Wikimedia Commons · John Manard · CC BY-SA 4.0",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "search:Steve Garcia",
+      "image_verified_at": "2026-11-09T12:52:42Z",
+      "image_local_path": "assets/images/ufc/steve-garcia.jpg"
+    },
+    "daniel rodriguez": {
+      "name": "Daniel Rodriguez",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/daniel-rodriguez.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Daniel_Rodriguez_-_USO_Metro_awards.jpg",
+      "image_credit": "Wikimedia Commons · Air Force Tech. Sgt. Adam M. Stump · Public domain",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Daniel Rodriguez",
+      "image_verified_at": "2026-11-12T19:47:10Z",
+      "image_local_path": "assets/images/ufc/daniel-rodriguez.jpg"
     }
   },
   "attempted": {},
-  "updated_at": "2026-12-05T21:25:42Z"
+  "updated_at": "2026-12-06T01:42:15Z"
 }

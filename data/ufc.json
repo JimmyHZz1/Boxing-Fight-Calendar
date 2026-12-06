@@ -3,531 +3,12 @@
   "provider": "UFCalendar",
   "events": [
     {
-      "id": 3533,
-      "slug": "ufc-fight-night-2026-11-21",
-      "name": "UFC Fight Night: Prochazka vs Stirling",
-      "date": "2026-11-21",
-      "start_at": "2026-11-21T15:00:00.000Z",
-      "status": "completed",
-      "number": null,
-      "is_ppv": false,
-      "is_title_card": false,
-      "main_card_at": "2026-11-21T18:00:00.000Z",
-      "prelims_at": "2026-11-21T15:00:00.000Z",
-      "early_prelims_at": null,
-      "fights": [
-        {
-          "id": 93290,
-          "ordering": 1,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Light Heavyweight",
-          "division_slug": "light-heavyweight",
-          "is_title": false,
-          "is_main": true,
-          "scheduled_rounds": 5,
-          "status": "completed",
-          "fighter_a": {
-            "id": 196,
-            "slug": "jiri-prochazka",
-            "name": "Jiri Prochazka",
-            "nickname": "BJP",
-            "nationality": "Czech Republic",
-            "country_code": "CZ"
-          },
-          "fighter_b": {
-            "id": 116,
-            "slug": "navajo-stirling",
-            "name": "Navajo Stirling",
-            "nickname": null,
-            "nationality": "New Zealand",
-            "country_code": "NZ"
-          },
-          "result": {
-            "winner_fighter_id": 116,
-            "method": "KO/TKO",
-            "method_normalized": "ko_tko",
-            "finish_detail": "Punches",
-            "finish_position": "distance",
-            "round": 2,
-            "time": "4:58",
-            "time_seconds": 298,
-            "details": "Punch to Head At Distance"
-          },
-          "referee": "Marc Goddard",
-          "bonus": "Performance of the Night",
-          "fighter1_image": "./assets/images/ufc/jiri-prochazka.jpg",
-          "fighter1_image_credit": "Wikimedia Commons · JP#BJP · CC0"
-        },
-        {
-          "id": 93291,
-          "ordering": 2,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Featherweight",
-          "division_slug": "featherweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 274,
-            "slug": "aljamain-sterling",
-            "name": "Aljamain Sterling",
-            "nickname": "Funk Master",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 347,
-            "slug": "kevin-vallejos",
-            "name": "Kevin Vallejos",
-            "nickname": "El Chino",
-            "nationality": "Argentina",
-            "country_code": "AR"
-          },
-          "result": {
-            "winner_fighter_id": 347,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 27 - 30. 28 - 29."
-          },
-          "referee": "Mike Beltran",
-          "bonus": null
-        },
-        {
-          "id": 93292,
-          "ordering": 3,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Lightweight",
-          "division_slug": "lightweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 328,
-            "slug": "dan-hooker",
-            "name": "Dan Hooker",
-            "nickname": "The Hangman",
-            "nationality": "New Zealand",
-            "country_code": "NZ"
-          },
-          "fighter_b": {
-            "id": 275,
-            "slug": "brian-ortega",
-            "name": "Brian Ortega",
-            "nickname": "T-City",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "result": {
-            "winner_fighter_id": 328,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 27 - 30. 27 - 30."
-          },
-          "referee": "Jason Herzog",
-          "bonus": null,
-          "fighter2_image": "./assets/images/ufc/brian-ortega.png",
-          "fighter2_image_credit": "Wikimedia Commons · Manad2030 · CC BY-SA 3.0"
-        },
-        {
-          "id": 93258,
-          "ordering": 4,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Flyweight",
-          "division_slug": "flyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 114,
-            "slug": "kyoji-horiguchi",
-            "name": "Kyoji Horiguchi",
-            "nickname": "Karate Kid",
-            "nationality": "Japan",
-            "country_code": "JP"
-          },
-          "fighter_b": {
-            "id": 375,
-            "slug": "asu-almabayev",
-            "name": "Asu Almabayev",
-            "nickname": "Zulfikar",
-            "nationality": "Kazakhstan",
-            "country_code": "KZ"
-          },
-          "result": {
-            "winner_fighter_id": 114,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 27 - 30. 28 - 29."
-          },
-          "referee": "Kerry Hatley",
-          "bonus": null,
-          "fighter1_image": "./assets/images/ufc/kyoji-horiguchi.jpg",
-          "fighter1_image_credit": "Wikimedia Commons · Bruno Massami · CC BY 3.0"
-        },
-        {
-          "id": 93255,
-          "ordering": 5,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Middleweight",
-          "division_slug": "middleweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 1044,
-            "slug": "jared-cannonier",
-            "name": "Jared Cannonier",
-            "nickname": "Tha Killa Gorilla",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 441,
-            "slug": "ikram-aliskerov",
-            "name": "Ikram Aliskerov",
-            "nickname": null,
-            "nationality": "Russia",
-            "country_code": "RU"
-          },
-          "result": {
-            "winner_fighter_id": 441,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 27 - 30. 27 - 30."
-          },
-          "referee": "Łukasz Bosacki",
-          "bonus": null,
-          "fighter1_image": "./assets/images/ufc/jared-cannonier.png",
-          "fighter1_image_credit": "Wikimedia Commons · Chamatkar Sandhu · CC BY 3.0",
-          "fighter2_image": "./assets/images/ufc/ikram-aliskerov.png",
-          "fighter2_image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0"
-        },
-        {
-          "id": 93257,
-          "ordering": 6,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Bantamweight",
-          "division_slug": "bantamweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 373,
-            "slug": "aleksandre-topuria",
-            "name": "Aleksandre Topuria",
-            "nickname": "El Conquistador",
-            "nationality": "Georgia",
-            "country_code": "GE"
-          },
-          "fighter_b": {
-            "id": 228,
-            "slug": "santiago-luna",
-            "name": "Santiago Luna",
-            "nickname": "BorderBoy",
-            "nationality": "Mexico",
-            "country_code": "MX"
-          },
-          "result": {
-            "winner_fighter_id": 228,
-            "method": "Decision - Split",
-            "method_normalized": "decision_split",
-            "finish_detail": "Split",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 29 - 28. 28 - 29."
-          },
-          "referee": "Marc Goddard",
-          "bonus": null
-        },
-        {
-          "id": 93293,
-          "ordering": 7,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Heavyweight",
-          "division_slug": "heavyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 379,
-            "slug": "shamil-gaziev",
-            "name": "Shamil Gaziev",
-            "nickname": null,
-            "nationality": "Russia",
-            "country_code": "RU"
-          },
-          "fighter_b": {
-            "id": 56,
-            "slug": "tallison-teixeira",
-            "name": "Tallison Teixeira",
-            "nickname": "Xicao",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "result": {
-            "winner_fighter_id": 56,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 28 - 29. 28 - 29."
-          },
-          "referee": "Jason Herzog",
-          "bonus": null
-        },
-        {
-          "id": 93259,
-          "ordering": 8,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Flyweight",
-          "division_slug": "flyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 502,
-            "slug": "amir-albazi",
-            "name": "Amir Albazi",
-            "nickname": "The Prince",
-            "nationality": "Iraq",
-            "country_code": "IQ"
-          },
-          "fighter_b": {
-            "id": 234,
-            "slug": "alessandro-costa",
-            "name": "Alessandro Costa",
-            "nickname": "Nono",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "result": {
-            "winner_fighter_id": 502,
-            "method": "Submission",
-            "method_normalized": "submission",
-            "finish_detail": "Rear-Naked Choke",
-            "finish_position": null,
-            "round": 3,
-            "time": "4:34",
-            "time_seconds": 274,
-            "details": "Rear Naked Choke (One-arm RNC)"
-          },
-          "referee": "Mike Beltran",
-          "bonus": "Performance of the Night"
-        },
-        {
-          "id": 93256,
-          "ordering": 9,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Welterweight",
-          "division_slug": "welterweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 64,
-            "slug": "jake-matthews",
-            "name": "Jake Matthews",
-            "nickname": "The Celtic Kid",
-            "nationality": "Australia",
-            "country_code": "AU"
-          },
-          "fighter_b": {
-            "id": 72828,
-            "slug": "tahir-abdullayev",
-            "name": "Tahir Abdullayev",
-            "nickname": "Tank",
-            "nationality": "Azerbaijan",
-            "country_code": "AZ"
-          },
-          "result": {
-            "winner_fighter_id": 72828,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "27 - 30. 27 - 30. 28 - 29."
-          },
-          "referee": "Marc Goddard",
-          "bonus": null
-        },
-        {
-          "id": 93819,
-          "ordering": 10,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Lightweight",
-          "division_slug": "lightweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 1165,
-            "slug": "nikolas-motta",
-            "name": "Nikolas Motta",
-            "nickname": "Iron",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "fighter_b": {
-            "id": 317,
-            "slug": "dom-mar-fan",
-            "name": "Dom Mar Fan",
-            "nickname": "Street Buddha",
-            "nationality": "Australia",
-            "country_code": "AU"
-          },
-          "result": {
-            "winner_fighter_id": 317,
-            "method": "Decision - Unanimous",
-            "method_normalized": "decision_unanimous",
-            "finish_detail": "Unanimous",
-            "finish_position": null,
-            "round": 3,
-            "time": "5:00",
-            "time_seconds": 300,
-            "details": "26 - 30. 26 - 30. 27 - 29."
-          },
-          "referee": "Jason Herzog",
-          "bonus": null
-        },
-        {
-          "id": 93820,
-          "ordering": 11,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Light Heavyweight",
-          "division_slug": "light-heavyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 130,
-            "slug": "diyar-nurgozhay",
-            "name": "Diyar Nurgozhay",
-            "nickname": null,
-            "nationality": "Kazakhstan",
-            "country_code": "KZ"
-          },
-          "fighter_b": {
-            "id": 12369,
-            "slug": "alik-lorenz",
-            "name": "Alik Lorenz",
-            "nickname": null,
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "result": {
-            "winner_fighter_id": 130,
-            "method": "KO/TKO",
-            "method_normalized": "ko_tko",
-            "finish_detail": "Head Kick",
-            "finish_position": "distance",
-            "round": 2,
-            "time": "0:24",
-            "time_seconds": 24,
-            "details": "Kick to Head At Distance"
-          },
-          "referee": "Mike Beltran",
-          "bonus": "Performance of the Night"
-        },
-        {
-          "id": 93886,
-          "ordering": 12,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Lightweight",
-          "division_slug": "lightweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "completed",
-          "fighter_a": {
-            "id": 3535,
-            "slug": "shoaib-yousaf",
-            "name": "Shoaib Yousaf",
-            "nickname": "The Assassin",
-            "nationality": "United Kingdom",
-            "country_code": "GB"
-          },
-          "fighter_b": {
-            "id": 5603,
-            "slug": "john-mitchell",
-            "name": "John Mitchell",
-            "nickname": "The Cork Horse",
-            "nationality": "Ireland",
-            "country_code": "IE"
-          },
-          "result": {
-            "winner_fighter_id": 5603,
-            "method": "KO/TKO",
-            "method_normalized": "ko_tko",
-            "finish_detail": "Knees",
-            "finish_position": "distance",
-            "round": 1,
-            "time": "3:50",
-            "time_seconds": 230,
-            "details": "Knee to Head At Distance"
-          },
-          "referee": "Kerry Hatley",
-          "bonus": "Performance of the Night"
-        }
-      ],
-      "source": "UFCalendar"
-    },
-    {
       "id": 3591,
       "slug": "ufc-fight-night-2026-12-05",
       "name": "UFC Fight Night: Adesanya vs Kopylov",
       "date": "2026-12-05",
       "start_at": "2026-12-05T15:00:00.000Z",
-      "status": "announced",
+      "status": "completed",
       "number": null,
       "is_ppv": false,
       "is_title_card": false,
@@ -578,7 +59,7 @@
           "is_title": false,
           "is_main": true,
           "scheduled_rounds": 5,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 523,
             "slug": "israel-adesanya",
@@ -595,9 +76,19 @@
             "nationality": "Russia",
             "country_code": "RU"
           },
-          "result": null,
-          "referee": null,
-          "bonus": null,
+          "result": {
+            "winner_fighter_id": 19,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "round": 5,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "46 - 49. 47 - 48. 47 - 48."
+          },
+          "referee": "Marc Goddard",
+          "bonus": "Performance of the Night",
           "fighter1_image": "./assets/images/ufc/israel-adesanya.jpg",
           "fighter1_image_credit": "Wikimedia Commons · Ewornod · CC BY-SA 4.0"
         },
@@ -611,7 +102,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 5,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 387,
             "slug": "ian-machado-garry",
@@ -628,9 +119,19 @@
             "nationality": "Ukraine",
             "country_code": "UA"
           },
-          "result": null,
-          "referee": null,
-          "bonus": null
+          "result": {
+            "winner_fighter_id": 387,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "finish_position": "ground",
+            "round": 4,
+            "time": "3:48",
+            "time_seconds": 228,
+            "details": "Punches to Head On Ground"
+          },
+          "referee": "Kerry Hatley",
+          "bonus": "Performance of the Night"
         },
         {
           "id": 94124,
@@ -642,7 +143,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 377,
             "slug": "luke-riley",
@@ -659,8 +160,18 @@
             "nationality": "Brazil",
             "country_code": "BR"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 377,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
+          },
+          "referee": "Loïc Pora",
           "bonus": null
         },
         {
@@ -704,7 +215,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 22100,
             "slug": "levan-chokheli",
@@ -721,8 +232,18 @@
             "nationality": "Germany",
             "country_code": "DE"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 22100,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "29 - 28. 27 - 30. 28 - 29."
+          },
+          "referee": "Eric McMahon",
           "bonus": null
         },
         {
@@ -735,7 +256,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 306,
             "slug": "mairon-santos",
@@ -752,9 +273,19 @@
             "nationality": "Kyrgyzstan",
             "country_code": "KG"
           },
-          "result": null,
-          "referee": null,
-          "bonus": null
+          "result": {
+            "winner_fighter_id": 306,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Head Kick",
+            "finish_position": "distance",
+            "round": 2,
+            "time": "0:44",
+            "time_seconds": 44,
+            "details": "Kick to Head At Distance"
+          },
+          "referee": "Marc Goddard",
+          "bonus": "Performance of the Night"
         },
         {
           "id": 93766,
@@ -766,7 +297,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 11127,
             "slug": "magomed-tuchalov",
@@ -783,8 +314,18 @@
             "nationality": "Moldova",
             "country_code": "MD"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 11127,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
+          },
+          "referee": "Loïc Pora",
           "bonus": null
         },
         {
@@ -797,7 +338,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 143,
             "slug": "uran-satybaldiev",
@@ -814,8 +355,18 @@
             "nationality": "Russia",
             "country_code": "RU"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 143,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "finish_position": "ground",
+            "round": 2,
+            "time": "4:03",
+            "time_seconds": 243,
+            "details": "Punches to Head On Ground"
+          },
+          "referee": "Aaron Wallace",
           "bonus": null
         },
         {
@@ -828,7 +379,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 13875,
             "slug": "abdul-hussein",
@@ -845,8 +396,18 @@
             "nationality": "Spain",
             "country_code": "ES"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 13875,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
+          },
+          "referee": "Kerry Hatley",
           "bonus": null
         },
         {
@@ -859,7 +420,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 16,
             "slug": "mateusz-rebecki",
@@ -876,8 +437,18 @@
             "nationality": "Brazil",
             "country_code": "BR"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 2765,
+            "method": "KO/TKO",
+            "method_normalized": "ko_tko",
+            "finish_detail": "Punches",
+            "finish_position": "back control",
+            "round": 2,
+            "time": "4:01",
+            "time_seconds": 241,
+            "details": "Punches to Head From Back Control"
+          },
+          "referee": "Eric McMahon",
           "bonus": null
         },
         {
@@ -960,7 +531,7 @@
             "details": "Triangle Choke From Bottom Guard"
           },
           "referee": "Aaron Wallace",
-          "bonus": null
+          "bonus": "Performance of the Night"
         },
         {
           "id": 93770,
@@ -1535,7 +1106,417 @@
       "main_card_at": "2027-01-17T01:00:00.000Z",
       "prelims_at": "2027-01-16T22:00:00.000Z",
       "early_prelims_at": null,
-      "fights": [],
+      "fights": [
+        {
+          "id": 93823,
+          "ordering": 1,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Featherweight",
+          "division_slug": "featherweight",
+          "is_title": false,
+          "is_main": true,
+          "scheduled_rounds": 5,
+          "status": "announced",
+          "fighter_a": {
+            "id": 1116,
+            "slug": "yair-rodriguez",
+            "name": "Yair Rodriguez",
+            "nickname": "El Pantera",
+            "nationality": "Mexico",
+            "country_code": "MX"
+          },
+          "fighter_b": {
+            "id": 112,
+            "slug": "steve-garcia",
+            "name": "Steve Garcia",
+            "nickname": "Mean Machine",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null,
+          "fighter1_image": "./assets/images/ufc/yair-rodriguez.jpg",
+          "fighter1_image_credit": "Wikimedia Commons · Gobierno CDMX · CC0",
+          "fighter2_image": "./assets/images/ufc/steve-garcia.jpg",
+          "fighter2_image_credit": "Wikimedia Commons · John Manard · CC BY-SA 4.0"
+        },
+        {
+          "id": 93824,
+          "ordering": 2,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Welterweight",
+          "division_slug": "welterweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 761,
+            "slug": "daniel-rodriguez",
+            "name": "Daniel Rodriguez",
+            "nickname": "D-Rod",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 4967,
+            "slug": "roberto-soldic",
+            "name": "Roberto Soldic",
+            "nickname": "Robocop",
+            "nationality": "Croatia",
+            "country_code": "HR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null,
+          "fighter1_image": "./assets/images/ufc/daniel-rodriguez.jpg",
+          "fighter1_image_credit": "Wikimedia Commons · Air Force Tech. Sgt. Adam M. Stump · Public domain"
+        },
+        {
+          "id": 93875,
+          "ordering": 3,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Welterweight",
+          "division_slug": "welterweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 491,
+            "slug": "geoff-neal",
+            "name": "Geoff Neal",
+            "nickname": "Handz of Steel",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 537,
+            "slug": "chris-curtis",
+            "name": "Chris Curtis",
+            "nickname": "Action-Man",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93825,
+          "ordering": 4,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Welterweight",
+          "division_slug": "welterweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 485,
+            "slug": "chidi-njokuani",
+            "name": "Chidi Njokuani",
+            "nickname": "Bang Bang",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 520,
+            "slug": "ignacio-bahamondes",
+            "name": "Ignacio Bahamondes",
+            "nickname": "La Jaula",
+            "nationality": "Chile",
+            "country_code": "CL"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93876,
+          "ordering": 5,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 556,
+            "slug": "ryan-spann",
+            "name": "Ryan Spann",
+            "nickname": "Superman",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 437,
+            "slug": "louie-sutherland",
+            "name": "Louie Sutherland",
+            "nickname": "Vanilla Gorilla",
+            "nationality": "Scotland",
+            "country_code": null
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93877,
+          "ordering": 6,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 344,
+            "slug": "kennedy-nzechukwu",
+            "name": "Kennedy Nzechukwu",
+            "nickname": "Chosen",
+            "nationality": "Nigeria",
+            "country_code": "NG"
+          },
+          "fighter_b": {
+            "id": 206,
+            "slug": "elisha-ellison",
+            "name": "Elisha Ellison",
+            "nickname": "The Snack Panther",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93878,
+          "ordering": 7,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Middleweight",
+          "division_slug": "middleweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 758,
+            "slug": "gilbert-urbina",
+            "name": "Gilbert Urbina",
+            "nickname": "The RGV Bad Boy",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 563,
+            "slug": "robert-valentin",
+            "name": "Robert Valentin",
+            "nickname": "Robzilla",
+            "nationality": "Switzerland",
+            "country_code": "CH"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93879,
+          "ordering": 8,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Flyweight",
+          "division_slug": "flyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 222,
+            "slug": "alden-coria",
+            "name": "Alden Coria",
+            "nickname": "Cobra",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 21764,
+            "slug": "michael-aljarouj",
+            "name": "Michael Aljarouj",
+            "nickname": "The Soldier",
+            "nationality": "France",
+            "country_code": "FR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93880,
+          "ordering": 9,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Lightweight",
+          "division_slug": "lightweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 243,
+            "slug": "diego-ferreira",
+            "name": "Diego Ferreira",
+            "nickname": null,
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "fighter_b": {
+            "id": 573,
+            "slug": "marquel-mederos",
+            "name": "MarQuel Mederos",
+            "nickname": null,
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93881,
+          "ordering": 10,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Lightweight",
+          "division_slug": "lightweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 102567,
+            "slug": "magomed-zaynukov",
+            "name": "Magomed Zaynukov",
+            "nickname": "Wild Chanko",
+            "nationality": "Russia",
+            "country_code": "RU"
+          },
+          "fighter_b": {
+            "id": 87778,
+            "slug": "piero-guaylupo",
+            "name": "Piero Guaylupo",
+            "nickname": "El Lobo",
+            "nationality": "Peru",
+            "country_code": "PE"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93882,
+          "ordering": 11,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Bantamweight",
+          "division_slug": "bantamweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 102761,
+            "slug": "john-garza",
+            "name": "John Garza",
+            "nickname": "Mowgli",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 2786,
+            "slug": "toshiomi-kazama",
+            "name": "Toshiomi Kazama",
+            "nickname": null,
+            "nationality": "Japan",
+            "country_code": "JP"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93883,
+          "ordering": 12,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 337,
+            "slug": "steven-asplund",
+            "name": "Steven Asplund",
+            "nickname": "Concrete",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 561,
+            "slug": "gokhan-saricam",
+            "name": "Gokhan Saricam",
+            "nickname": null,
+            "nationality": "Turkey",
+            "country_code": "TR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93884,
+          "ordering": 13,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Women's Strawweight",
+          "division_slug": "womens-strawweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 131,
+            "slug": "sam-hughes",
+            "name": "Sam Hughes",
+            "nickname": "Sampage",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 164,
+            "slug": "karolina-kowalkiewicz",
+            "name": "Karolina Kowalkiewicz",
+            "nickname": null,
+            "nationality": "Poland",
+            "country_code": "PL"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        }
+      ],
       "source": "UFCalendar"
     },
     {
@@ -1652,5 +1633,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-05T17:14:31Z"
+  "last_updated": "2026-12-06T01:41:57Z"
 }
