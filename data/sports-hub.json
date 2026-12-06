@@ -5861,57 +5861,59 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 3,
+    "attempted": 4,
     "found": 159,
     "missing": 697,
-    "rejected": 1,
+    "rejected": 0,
     "by_sport": {
       "ufc": {
-        "attempted": 3,
+        "attempted": 4,
         "found": 0,
-        "missing": 3,
+        "missing": 4,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Song Yadong",
-        "queries": 4,
+        "name": "Payton Talbott",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Umar Nurmagomedov",
-        "queries": 4,
-        "candidate_files": 1,
+        "name": "Karol Rosa",
+        "queries": 3,
+        "candidate_files": 0,
         "accepted": 0,
-        "rejections": {
-          "exact_name_pair_not_matched": 1
-        }
+        "rejections": {}
       },
       {
-        "name": "Payton Talbott",
-        "queries": 2,
+        "name": "Michelle Montague",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Macy Chiasson",
+        "queries": 1,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "rejection_reasons": {
-      "exact_name_pair_not_matched": 1
-    },
-    "checked_at": "2026-12-06T02:37:10Z",
+    "checked_at": "2026-12-06T11:33:30Z",
     "library_entries": 140,
     "newly_found": 0,
-    "cumulative_attempted": 519,
+    "cumulative_attempted": 523,
     "cumulative_found": 140,
-    "cumulative_missing": 379,
+    "cumulative_missing": 383,
     "cumulative_rejected": 441,
-    "batch_number": 98,
-    "last_batch_at": "2026-12-06T02:37:10Z",
-    "last_successful_batch_at": "2026-12-06T02:37:10Z",
-    "last_rate_limited_at": "2026-12-06T02:37:10Z",
+    "batch_number": 99,
+    "last_batch_at": "2026-12-06T11:33:30Z",
+    "last_successful_batch_at": "2026-12-06T11:33:30Z",
+    "last_rate_limited_at": "2026-12-06T11:33:30Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 462,
