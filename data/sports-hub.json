@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -3365,12 +3385,32 @@
             {
               "rank": 5,
               "name": "Mario Bautista",
-              "image_url": null
+              "image_url": "./assets/images/ufc/mario-bautista.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Mario_Bautista_(2019).png",
+              "image_credit": "Wikimedia Commons · NotimexTV · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Mario Bautista",
+              "image_verified_at": "2026-11-22T08:37:38Z",
+              "image_local_path": "assets/images/ufc/mario-bautista.png"
             },
             {
               "rank": 6,
               "name": "Cory Sandhagen",
-              "image_url": null
+              "image_url": "./assets/images/ufc/cory-sandhagen.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Cory_Sandhagen_at_UFC_Fight_Night_143.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Cory Sandhagen",
+              "image_verified_at": "2026-11-22T08:37:38Z",
+              "image_local_path": "assets/images/ufc/cory-sandhagen.jpg"
             },
             {
               "rank": 7,
@@ -3380,27 +3420,77 @@
             {
               "rank": 8,
               "name": "David Martinez",
-              "image_url": null
+              "image_url": "./assets/images/ufc/david-martinez.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:David_Martinez_Gotham_v_Portland_28_August_2026-008.jpg",
+              "image_credit": "Wikimedia Commons · Bryan Berlin · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "search:David Martinez",
+              "image_verified_at": "2026-11-09T12:52:30Z",
+              "image_local_path": "assets/images/ufc/david-martinez.jpg"
             },
             {
               "rank": 9,
               "name": "Aiemann Zahabi",
-              "image_url": null
+              "image_url": "./assets/images/ufc/aiemann-zahabi.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Aiemann_Zahabi.png",
+              "image_credit": "Wikimedia Commons · MM-eh · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Aiemann Zahabi",
+              "image_verified_at": "2026-11-09T00:10:34Z",
+              "image_local_path": "assets/images/ufc/aiemann-zahabi.png",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 10,
               "name": "Raul Rosas Jr.",
-              "image_url": null
+              "image_url": "./assets/images/ufc/raul-rosas-jr.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Rosas_Jr._2024.png",
+              "image_credit": "Wikimedia Commons · Chamatkar Sandhu · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Raúl Rosas Jr.",
+              "image_verified_at": "2026-11-09T00:10:34Z",
+              "image_local_path": "assets/images/ufc/raul-rosas-jr.png",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 11,
               "name": "Marlon Vera",
-              "image_url": null
+              "image_url": "./assets/images/ufc/marlon-vera.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Condecoraci%C3%B3n_a_Marlon_Vera.jpg",
+              "image_credit": "Wikimedia Commons · Asamblea Nacional del Ecuador · CC BY-SA 2.0",
+              "image_license": "CC BY-SA 2.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Marlon Vera",
+              "image_verified_at": "2026-11-09T00:10:34Z",
+              "image_local_path": "assets/images/ufc/marlon-vera.jpg",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 12,
               "name": "Deiveson Figueiredo",
-              "image_url": null
+              "image_url": "./assets/images/ufc/deiveson-figueiredo.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Deiveson_Figueiredo_2024.jpg",
+              "image_credit": "Wikimedia Commons · Show Me The Money · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Deiveson Figueiredo",
+              "image_verified_at": "2026-11-09T00:10:34Z",
+              "image_local_path": "assets/images/ufc/deiveson-figueiredo.jpg",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 12,
@@ -5771,32 +5861,87 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 516,
-    "found": 153,
-    "missing": 399,
-    "rejected": 440,
-    "by_sport": {},
+    "attempted": 3,
+    "found": 159,
+    "missing": 697,
+    "rejected": 1,
+    "by_sport": {
+      "ufc": {
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Song Yadong",
+        "queries": 4,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Umar Nurmagomedov",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Payton Talbott",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-06T02:37:10Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 519,
+    "cumulative_found": 140,
+    "cumulative_missing": 379,
+    "cumulative_rejected": 441,
+    "batch_number": 98,
+    "last_batch_at": "2026-12-06T02:37:10Z",
+    "last_successful_batch_at": "2026-12-06T02:37:10Z",
+    "last_rate_limited_at": "2026-12-06T02:37:10Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 462,
+        "with_image": 0,
+        "missing": 462
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 69,
-        "missing": 137
+        "with_image": 76,
+        "missing": 130
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5804,16 +5949,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-06T01:41:57Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 376,
-    "cumulative_rejected": 440,
-    "batch_number": 97,
-    "last_batch_at": "2026-12-05T21:25:16Z",
-    "last_successful_batch_at": "2026-12-05T21:25:16Z",
-    "last_rate_limited_at": "2026-12-05T21:25:16Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-06T01:41:57Z"
