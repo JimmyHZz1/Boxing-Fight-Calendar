@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -3536,7 +3556,17 @@
             {
               "rank": 4,
               "name": "Jean Silva",
-              "image_url": null
+              "image_url": "./assets/images/ufc/jean-silva.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Jean_Silva_(54451587575).jpg",
+              "image_credit": "Wikimedia Commons · The White House · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Jean Silva",
+              "image_verified_at": "2026-11-23T12:14:35Z",
+              "image_local_path": "assets/images/ufc/jean-silva.jpg"
             },
             {
               "rank": 5,
@@ -3551,12 +3581,32 @@
             {
               "rank": 7,
               "name": "Arnold Allen",
-              "image_url": null
+              "image_url": "./assets/images/ufc/arnold-allen.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Arnold_Allen_at_UFC_Fight_Night_147_in_London.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Arnold Allen",
+              "image_verified_at": "2026-11-23T12:14:35Z",
+              "image_local_path": "assets/images/ufc/arnold-allen.jpg"
             },
             {
               "rank": 8,
               "name": "Yair Rodriguez",
-              "image_url": null
+              "image_url": "./assets/images/ufc/yair-rodriguez.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Carrera_con_Yair_%22Pantera%22_Rodr%C3%ADguez_-i---i-_(30139082833).jpg",
+              "image_credit": "Wikimedia Commons · Gobierno CDMX · CC0",
+              "image_license": "CC0",
+              "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "image_source": "Wikimedia Commons",
+              "image_match_score": 1,
+              "image_match_method": "category:Category:Yair Rodríguez",
+              "image_verified_at": "2026-11-09T06:14:52Z",
+              "image_local_path": "assets/images/ufc/yair-rodriguez.jpg",
+              "image_source_class": "licensed-third-party"
             },
             {
               "rank": 9,
@@ -3566,12 +3616,31 @@
             {
               "rank": 10,
               "name": "Steve Garcia",
-              "image_url": null
+              "image_url": "./assets/images/ufc/steve-garcia.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Steve_Garcia_GalaxyCon_Oklahoma_City_052026-2.jpg",
+              "image_credit": "Wikimedia Commons · John Manard · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "search:Steve Garcia",
+              "image_verified_at": "2026-11-09T12:52:42Z",
+              "image_local_path": "assets/images/ufc/steve-garcia.jpg"
             },
             {
               "rank": 11,
               "name": "Aaron Pico",
-              "image_url": null
+              "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Wrestler_Aaron_Pico_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Wrestler_Aaron_Pico_2014.png",
+              "image_credit": "Wikimedia Commons · WrestlingSavesLives · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Aaron Pico",
+              "image_verified_at": "2026-11-24T00:13:22Z"
             },
             {
               "rank": 12,
@@ -5792,32 +5861,94 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 531,
-    "found": 155,
-    "missing": 397,
-    "rejected": 441,
-    "by_sport": {},
+    "attempted": 4,
+    "found": 159,
+    "missing": 610,
+    "rejected": 1,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Lerone Murphy",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Aljamain Sterling",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Youssef Zalal",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Natalia Silva",
+        "queries": 0,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-07T11:22:15Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 535,
+    "cumulative_found": 140,
+    "cumulative_missing": 395,
+    "cumulative_rejected": 442,
+    "batch_number": 102,
+    "last_batch_at": "2026-12-07T11:22:15Z",
+    "last_successful_batch_at": "2026-12-07T11:22:15Z",
+    "last_rate_limited_at": "2026-12-07T11:22:15Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 375,
+        "with_image": 0,
+        "missing": 375
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 71,
-        "missing": 135
+        "with_image": 76,
+        "missing": 130
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5825,16 +5956,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-07T08:16:25Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 391,
-    "cumulative_rejected": 441,
-    "batch_number": 101,
-    "last_batch_at": "2026-12-07T01:59:27Z",
-    "last_successful_batch_at": "2026-12-07T01:59:27Z",
-    "last_rate_limited_at": "2026-12-07T01:59:27Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-07T08:16:25Z"
