@@ -6,51 +6,6 @@
   ],
   "events": [
     {
-      "id": "ev_MSEBQR",
-      "name": "Players Championship Finals, 27 Nov 2026",
-      "date": "2026-11-27",
-      "start_at": null,
-      "end_date": null,
-      "status": "completed",
-      "organiser": "pdc",
-      "tier": "majors",
-      "venue": null,
-      "matches": 32,
-      "competition_id": "cp_AYNEY5",
-      "source": "Darts API",
-      "source_url": "https://www.pdc.tv/calendar"
-    },
-    {
-      "id": "ev_SKQ2RR",
-      "name": "Players Championship Finals, 28 Nov 2026",
-      "date": "2026-11-28",
-      "start_at": null,
-      "end_date": null,
-      "status": "completed",
-      "organiser": "pdc",
-      "tier": "majors",
-      "venue": null,
-      "matches": 24,
-      "competition_id": "cp_AYNEY5",
-      "source": "Darts API",
-      "source_url": "https://www.pdc.tv/calendar"
-    },
-    {
-      "id": "ev_V33V1D",
-      "name": "Players Championship Finals, 29 Nov 2026",
-      "date": "2026-11-29",
-      "start_at": null,
-      "end_date": null,
-      "status": "completed",
-      "organiser": "pdc",
-      "tier": "majors",
-      "venue": null,
-      "matches": 7,
-      "competition_id": "cp_AYNEY5",
-      "source": "Darts API",
-      "source_url": "https://www.pdc.tv/calendar"
-    },
-    {
       "id": "pdc-2026-27-world-championship",
       "name": "2026/27 World Championship",
       "date": "2026-12-11",
@@ -64,375 +19,753 @@
     }
   ],
   "notice": "Main televised PDC tournaments only. The Darts API supplies available event records; official PDC calendar dates fill gaps in upcoming headline events. U23, youth, development, affiliate, qualifier and non-televised Players Championship events are excluded.",
-  "sync_attempted_at": "2026-11-30T17:00:36Z",
-  "data_status": "current",
+  "sync_attempted_at": "2026-12-07T17:08:13Z",
+  "data_status": "fallback",
   "results": [
     {
-      "match_id": "mt_0FCWMB5TD9PFKK5DQX1Z",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
+      "match_id": "mt_0GZM83QT2DNK2HCW9VSE",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
-        "name": "Jermaine Wattimena",
-        "score": 5
+        "name": "Rob Owen",
+        "score": 6
       },
       "loser": {
-        "name": "Alan Soutar",
+        "name": "Tom Bissell",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": null,
+      "competition_id": null,
+      "event_name": "Players Championship Finals",
+      "event_tier": null
+    },
+    {
+      "match_id": "mt_0ERVV2TTTG3KDFZ2AA2K",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Damon Heta",
+        "score": 6
+      },
+      "loser": {
+        "name": "Krzysztof Ratajski",
         "score": 4
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_09ECD5S9AK6VHX1KDPGJ",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
+      "match_id": "mt_02VC6308CYHFBB2DYYFJ",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
-        "name": "Rob Cross",
-        "score": 5
+        "name": "Ryan Searle",
+        "score": 6
       },
       "loser": {
-        "name": "Anton Ostlund",
+        "name": "Brendan Dolan",
         "score": 1
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1YX03TAMN3X6GQDYBQ8K",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
+      "match_id": "mt_1E8VVRBN3V25WEBB51NH",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
-        "name": "Cameron Menzies",
-        "score": 5
+        "name": "Tommy Morris",
+        "score": 6
       },
       "loser": {
+        "name": "Callan Rydz",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0HHZXGEFYZF657Y06MWZ",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Mickey Mansell",
+        "score": 6
+      },
+      "loser": {
+        "name": "Rob Cross",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0JFKXW817F24T5PPW8HM",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Jonny Clayton",
+        "score": 6
+      },
+      "loser": {
+        "name": "Tom Sykes",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0TR1VAQ5HXXT0E8WYG6Z",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Beau Greaves",
+        "score": 6
+      },
+      "loser": {
+        "name": "Christian Kist",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0D5TAM5VNPQJ7Z11K803",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Jeffrey de Graaf",
+        "score": 6
+      },
+      "loser": {
+        "name": "Gian van Veen",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0829M57Q0W0SJN3KYKY7",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
         "name": "Stephen Bunting",
+        "score": 6
+      },
+      "loser": {
+        "name": "Max Hopp",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1VVEF2G9D34JZD8140Z6",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Robert Owen",
+        "score": 6
+      },
+      "loser": {
+        "name": "Tom Bissell",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_04WXJFD2RNB8C4B1X8X6",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Justin Hood",
+        "score": 6
+      },
+      "loser": {
+        "name": "James Wade",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1M2HGD34WWGDDHPQ61Y1",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Luke Humphries",
+        "score": 6
+      },
+      "loser": {
+        "name": "Darryl Pilgrim",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0J7A8DKPEQZW41PHFVHC",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Bradley Brooks",
+        "score": 6
+      },
+      "loser": {
+        "name": "Andrew Gilding",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_04VD6CAG3MTMDPDP88BG",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Joe Cullen",
+        "score": 6
+      },
+      "loser": {
+        "name": "Richard Veenstra",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1AXJDAGQHVZ710MC0AE5",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Kim Huybrechts",
+        "score": 6
+      },
+      "loser": {
+        "name": "Joe Hunt",
         "score": 2
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_0MNKMGM252DQ2D60WQ5P",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
+      "match_id": "mt_1HAERX73W5AD5J3CY1D8",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
+        "name": "Gabriel Clemens",
+        "score": 6
+      },
+      "loser": {
+        "name": "Dave Chisnall",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_17QWRNW6GHHB3VEPACCP",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Michael Smith",
+        "score": 6
+      },
+      "loser": {
+        "name": "Ross Smith",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0146A3B69SR1EJ8GDY5E",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Niels Zonneveld",
+        "score": 6
+      },
+      "loser": {
         "name": "Niko Springer",
-        "score": 5
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_05WNPZB831ZZZWKMA2CX",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Michael van Gerwen",
+        "score": 6
+      },
+      "loser": {
+        "name": "Connor Scutt",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0QSF5PYA76ZC4BCEF2KZ",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Henry Coates",
+        "score": 6
       },
       "loser": {
         "name": "Wessel Nijman",
         "score": 3
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1XWKVY8M34J3C6NGCV85",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
+      "match_id": "mt_1TQPYNK3TXE76S8D30DP",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
-        "name": "Kevin Doets",
-        "score": 5
-      },
-      "loser": {
-        "name": "Tommy Morris",
-        "score": 1
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_15PZBNSFGW29MFE33NGE",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
-      "winner": {
-        "name": "Ryan Searle",
-        "score": 5
-      },
-      "loser": {
-        "name": "Andrew Gilding",
-        "score": 1
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_0Y7F9XD7E3W6AP2J7KVA",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
-      "winner": {
-        "name": "Niels Zonneveld",
-        "score": 5
-      },
-      "loser": {
-        "name": "Luke Littler",
-        "score": 4
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_1MEN1TN033V26J1761RT",
-      "played_on": "2026-11-16",
-      "round": "last_32_group",
-      "winner": {
-        "name": "Gerwyn Price",
-        "score": 5
-      },
-      "loser": {
-        "name": "Sebastian Bialecki",
-        "score": 2
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_1ARP04FF31N1XX8MJ9ME",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Martin Schindler",
-        "score": 5
-      },
-      "loser": {
-        "name": "Chris Dobey",
-        "score": 3
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_0F83B1QSMEB2Y41Q8SGH",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Nathan Aspinall",
-        "score": 5
-      },
-      "loser": {
         "name": "Karel Sedláček",
-        "score": 0
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_136HZKW1H77N3QQ0RV0B",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Gian van Veen",
-        "score": 5
+        "score": 6
       },
       "loser": {
-        "name": "Bradley Brooks",
-        "score": 2
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_11FVA9VZAJ1KT7NS9VR9",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Luke Humphries",
-        "score": 5
-      },
-      "loser": {
-        "name": "Joe Cullen",
-        "score": 2
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_03M4AT72KMSY0JE3K1S7",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Gabriel Clemens",
-        "score": 5
-      },
-      "loser": {
-        "name": "Rusty-Jake Rodriguez",
-        "score": 3
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_0W9FAQC509XM29EMXMCG",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Tom Sykes",
-        "score": 5
-      },
-      "loser": {
-        "name": "Krzysztof Ratajski",
-        "score": 1
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_1SXN6Z7T3C78CJPGWZXZ",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "James Wade",
-        "score": 5
-      },
-      "loser": {
-        "name": "Ricky Evans",
-        "score": 0
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_0VV34D5J631PQW61XVQY",
-      "played_on": "2026-11-17",
-      "round": "final",
-      "winner": {
-        "name": "Michael van Gerwen",
-        "score": 5
-      },
-      "loser": {
-        "name": "Jeffrey de Graaf",
+        "name": "Gary Anderson",
         "score": 4
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_0XKS8NQS02M1FGEJ1ZJB",
-      "played_on": "2026-11-18",
-      "round": "last_16",
+      "match_id": "mt_17DYN6RDJWHBD0H4GETK",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Sebastian Bialecki",
+        "score": 6
+      },
+      "loser": {
+        "name": "Gerwyn Price",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1RMD96R11QQGC0A96KX8",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
         "name": "Jermaine Wattimena",
-        "score": 10
+        "score": 6
       },
       "loser": {
-        "name": "Luke Littler",
-        "score": 8
+        "name": "Keane Barry",
+        "score": 5
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_0BQRCZWZ20GAF0EBRB4P",
-      "played_on": "2026-11-18",
-      "round": "last_16",
+      "match_id": "mt_1M1F7BG3CGNQHJP0V57S",
+      "played_on": "2026-11-27",
+      "round": "last_64",
       "winner": {
-        "name": "Niko Springer",
-        "score": 10
+        "name": "Danny Noppert",
+        "score": 6
       },
       "loser": {
-        "name": "Rob Cross",
-        "score": 8
+        "name": "Scott Williams",
+        "score": 2
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1K910ZWY8Q3V6WVF5Z98",
-      "played_on": "2026-11-18",
+      "match_id": "mt_19GKQ5T2GK1C2AD42AC9",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "James Hurrell",
+        "score": 6
+      },
+      "loser": {
+        "name": "William O'Connor",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1QY9APE2KYKPXF8BMP2Y",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Kevin Doets",
+        "score": 6
+      },
+      "loser": {
+        "name": "Ritchie Edhouse",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0FNAZA5WPDQH2P3S0JMZ",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Martin Schindler",
+        "score": 6
+      },
+      "loser": {
+        "name": "Charlie Manby",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0NB32EY9FWNFS9W4S7X7",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Luke Woodhouse",
+        "score": 6
+      },
+      "loser": {
+        "name": "Alexander Merkx",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1ACVK9AE9RQ4G8P1CW4K",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Maik Kuivenhoven",
+        "score": 6
+      },
+      "loser": {
+        "name": "Daryl Gurney",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1M18VNGVTDP05AZRA0F9",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Chris Dobey",
+        "score": 6
+      },
+      "loser": {
+        "name": "Mike De Decker",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_12TGP0Y0JBZV8CEP482J",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Darius Labanauskas",
+        "score": 6
+      },
+      "loser": {
+        "name": "Cristo Reyes",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1D2Z1BD011Z7SAR90BXB",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Dirk van Duijvenbode",
+        "score": 6
+      },
+      "loser": {
+        "name": "Alan Soutar",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_19DW2D9DK92NAP478YA3",
+      "played_on": "2026-11-27",
+      "round": "last_64",
+      "winner": {
+        "name": "Cameron Menzies",
+        "score": 6
+      },
+      "loser": {
+        "name": "Mensur Suljović",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_MSEBQR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 27 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1EYXDQP4VPM77G1MC957",
+      "played_on": "2026-11-27",
+      "round": "last_48",
+      "winner": {
+        "name": "Harry Lane",
+        "score": 3
+      },
+      "loser": {
+        "name": "Declan Bailey",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_DQR6A7",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 27 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0VK9KVVW78ATP3KJ8PSM",
+      "played_on": "2026-11-27",
+      "round": "last_48",
+      "winner": {
+        "name": "Dennis Nilsson",
+        "score": 3
+      },
+      "loser": {
+        "name": "Carsten Hoffmann",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_DQR6A7",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 27 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_08SE3JQ96W5B9PHV7NA5",
+      "played_on": "2026-11-27",
+      "round": "last_48",
+      "winner": {
+        "name": "Franko Giuliani",
+        "score": 3
+      },
+      "loser": {
+        "name": "Joey Lynaugh",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_DQR6A7",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 27 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_15H0PGFXQ8BFRG8EYWG0",
+      "played_on": "2026-11-27",
+      "round": "last_48",
+      "winner": {
+        "name": "David Davies",
+        "score": 3
+      },
+      "loser": {
+        "name": "Jeff Smith",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_DQR6A7",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 27 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1KJ2ECZPXY5VPK3ZV5ES",
+      "played_on": "2026-11-27",
+      "round": "last_48",
+      "winner": {
+        "name": "Terry Jun Hao Tan",
+        "score": 3
+      },
+      "loser": {
+        "name": "Matt Clark",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_DQR6A7",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 27 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1CNJF9GHTFYN9KCCQ32C",
+      "played_on": "2026-11-27",
+      "round": "last_48",
+      "winner": {
+        "name": "Petri Rasmus",
+        "score": 3
+      },
+      "loser": {
+        "name": "Ryusei Azemoto",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_DQR6A7",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 27 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_04TVN1X4XSRGTFX0FDYX",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Beau Greaves",
+        "score": 6
+      },
+      "loser": {
+        "name": "Rob Owen",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": null,
+      "competition_id": null,
+      "event_name": "Players Championship Finals",
+      "event_tier": null
+    },
+    {
+      "match_id": "mt_0S750J9WXDNEADZ22GC3",
+      "played_on": "2026-11-28",
       "round": "last_16",
       "winner": {
-        "name": "Gerwyn Price",
+        "name": "Kevin Doets",
         "score": 10
       },
       "loser": {
-        "name": "Ryan Searle",
+        "name": "Maik Kuivenhoven",
         "score": 7
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1P8X9NR0YVAZXC76QJ5J",
-      "played_on": "2026-11-18",
+      "match_id": "mt_06A9XHF7CF03WDBG2KGM",
+      "played_on": "2026-11-28",
       "round": "last_16",
       "winner": {
-        "name": "Kevin Doets",
-        "score": 10
-      },
-      "loser": {
-        "name": "Cameron Menzies",
-        "score": 5
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_0EH26RSB8CMN2XGAB0TZ",
-      "played_on": "2026-11-19",
-      "round": "last_16",
-      "winner": {
-        "name": "Tom Sykes",
+        "name": "Jonny Clayton",
         "score": 10
       },
       "loser": {
@@ -440,198 +773,1135 @@
         "score": 9
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1KQTMG042M62AQM3DDXR",
-      "played_on": "2026-11-19",
+      "match_id": "mt_018799Q4N2YSHYZHGAM6",
+      "played_on": "2026-11-28",
+      "round": "last_16",
+      "winner": {
+        "name": "Mickey Mansell",
+        "score": 10
+      },
+      "loser": {
+        "name": "Kim Huybrechts",
+        "score": 7
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0M7QFHQBS0XDX0V0Y31Q",
+      "played_on": "2026-11-28",
+      "round": "last_16",
+      "winner": {
+        "name": "Tommy Morris",
+        "score": 10
+      },
+      "loser": {
+        "name": "Ryan Searle",
+        "score": 7
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_164HY4MX5MNDVGE9VF2B",
+      "played_on": "2026-11-28",
+      "round": "last_16",
+      "winner": {
+        "name": "Stephen Bunting",
+        "score": 10
+      },
+      "loser": {
+        "name": "Sebastian Bialecki",
+        "score": 9
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1E5SAH9QAMTMCEMZW002",
+      "played_on": "2026-11-28",
       "round": "last_16",
       "winner": {
         "name": "Michael van Gerwen",
         "score": 10
       },
       "loser": {
-        "name": "James Wade",
-        "score": 8
+        "name": "Chris Dobey",
+        "score": 3
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_194FB87BJ22RJTWC59SQ",
-      "played_on": "2026-11-19",
+      "match_id": "mt_12NRKG3DT9T0KFN508PV",
+      "played_on": "2026-11-28",
       "round": "last_16",
       "winner": {
-        "name": "Gian van Veen",
-        "score": 10
-      },
-      "loser": {
         "name": "Martin Schindler",
-        "score": 7
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_1AAKWTNBDY0NRPA20SZS",
-      "played_on": "2026-11-19",
-      "round": "last_16",
-      "winner": {
-        "name": "Nathan Aspinall",
         "score": 10
       },
       "loser": {
         "name": "Gabriel Clemens",
-        "score": 7
+        "score": 9
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_18DRMDJHKYE3SZR8RR2P",
-      "played_on": "2026-11-20",
-      "round": "other",
+      "match_id": "mt_0861N2QHHF3SHAQVZNE2",
+      "played_on": "2026-11-28",
+      "round": "last_16",
+      "winner": {
+        "name": "Niels Zonneveld",
+        "score": 10
+      },
+      "loser": {
+        "name": "Beau Greaves",
+        "score": 6
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0SE7SGRM1R0AF489M2EX",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Mickey Mansell",
+        "score": 6
+      },
+      "loser": {
+        "name": "Karel Sedláček",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_038JGBKC1BJP7R7C7AYP",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Stephen Bunting",
+        "score": 6
+      },
+      "loser": {
+        "name": "Luke Woodhouse",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_07050RDEH5M2JF8191PC",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Gabriel Clemens",
+        "score": 6
+      },
+      "loser": {
+        "name": "Henry Coates",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0Y5NDGGX7VKRSB5QX9KF",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Niels Zonneveld",
+        "score": 6
+      },
+      "loser": {
+        "name": "Michael Smith",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1FWPZ2YNN203TXAASSNG",
+      "played_on": "2026-11-28",
+      "round": "last_32",
       "winner": {
         "name": "Kevin Doets",
-        "score": 16
+        "score": 6
+      },
+      "loser": {
+        "name": "Justin Hood",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0E5H0TH1H8Q2SP9E823C",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Ryan Searle",
+        "score": 6
       },
       "loser": {
         "name": "Jermaine Wattimena",
-        "score": 7
+        "score": 3
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1RSME94YV9BP81E5TSDW",
-      "played_on": "2026-11-20",
-      "round": "other",
+      "match_id": "mt_03D8GPPKSFRM24N687SX",
+      "played_on": "2026-11-28",
+      "round": "last_32",
       "winner": {
-        "name": "Gerwyn Price",
-        "score": 16
+        "name": "Beau Greaves",
+        "score": 6
       },
       "loser": {
-        "name": "Niko Springer",
-        "score": 15
+        "name": "Robert Owen",
+        "score": 4
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_00JXR6P25E1D7QS06SYE",
-      "played_on": "2026-11-21",
-      "round": "other",
+      "match_id": "mt_0JEE0HENKSE2RWD65VW4",
+      "played_on": "2026-11-28",
+      "round": "last_32",
       "winner": {
-        "name": "Gian van Veen",
-        "score": 16
+        "name": "Tommy Morris",
+        "score": 6
       },
       "loser": {
-        "name": "Nathan Aspinall",
-        "score": 14
+        "name": "James Hurrell",
+        "score": 5
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1T8EZNKQGKZQD8H27BAX",
-      "played_on": "2026-11-21",
-      "round": "other",
+      "match_id": "mt_0HRBTFCJWGN5GP0D40T8",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Chris Dobey",
+        "score": 6
+      },
+      "loser": {
+        "name": "Joe Cullen",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1S8WTN1SQFXHCJ6VFFJH",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Martin Schindler",
+        "score": 6
+      },
+      "loser": {
+        "name": "Cameron Menzies",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_09XHWZCFGCK7ST9QKN66",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Luke Humphries",
+        "score": 6
+      },
+      "loser": {
+        "name": "Damon Heta",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1GYAM7Y5AGQARP10EMG7",
+      "played_on": "2026-11-28",
+      "round": "last_32",
       "winner": {
         "name": "Michael van Gerwen",
-        "score": 16
+        "score": 6
       },
       "loser": {
-        "name": "Tom Sykes",
-        "score": 11
+        "name": "Darius Labanauskas",
+        "score": 2
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_039T2257T997AXAD070Y",
-      "played_on": "2026-11-22",
+      "match_id": "mt_0G931SJ2E72KFZ6CC6CF",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Jonny Clayton",
+        "score": 6
+      },
+      "loser": {
+        "name": "Danny Noppert",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0PN1G3PFT84VWR73JCVJ",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Kim Huybrechts",
+        "score": 6
+      },
+      "loser": {
+        "name": "Bradley Brooks",
+        "score": 3
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_12NTGKKQ8MKXFCY1CCEW",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Maik Kuivenhoven",
+        "score": 6
+      },
+      "loser": {
+        "name": "Dirk van Duijvenbode",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0RHXQ6FT1527Y5R69XGZ",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Sebastian Bialecki",
+        "score": 6
+      },
+      "loser": {
+        "name": "Jeffrey de Graaf",
+        "score": 4
+      },
+      "result_status": "final",
+      "event_id": "ev_SKQ2RR",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 28 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_01G9M584M0T39CKFWZVA",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Paula Murphy",
+        "score": 2
+      },
+      "loser": {
+        "name": "Anca Zijlstra",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": null,
+      "competition_id": null,
+      "event_name": "World Championship Women",
+      "event_tier": null
+    },
+    {
+      "match_id": "mt_18PDJZ87Y3YA9EM2BYQ1",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Irina Armstrong",
+        "score": 2
+      },
+      "loser": {
+        "name": "Chris Richardson",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": null,
+      "competition_id": null,
+      "event_name": "World Championship Women",
+      "event_tier": null
+    },
+    {
+      "match_id": "mt_06JW7HVX60T2PFZ0T5F6",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Irina Armstrong",
+        "score": 2
+      },
+      "loser": {
+        "name": "Christine Richardson",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_KNPSH3",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_18GN9TFYPF2XR77R6KCQ",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Lorraine Hyde",
+        "score": 2
+      },
+      "loser": {
+        "name": "Mayumi Ouchi",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_KNPSH3",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1B1J06ATEHGAPA62Z69D",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Cali West",
+        "score": 2
+      },
+      "loser": {
+        "name": "Desi Mercer",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_KNPSH3",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1AZ5B7ZAMKN6Q1DVVRA2",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Aurora Fochesato",
+        "score": 2
+      },
+      "loser": {
+        "name": "Steph Clarke",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_KNPSH3",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1QK5X2ERV859BAH6GWH1",
+      "played_on": "2026-11-28",
+      "round": "last_24",
+      "winner": {
+        "name": "Anca Zijlstra",
+        "score": 2
+      },
+      "loser": {
+        "name": "Paula Murphy",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_KNPSH3",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1A9AJM63T4GDSFBAM7NC",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Corne Groeneveld",
+        "score": 3
+      },
+      "loser": {
+        "name": "David Davies",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1CAAENENXXNQ0WNM6WDC",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Terry Jun Hao Tan",
+        "score": 3
+      },
+      "loser": {
+        "name": "Chas Barstow",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_001F0DG3AGNC6KBXGFPH",
+      "played_on": "2026-11-28",
+      "round": "last_32",
+      "winner": {
+        "name": "Dennis Nilsson",
+        "score": 3
+      },
+      "loser": {
+        "name": "Moreno Blom",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0SKW5DKWDS1P510541PM",
+      "played_on": "2026-11-28",
+      "round": "last_48",
+      "winner": {
+        "name": "Anthony Brown",
+        "score": 3
+      },
+      "loser": {
+        "name": "Paul Lewis",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1Q2QAZWACE026F5WZJ7C",
+      "played_on": "2026-11-28",
+      "round": "last_48",
+      "winner": {
+        "name": "Jitse van der Wal",
+        "score": 3
+      },
+      "loser": {
+        "name": "Sean Fisher",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0E6S97CDHA504MVG3TS0",
+      "played_on": "2026-11-28",
+      "round": "last_48",
+      "winner": {
+        "name": "Stefan Schroder",
+        "score": 3
+      },
+      "loser": {
+        "name": "Pat Scurfield",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0P8KBEWKVD3BFDF24WVY",
+      "played_on": "2026-11-28",
+      "round": "last_48",
+      "winner": {
+        "name": "Ben Townley",
+        "score": 3
+      },
+      "loser": {
+        "name": "Shane Sakchekapo",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_K14HW8",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 28 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0PY5WDKBNRCH21GPZ4ZV",
+      "played_on": "2026-11-29",
       "round": "final",
       "winner": {
-        "name": "Gerwyn Price",
-        "score": 16
-      },
-      "loser": {
-        "name": "Gian van Veen",
+        "name": "Martin Schindler",
         "score": 11
-      },
-      "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
-      "event_tier": "majors"
-    },
-    {
-      "match_id": "mt_1G3T3J5CRAB2VNEPCFJY",
-      "played_on": "2026-11-22",
-      "round": "other",
-      "winner": {
-        "name": "Gerwyn Price",
-        "score": 16
       },
       "loser": {
         "name": "Kevin Doets",
-        "score": 13
+        "score": 8
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
       "event_tier": "majors"
     },
     {
-      "match_id": "mt_1Z29G8YPFQE09VJ5YJP7",
-      "played_on": "2026-11-22",
+      "match_id": "mt_0Y6DP4Q588JFB6A2J2DQ",
+      "played_on": "2026-11-29",
       "round": "other",
       "winner": {
-        "name": "Gian van Veen",
-        "score": 16
+        "name": "Tommy Morris",
+        "score": 10
+      },
+      "loser": {
+        "name": "Stephen Bunting",
+        "score": 6
+      },
+      "result_status": "final",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0SDRH0RAMP5WAVC6S7CG",
+      "played_on": "2026-11-29",
+      "round": "other",
+      "winner": {
+        "name": "Kevin Doets",
+        "score": 11
       },
       "loser": {
         "name": "Michael van Gerwen",
-        "score": 11
+        "score": 9
       },
       "result_status": "final",
-      "event_id": "ev_C8JHDH",
-      "competition_id": "cp_982DPC",
-      "event_name": "Grand Slam",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
       "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0D3C03EJS0FZ7SXZ1A1Y",
+      "played_on": "2026-11-29",
+      "round": "other",
+      "winner": {
+        "name": "Kevin Doets",
+        "score": 10
+      },
+      "loser": {
+        "name": "Mickey Mansell",
+        "score": 5
+      },
+      "result_status": "final",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1NWY4VX715NR5NCMRQ75",
+      "played_on": "2026-11-29",
+      "round": "other",
+      "winner": {
+        "name": "Martin Schindler",
+        "score": 11
+      },
+      "loser": {
+        "name": "Tommy Morris",
+        "score": 8
+      },
+      "result_status": "final",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1ZFW2G06PKJ0TJWN4VAD",
+      "played_on": "2026-11-29",
+      "round": "other",
+      "winner": {
+        "name": "Michael van Gerwen",
+        "score": 10
+      },
+      "loser": {
+        "name": "Jonny Clayton",
+        "score": 8
+      },
+      "result_status": "final",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_06MT5P2M1CGRXRAQ3Q5B",
+      "played_on": "2026-11-29",
+      "round": "other",
+      "winner": {
+        "name": "Martin Schindler",
+        "score": 10
+      },
+      "loser": {
+        "name": "Niels Zonneveld",
+        "score": 7
+      },
+      "result_status": "final",
+      "event_id": "ev_V33V1D",
+      "competition_id": "cp_AYNEY5",
+      "event_name": "Players Championship Finals, 29 Nov 2026",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1SVF6T3021KV1XJY926X",
+      "played_on": "2026-11-29",
+      "round": "final",
+      "winner": {
+        "name": "Mayumi Ouchi",
+        "score": 2
+      },
+      "loser": {
+        "name": "Lorraine Hyde",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_REKDYM",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women 2026, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0FTHF8CDN2P89PBRC1B9",
+      "played_on": "2026-11-29",
+      "round": "last_16",
+      "winner": {
+        "name": "Irina Armstrong",
+        "score": 2
+      },
+      "loser": {
+        "name": "Nicole Regnaud",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_WJEXC1",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0XRVJ32VT5926AJC0EJ5",
+      "played_on": "2026-11-29",
+      "round": "last_16",
+      "winner": {
+        "name": "Deta Hedman",
+        "score": 2
+      },
+      "loser": {
+        "name": "Cali West",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_WJEXC1",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1FB7RHYDVZK5K1BBQSFZ",
+      "played_on": "2026-11-29",
+      "round": "last_24",
+      "winner": {
+        "name": "Sophie McKinlay",
+        "score": 2
+      },
+      "loser": {
+        "name": "Lerena Rietbergen",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_WJEXC1",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1ZWZPS1J9SSZSQ12FQTG",
+      "played_on": "2026-11-29",
+      "round": "last_24",
+      "winner": {
+        "name": "Emine Dursun",
+        "score": 2
+      },
+      "loser": {
+        "name": "Kim Holden",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_WJEXC1",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1TJ5185CS3RQN5DTMVQ3",
+      "played_on": "2026-11-29",
+      "round": "last_24",
+      "winner": {
+        "name": "Eve Watson",
+        "score": 2
+      },
+      "loser": {
+        "name": "Jitka Cisarova",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_WJEXC1",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_1QB3J6F5P38G9P94KE68",
+      "played_on": "2026-11-29",
+      "round": "last_32",
+      "winner": {
+        "name": "Petri Rasmus",
+        "score": 3
+      },
+      "loser": {
+        "name": "James Beeton",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_19GHKBC5470M3GS3MN92",
+      "played_on": "2026-11-29",
+      "round": "last_32",
+      "winner": {
+        "name": "Leonard Gates",
+        "score": 3
+      },
+      "loser": {
+        "name": "Ben Townley",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0C8213WDEMTNSC9AQF6T",
+      "played_on": "2026-11-29",
+      "round": "last_32",
+      "winner": {
+        "name": "Brian Raman",
+        "score": 3
+      },
+      "loser": {
+        "name": "Anthony Brown",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_11HW1VQ8MP3712M2RX5X",
+      "played_on": "2026-11-29",
+      "round": "last_48",
+      "winner": {
+        "name": "Tomoya Goto",
+        "score": 3
+      },
+      "loser": {
+        "name": "Haupai Puha",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_05BJW8TAS9XTBZ2NGHQK",
+      "played_on": "2026-11-29",
+      "round": "last_48",
+      "winner": {
+        "name": "Mark Cleaver",
+        "score": 3
+      },
+      "loser": {
+        "name": "Blake Hatchett",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0P93CTF9SK7PYWWYQGYF",
+      "played_on": "2026-11-29",
+      "round": "last_48",
+      "winner": {
+        "name": "Lewis Gurney",
+        "score": 3
+      },
+      "loser": {
+        "name": "Ron Meulenkamp",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0CYNBWSQFZ0B0J1GXB4Y",
+      "played_on": "2026-11-29",
+      "round": "last_48",
+      "winner": {
+        "name": "Berry Pater",
+        "score": 3
+      },
+      "loser": {
+        "name": "Liam Maendl-Lawrance",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_QBDH4D",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 29 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0WZ250GJF9X08YNMNKCD",
+      "played_on": "2026-11-30",
+      "round": "last_16",
+      "winner": {
+        "name": "Kirsi Viinikainen",
+        "score": 2
+      },
+      "loser": {
+        "name": "Aurora Fochesato",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_GTAKCE",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 30 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_08C5RX0FV48W2ADAPB1Z",
+      "played_on": "2026-11-30",
+      "round": "last_16",
+      "winner": {
+        "name": "Mayumi Ouchi",
+        "score": 2
+      },
+      "loser": {
+        "name": "Maria Carli",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_GTAKCE",
+      "competition_id": "cp_0SX8V1",
+      "event_name": "World Championship Women, 30 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0YVMRY5HBJG13ZDH7N81",
+      "played_on": "2026-11-30",
+      "round": "last_32",
+      "winner": {
+        "name": "Matthew Edgar",
+        "score": 3
+      },
+      "loser": {
+        "name": "Tomoya Goto",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_ST5XXM",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 30 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_19WZ5V2970YP9XVV0CZQ",
+      "played_on": "2026-11-30",
+      "round": "last_32",
+      "winner": {
+        "name": "Nick Fullwell",
+        "score": 3
+      },
+      "loser": {
+        "name": "Stefan Schroder",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_ST5XXM",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 30 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_09EZGD3J5EJWB41DB2Y1",
+      "played_on": "2026-11-30",
+      "round": "last_48",
+      "winner": {
+        "name": "Dmitrii Rogov",
+        "score": 3
+      },
+      "loser": {
+        "name": "Alex Williams",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_ST5XXM",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 30 Nov 2026",
+      "event_tier": "wdf_platinum"
+    },
+    {
+      "match_id": "mt_0FWC4GC2NHKQMPSFW5NW",
+      "played_on": "2026-11-30",
+      "round": "last_48",
+      "winner": {
+        "name": "Aaron Turner",
+        "score": 3
+      },
+      "loser": {
+        "name": "Daniel Zapata",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_ST5XXM",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship, 30 Nov 2026",
+      "event_tier": "wdf_platinum"
     }
   ],
-  "results_last_successful_update": "2026-11-30T17:00:36Z",
+  "results_last_successful_update": "2026-12-07T17:08:13Z",
   "results_window": {
-    "from": "2026-11-16",
-    "to": "2026-11-29",
+    "from": "2026-11-23",
+    "to": "2026-12-06",
     "note": "Recent settled-results snapshot through yesterday; live match scores are not included."
   },
+  "sync_warning": "Darts API returned no matching televised PDC events in the 60-day window; using official fallback dates.",
   "last_successful_update": "2026-11-30T17:00:36Z",
-  "last_updated": "2026-11-30T17:00:36Z"
+  "last_updated": "2026-12-07T17:08:13Z"
 }
