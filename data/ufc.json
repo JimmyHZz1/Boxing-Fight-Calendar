@@ -853,6 +853,37 @@
           "bonus": null
         },
         {
+          "id": 95584,
+          "ordering": 4,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Catch Weight",
+          "division_slug": "catchweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 9,
+            "slug": "king-green",
+            "name": "King Green",
+            "nickname": "King",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 18,
+            "slug": "jared-gordon",
+            "name": "Jared Gordon",
+            "nickname": "Flash",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
           "id": 93368,
           "ordering": 5,
           "card_section": "main",
@@ -1130,6 +1161,37 @@
             "nickname": "El Rayo",
             "nationality": "Peru",
             "country_code": "PE"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 95585,
+          "ordering": 12,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Women's Strawweight",
+          "division_slug": "womens-strawweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 73,
+            "slug": "angela-hill",
+            "name": "Angela Hill",
+            "nickname": "Overkill",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 512,
+            "slug": "shanelle-dyer",
+            "name": "Shanelle Dyer",
+            "nickname": "The Nightmare",
+            "nationality": "England",
+            "country_code": null
           },
           "result": null,
           "referee": null,
@@ -1678,5 +1740,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-07T08:16:25Z"
+  "last_updated": "2026-12-07T21:58:08Z"
 }

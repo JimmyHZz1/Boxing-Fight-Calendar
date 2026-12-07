@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-07T08:16:25Z",
-  "provider_as_of": "2026-12-07T08:16:25Z",
+  "last_updated": "2026-12-07T21:58:08Z",
+  "provider_as_of": "2026-12-07T21:58:07Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 40,
-  "count_bouts": 196,
+  "count_events": 42,
+  "count_bouts": 199,
   "count_confirmed_events": 37,
   "count_confirmed_bouts": 185,
-  "count_additional_bouts": 11,
+  "count_additional_bouts": 14,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -32,8 +32,8 @@
       "bouts": [
         {
           "id": 209882,
-          "fighter1": "米村 京祐",
-          "fighter2": "佐々木 桂樹",
+          "fighter1": "Kyosuke Yonemura",
+          "fighter2": "Keiju Sasaki",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
@@ -47,7 +47,7 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209882",
+          "url": "https://boxerbook.com/bouts/209882/kyosuke-yonemura-vs-keiju-sasaki",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -74,8 +74,8 @@
         },
         {
           "id": 209884,
-          "fighter1": "島崎 卓也",
-          "fighter2": "太田 晴海",
+          "fighter1": "Takuya Shimazaki",
+          "fighter2": "Harumi Ota",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
@@ -89,7 +89,7 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209884",
+          "url": "https://boxerbook.com/bouts/209884/takuya-shimazaki-vs-harumi-ota",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -116,7 +116,7 @@
         },
         {
           "id": 209886,
-          "fighter1": "ナッタポン・トゥアムチャロエン",
+          "fighter1": "Nattapong Tuamcharoen",
           "fighter2": "Aiya Sugimoto",
           "fighter1_image": null,
           "fighter2_image": null,
@@ -131,14 +131,14 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209886/boxer-vs-aiya-sugimoto",
+          "url": "https://boxerbook.com/bouts/209886/nattapong-tuamcharoen-vs-aiya-sugimoto",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
         {
           "id": 209887,
           "fighter1": "Musashi Nagikama",
-          "fighter2": "西 優輝",
+          "fighter2": "Yuki Nishi",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
@@ -152,14 +152,14 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209887/musashi-nagikama-vs-boxer",
+          "url": "https://boxerbook.com/bouts/209887/musashi-nagikama-vs-yuki-nishi",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
         {
           "id": 209888,
           "fighter1": "Sota Abiko",
-          "fighter2": "先祖 想太",
+          "fighter2": "Sota Senzo",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
@@ -173,7 +173,7 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209888/sota-abiko-vs-boxer",
+          "url": "https://boxerbook.com/bouts/209888/sota-abiko-vs-sota-senzo",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -266,7 +266,7 @@
         {
           "id": 209920,
           "fighter1": "Masaki Yonemoto",
-          "fighter2": "藤田 成彬",
+          "fighter2": "Shigenari Fujita",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
@@ -280,7 +280,7 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209920/masaki-yonemoto-vs-boxer",
+          "url": "https://boxerbook.com/bouts/209920/masaki-yonemoto-vs-shigenari-fujita",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -433,6 +433,27 @@
         }
       ],
       "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxingdata-2026-12-10",
+      "name": "Additional scheduled bouts — Thu 10 Dec",
+      "date": "2026-12-10T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_cxvjcj5y",
+          "fighter1": "Jesus Emmanuel Dominguez Acosta",
+          "fighter2": "Robeisy Ramirez",
+          "date": "2026-12-10",
+          "start_time_utc": "22:00",
+          "start_datetime_utc": "2026-12-10T22:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
     },
     {
       "id": "boxerbook-23700",
@@ -1068,6 +1089,27 @@
       "data_source": "Boxerbook"
     },
     {
+      "id": "boxingdata-2026-12-11",
+      "name": "Additional scheduled bouts — Fri 11 Dec",
+      "date": "2026-12-11T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_0dtw2524",
+          "fighter1": "Alan Abel Chaves",
+          "fighter2": "Christopher Diaz-Velez",
+          "date": "2026-12-11",
+          "start_time_utc": "04:00",
+          "start_datetime_utc": "2026-12-11T04:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
+    },
+    {
       "id": "boxerbook-21110",
       "source_id": 21110,
       "name": "Boxing event",
@@ -1302,7 +1344,7 @@
           "date": "2026-12-11",
           "start_time_utc": null,
           "start_datetime_utc": null,
-          "weight_class": "fea",
+          "weight_class": "sfea",
           "rounds": 10,
           "title_text": null,
           "status": "scheduled",
@@ -1908,7 +1950,7 @@
       "date": "2026-12-12T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_t7139e2c",
+          "id": "fx_hvywymsq",
           "fighter1": "Brandon Mosqueda",
           "fighter2": "Can Xu",
           "date": "2026-12-12",
@@ -1920,7 +1962,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_wb2szgvm",
+          "id": "fx_8ms0pjrq",
           "fighter1": "Callum Smith",
           "fighter2": "Dmitrii Bivol",
           "date": "2026-12-12",
@@ -2375,7 +2417,7 @@
           "fighter1_nationality": null,
           "fighter2_nationality": "AZ",
           "record1": "1-0-0",
-          "record2": "22-1-0",
+          "record2": "23-1-0",
           "date": "2026-12-12",
           "start_time_utc": null,
           "start_datetime_utc": null,
@@ -3010,7 +3052,7 @@
           "fighter2_image": null,
           "fighter1_nationality": "GB",
           "fighter2_nationality": "FR",
-          "record1": "15-0-0",
+          "record1": "16-0-0",
           "record2": "36-4-2",
           "date": "2026-12-12",
           "start_time_utc": null,
@@ -3031,8 +3073,8 @@
           "fighter2_image": null,
           "fighter1_nationality": "MA",
           "fighter2_nationality": "GB",
-          "record1": "25-1-0",
-          "record2": "21-1-0",
+          "record1": "25-2-0",
+          "record2": "20-1-0",
           "date": "2026-12-12",
           "start_time_utc": null,
           "start_datetime_utc": null,
@@ -3095,7 +3137,7 @@
           "fighter1_nationality": null,
           "fighter2_nationality": "CN",
           "record1": "0-0-0",
-          "record2": "21-4-0",
+          "record2": "28-4-0",
           "date": "2026-12-12",
           "start_time_utc": null,
           "start_datetime_utc": null,
@@ -3117,18 +3159,6 @@
       "bouts": [
         {
           "id": "fx_pp79kqfv",
-          "fighter1": "Dominic Valle",
-          "fighter2": "Frency Fortunato Saya",
-          "date": "2026-12-13",
-          "start_time_utc": "02:00",
-          "start_datetime_utc": "2026-12-13T02:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_1fef21f5",
           "fighter1": "Elnur Samedov",
           "fighter2": "Liam Wilson",
           "date": "2026-12-13",
@@ -3140,12 +3170,12 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_8kpp2hnf",
-          "fighter1": "Angel Daniel Garcia",
-          "fighter2": "Luis Alberto Lopez",
+          "id": "fx_1fef21f5",
+          "fighter1": "Callum Peters",
+          "fighter2": "Winston Hill",
           "date": "2026-12-13",
-          "start_time_utc": "02:45",
-          "start_datetime_utc": "2026-12-13T02:45:00Z",
+          "start_time_utc": "02:30",
+          "start_datetime_utc": "2026-12-13T02:30:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -3153,6 +3183,30 @@
         },
         {
           "id": "fx_gbts64pd",
+          "fighter1": "Dominic Valle",
+          "fighter2": "Frency Fortunato Saya",
+          "date": "2026-12-13",
+          "start_time_utc": "03:00",
+          "start_datetime_utc": "2026-12-13T03:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_68ez0qdk",
+          "fighter1": "Angel Daniel Garcia",
+          "fighter2": "Luis Alberto Lopez",
+          "date": "2026-12-13",
+          "start_time_utc": "04:00",
+          "start_datetime_utc": "2026-12-13T04:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_8kpp2hnf",
           "fighter1": "Brock Jarvis",
           "fighter2": "Jermell Charlo",
           "date": "2026-12-13",
@@ -3164,7 +3218,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_68ez0qdk",
+          "id": "fx_787z3jb8",
           "fighter1": "Erislandy Lara",
           "fighter2": "Tim Tszyu",
           "date": "2026-12-13",
@@ -3387,7 +3441,7 @@
           "date": "2026-12-17",
           "start_time_utc": null,
           "start_datetime_utc": null,
-          "weight_class": "w_sban",
+          "weight_class": "sfly",
           "rounds": null,
           "title_text": null,
           "status": "scheduled",
@@ -3684,7 +3738,7 @@
           "fighter1_nationality": null,
           "fighter2_nationality": null,
           "record1": "3-0-0",
-          "record2": "0-1-1",
+          "record2": "0-2-1",
           "date": "2026-12-19",
           "start_time_utc": null,
           "start_datetime_utc": null,
@@ -4539,7 +4593,7 @@
           "fighter2_image": null,
           "fighter1_nationality": "GB",
           "fighter2_nationality": "GH",
-          "record1": "21-9-0",
+          "record1": "21-8-0",
           "record2": null,
           "date": "2026-12-20",
           "start_time_utc": null,
