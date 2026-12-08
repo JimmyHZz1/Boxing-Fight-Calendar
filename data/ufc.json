@@ -822,42 +822,11 @@
           "bonus": null
         },
         {
-          "id": 95548,
-          "ordering": 4,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Light Heavyweight",
-          "division_slug": "light-heavyweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 458,
-            "slug": "damian-pinas",
-            "name": "Damian Pinas",
-            "nickname": "The Baba Yaga",
-            "nationality": "Aruba",
-            "country_code": null
-          },
-          "fighter_b": {
-            "id": 33350,
-            "slug": "christopher-ewert",
-            "name": "Christopher Ewert",
-            "nickname": "El Tanke",
-            "nationality": "Chile",
-            "country_code": "CL"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
           "id": 95584,
           "ordering": 4,
           "card_section": "main",
           "sport": "mma",
-          "weight_class": "Catch Weight",
+          "weight_class": "Catchweight",
           "division_slug": "catchweight",
           "is_title": false,
           "is_main": false,
@@ -950,9 +919,40 @@
           "fighter1_image_credit": "Wikimedia Commons · Maritza Sanchez · CC BY 4.0"
         },
         {
-          "id": 93848,
+          "id": 95548,
           "ordering": 5,
           "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Light Heavyweight",
+          "division_slug": "light-heavyweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 458,
+            "slug": "damian-pinas",
+            "name": "Damian Pinas",
+            "nickname": "The Baba Yaga",
+            "nationality": "Aruba",
+            "country_code": null
+          },
+          "fighter_b": {
+            "id": 33350,
+            "slug": "christopher-ewert",
+            "name": "Christopher Ewert",
+            "nickname": "El Tanke",
+            "nationality": "Chile",
+            "country_code": "CL"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93848,
+          "ordering": 6,
+          "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Bantamweight",
           "division_slug": "bantamweight",
@@ -982,7 +982,7 @@
         },
         {
           "id": 94734,
-          "ordering": 6,
+          "ordering": 7,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Lightweight",
@@ -1013,7 +1013,7 @@
         },
         {
           "id": 94735,
-          "ordering": 7,
+          "ordering": 8,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Bantamweight",
@@ -1044,8 +1044,8 @@
         },
         {
           "id": 93487,
-          "ordering": 8,
-          "card_section": "early_prelims",
+          "ordering": 9,
+          "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Light Heavyweight",
           "division_slug": "light-heavyweight",
@@ -1075,7 +1075,7 @@
         },
         {
           "id": 94146,
-          "ordering": 9,
+          "ordering": 10,
           "card_section": "early_prelims",
           "sport": "mma",
           "weight_class": "Women's Bantamweight",
@@ -1106,7 +1106,7 @@
         },
         {
           "id": 95569,
-          "ordering": 10,
+          "ordering": 11,
           "card_section": "early_prelims",
           "sport": "mma",
           "weight_class": "Featherweight",
@@ -1136,8 +1136,39 @@
           "bonus": null
         },
         {
+          "id": 95585,
+          "ordering": 12,
+          "card_section": "early_prelims",
+          "sport": "mma",
+          "weight_class": "Women's Strawweight",
+          "division_slug": "womens-strawweight",
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 73,
+            "slug": "angela-hill",
+            "name": "Angela Hill",
+            "nickname": "Overkill",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 512,
+            "slug": "shanelle-dyer",
+            "name": "Shanelle Dyer",
+            "nickname": "The Nightmare",
+            "nationality": "England",
+            "country_code": null
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
           "id": 94147,
-          "ordering": 11,
+          "ordering": 13,
           "card_section": "early_prelims",
           "sport": "mma",
           "weight_class": "Flyweight",
@@ -1161,37 +1192,6 @@
             "nickname": "El Rayo",
             "nationality": "Peru",
             "country_code": "PE"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 95585,
-          "ordering": 12,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Women's Strawweight",
-          "division_slug": "womens-strawweight",
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 73,
-            "slug": "angela-hill",
-            "name": "Angela Hill",
-            "nickname": "Overkill",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 512,
-            "slug": "shanelle-dyer",
-            "name": "Shanelle Dyer",
-            "nickname": "The Nightmare",
-            "nationality": "England",
-            "country_code": null
           },
           "result": null,
           "referee": null,
@@ -1740,5 +1740,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-07T21:58:08Z"
+  "last_updated": "2026-12-08T10:56:54Z"
 }
