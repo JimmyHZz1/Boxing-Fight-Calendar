@@ -3731,7 +3731,17 @@
             {
               "rank": 8,
               "name": "Brandon Moreno",
-              "image_url": null
+              "image_url": "./assets/images/ufc/brandon-moreno.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Brandon_Moreno_February_2021_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · DiarioMMA · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Brandon Moreno",
+              "image_verified_at": "2026-11-25T04:00:08Z",
+              "image_local_path": "assets/images/ufc/brandon-moreno.jpg"
             },
             {
               "rank": 9,
@@ -4923,17 +4933,47 @@
             {
               "rank": 2,
               "name": "Alexa Grasso",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alexa-grasso.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alexa_Grasso_2020_01.png",
+              "image_credit": "Wikimedia Commons · La Tribuna · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alexa Grasso",
+              "image_verified_at": "2026-11-13T21:55:12Z",
+              "image_local_path": "assets/images/ufc/alexa-grasso.png"
             },
             {
               "rank": 3,
               "name": "Manon Fiorot",
-              "image_url": null
+              "image_url": "./assets/images/ufc/manon-fiorot.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:MANON_FIOROT_ET_ALDRIC_CASSATA,_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Lucie Bertaud · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Manon Fiorot",
+              "image_verified_at": "2026-11-13T21:55:12Z",
+              "image_local_path": "assets/images/ufc/manon-fiorot.jpg"
             },
             {
               "rank": 4,
               "name": "Jasmine Jasudavicius",
-              "image_url": null
+              "image_url": "./assets/images/ufc/jasmine-jasudavicius.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Jasmine_Jasudavicius_2023.png",
+              "image_credit": "Wikimedia Commons · MM-eh · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Jasmine Jasudavicius",
+              "image_verified_at": "2026-11-14T02:03:57Z",
+              "image_local_path": "assets/images/ufc/jasmine-jasudavicius.png"
             },
             {
               "rank": 5,
@@ -5852,9 +5892,9 @@
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
     "attempted": 4,
-    "found": 158,
-    "missing": 630,
-    "rejected": 0,
+    "found": 162,
+    "missing": 626,
+    "rejected": 1,
     "by_sport": {
       "ufc": {
         "attempted": 4,
@@ -5865,45 +5905,50 @@
     },
     "search_details": [
       {
-        "name": "Manel Kape",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Brandon Royval",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Tatsuro Taira",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Lone’er Kavanagh",
-        "queries": 1,
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Asu Almabayev",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Natalia Silva",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Valentina Shevchenko",
+        "queries": 0,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-08T11:43:16Z",
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-08T23:18:22Z",
     "library_entries": 140,
     "newly_found": 0,
-    "cumulative_attempted": 543,
+    "cumulative_attempted": 547,
     "cumulative_found": 140,
-    "cumulative_missing": 403,
-    "cumulative_rejected": 442,
-    "batch_number": 104,
-    "last_batch_at": "2026-12-08T11:43:16Z",
-    "last_successful_batch_at": "2026-12-08T11:43:16Z",
-    "last_rate_limited_at": "2026-12-08T11:43:16Z",
+    "cumulative_missing": 407,
+    "cumulative_rejected": 443,
+    "batch_number": 105,
+    "last_batch_at": "2026-12-08T23:18:22Z",
+    "last_successful_batch_at": "2026-12-08T23:18:22Z",
+    "last_rate_limited_at": "2026-12-08T23:18:22Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 394,
@@ -5927,8 +5972,8 @@
       },
       "ufc": {
         "total": 206,
-        "with_image": 75,
-        "missing": 131
+        "with_image": 79,
+        "missing": 127
       },
       "speedway GP riders": {
         "total": 21,
