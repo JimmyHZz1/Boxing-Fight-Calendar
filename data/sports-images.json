@@ -2008,7 +2008,7 @@
       "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
     }
   },
-  "updated_at": "2026-12-08T23:35:07Z",
+  "updated_at": "2026-12-09T07:50:47Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2122,10 +2122,10 @@
     "loneer kavanagh": "2026-12-08T23:18:22Z",
     "asu almabayev": "2026-12-08T23:18:22Z",
     "brandon moreno": "2026-11-25T04:00:08Z",
-    "amir albazi": "2026-11-25T04:00:08Z",
-    "ramazan temirov": "2026-11-25T14:10:54Z",
-    "tim elliott": "2026-11-25T14:10:54Z",
-    "steve erceg": "2026-11-25T14:10:54Z",
+    "amir albazi": "2026-12-09T07:50:47Z",
+    "ramazan temirov": "2026-12-09T07:50:47Z",
+    "tim elliott": "2026-12-09T07:50:47Z",
+    "steve erceg": "2026-12-09T07:50:47Z",
     "sumudaerji": "2026-11-25T14:10:54Z",
     "tagir ulanbekov": "2026-11-09T13:37:46Z",
     "ciryl gane": "2026-11-25T23:14:05Z",
@@ -2361,7 +2361,7 @@
     "azalia amineva": "2026-11-22T22:23:37Z",
     "aznaur kalsynov": "2026-11-22T22:23:37Z",
     "bernard joseph": "2026-11-22T22:23:37Z",
-    "pat sabatini": "2026-11-25T04:00:08Z",
+    "pat sabatini": "2026-12-09T07:50:47Z",
     "shara magomedov": "2026-12-04T14:04:11Z"
   },
   "audit": {
@@ -2399,24 +2399,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 105,
+    "batch_number": 106,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 547,
+    "cumulative_attempted": 552,
     "cumulative_found": 140,
-    "cumulative_missing": 407,
+    "cumulative_missing": 412,
     "cumulative_rejected": 443,
-    "last_batch_at": "2026-12-08T23:18:22Z",
-    "last_successful_batch_at": "2026-12-08T23:18:22Z",
+    "last_batch_at": "2026-12-09T07:50:47Z",
+    "last_successful_batch_at": "2026-12-09T07:50:47Z",
     "last_rate_limited_at": "2026-12-08T23:18:22Z",
     "history": [
-      {
-        "batch": 76,
-        "at": "2026-11-26T15:38:07Z",
-        "attempted": 4,
-        "found": 1,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 77,
         "at": "2026-11-27T00:24:24Z",
@@ -2648,8 +2640,16 @@
         "found": 0,
         "missing": 4,
         "rate_limited": true
+      },
+      {
+        "batch": 106,
+        "at": "2026-12-09T07:50:47Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }
