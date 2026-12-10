@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-09T11:26:40Z",
-  "provider_as_of": "2026-12-09T11:26:40Z",
+  "last_updated": "2026-12-10T03:04:34Z",
+  "provider_as_of": "2026-12-10T03:04:33Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 47,
-  "count_bouts": 231,
-  "count_confirmed_events": 42,
-  "count_confirmed_bouts": 213,
-  "count_additional_bouts": 18,
+  "count_events": 48,
+  "count_bouts": 233,
+  "count_confirmed_events": 43,
+  "count_confirmed_bouts": 214,
+  "count_additional_bouts": 19,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -15,6 +15,18 @@
       "name": "Additional scheduled bouts — Thu 10 Dec",
       "date": "2026-12-10T12:00:00Z",
       "bouts": [
+        {
+          "id": "fx_pvvrb1qm",
+          "fighter1": "Alan Abel Chaves",
+          "fighter2": "Christopher Diaz-Velez",
+          "date": "2026-12-10",
+          "start_time_utc": "04:00",
+          "start_datetime_utc": "2026-12-10T04:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
         {
           "id": "fx_cxvjcj5y",
           "fighter1": "Jesus Emmanuel Dominguez Acosta",
@@ -513,11 +525,11 @@
       "date": "2026-12-10T12:00:00Z",
       "event_url": "https://boxerbook.com/events/23550/2026-12-10-orlando",
       "promoter": null,
-      "location": null,
+      "location": "Caribe Royale",
       "city": "Orlando",
       "country": "US",
       "country_code": null,
-      "start_time_utc": "2026-12-10T23:00Z",
+      "start_time_utc": "2026-12-11T01:00Z",
       "broadcasters": [
         {
           "name": "DAZN",
@@ -601,7 +613,7 @@
           "start_datetime_utc": null,
           "weight_class": "lig",
           "rounds": 10,
-          "title_text": null,
+          "title_text": "WBO International lightweight title",
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/209567/alan-abel-chaves-vs-christopher-diaz",
           "broadcaster": null,
@@ -806,30 +818,6 @@
           "rounds": null,
           "status": "scheduled",
           "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_hnp420dg",
-          "fighter1": "Alex Vallecillo",
-          "fighter2": "Angel Barrientes",
-          "date": "2026-12-11",
-          "start_time_utc": "02:30",
-          "start_datetime_utc": "2026-12-11T02:30:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_c8p3x61y",
-          "fighter1": "Alan Abel Chaves",
-          "fighter2": "Christopher Diaz-Velez",
-          "date": "2026-12-11",
-          "start_time_utc": "04:00",
-          "start_datetime_utc": "2026-12-11T04:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
         }
       ],
       "data_source": "Boxing Data API",
@@ -928,6 +916,11 @@
           "name": "Netflix",
           "region": "worldwide",
           "url": "https://www.netflix.com/"
+        },
+        {
+          "name": "TikTok LIVE",
+          "region": "worldwide",
+          "url": "https://www.tiktok.com/@netflix"
         }
       ],
       "bouts": [
@@ -1721,12 +1714,24 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_b67e602c",
+          "id": "fx_dga03zgm",
           "fighter1": "Demsey McKean",
           "fighter2": "Shokran Parwani",
           "date": "2026-12-12",
-          "start_time_utc": "23:00",
-          "start_datetime_utc": "2026-12-12T23:00:00Z",
+          "start_time_utc": "23:30",
+          "start_datetime_utc": "2026-12-12T23:30:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_z46kqchn",
+          "fighter1": "Hugo Amador Mendez",
+          "fighter2": "Moises Abraham Garcia Zenteno",
+          "date": "2026-12-12",
+          "start_time_utc": "23:45",
+          "start_datetime_utc": "2026-12-12T23:45:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -1831,6 +1836,44 @@
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/209998/jay-van-gelder-vs-liam-fitzmaurice",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        }
+      ],
+      "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxerbook-None",
+      "source_id": null,
+      "name": "Boxing event",
+      "date": "2026-12-12T12:00:00Z",
+      "event_url": null,
+      "promoter": null,
+      "location": null,
+      "city": null,
+      "country": null,
+      "country_code": null,
+      "start_time_utc": "2026-12-13T02:30Z",
+      "broadcasters": [],
+      "bouts": [
+        {
+          "id": 210029,
+          "fighter1": "Hebert Conceição",
+          "fighter2": "Isaias Lucero",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": "BR",
+          "fighter2_nationality": null,
+          "record1": "12-0-0",
+          "record2": "0-2-0",
+          "date": "2026-12-12",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "mid",
+          "rounds": null,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210029/hebert-conceicao-vs-isaias-lucero",
           "broadcaster": null,
           "data_source": "Boxerbook"
         }
@@ -2392,16 +2435,16 @@
       "date": "2026-12-12T12:00:00Z",
       "event_url": "https://boxerbook.com/events/21050/2026-12-12-kissimmee",
       "promoter": null,
-      "location": null,
+      "location": "Osceola Heritage Park",
       "city": "Kissimmee",
       "country": "US",
       "country_code": null,
-      "start_time_utc": "2026-12-13T02:00Z",
+      "start_time_utc": "2026-12-13T00:30Z",
       "broadcasters": [
         {
           "name": "YouTube",
           "region": "worldwide",
-          "url": null
+          "url": "https://www.youtube.com/watch?v=aQWlkws4qbc"
         },
         {
           "name": "ProBox TV",
@@ -3170,7 +3213,7 @@
       "date": "2026-12-13T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_pp79kqfv",
+          "id": "fx_gbts64pd",
           "fighter1": "Elnur Samedov",
           "fighter2": "Liam Wilson",
           "date": "2026-12-13",
@@ -3194,7 +3237,19 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_gbts64pd",
+          "id": "fx_8kpp2hnf",
+          "fighter1": "Hebert Conceicao Sousa",
+          "fighter2": "Isaias Lucero Gonzalez",
+          "date": "2026-12-13",
+          "start_time_utc": "02:30",
+          "start_datetime_utc": "2026-12-13T02:30:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_68ez0qdk",
           "fighter1": "Dominic Valle",
           "fighter2": "Frency Fortunato Saya",
           "date": "2026-12-13",
@@ -3206,7 +3261,19 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_8kpp2hnf",
+          "id": "fx_pp79kqfv",
+          "fighter1": "Angel Daniel Garcia",
+          "fighter2": "Frency Fortunato Saya",
+          "date": "2026-12-13",
+          "start_time_utc": "04:00",
+          "start_datetime_utc": "2026-12-13T04:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_787z3jb8",
           "fighter1": "Angel Daniel Garcia",
           "fighter2": "Luis Alberto Lopez",
           "date": "2026-12-13",
@@ -3218,7 +3285,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_68ez0qdk",
+          "id": "fx_ay99fagb",
           "fighter1": "Erislandy Lara",
           "fighter2": "Tim Tszyu",
           "date": "2026-12-13",
@@ -5031,18 +5098,6 @@
           "rounds": null,
           "status": "scheduled",
           "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_2jzszy6n",
-          "fighter1": "Charlie Edwards",
-          "fighter2": "Theophilous Allotey",
-          "date": "2026-12-20",
-          "start_time_utc": "15:00",
-          "start_datetime_utc": "2026-12-20T15:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
         }
       ],
       "data_source": "Boxing Data API",
@@ -5351,7 +5406,7 @@
       "city": "Dubai",
       "country": "AE",
       "country_code": null,
-      "start_time_utc": "2026-12-24T18:00Z",
+      "start_time_utc": "2026-12-24T19:00Z",
       "broadcasters": [
         {
           "name": "Prime Video",
