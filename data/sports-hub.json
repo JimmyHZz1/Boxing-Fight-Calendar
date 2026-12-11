@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -5771,32 +5791,89 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 566,
-    "found": 153,
-    "missing": 399,
-    "rejected": 447,
-    "by_sport": {},
+    "attempted": 3,
+    "found": 152,
+    "missing": 683,
+    "rejected": 5,
+    "by_sport": {
+      "ufc": {
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Valter Walker",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Tyrell Fortune",
+        "queries": 4,
+        "candidate_files": 3,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 3
+        }
+      },
+      {
+        "name": "Derrick Lewis",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 2
+        }
+      }
+    ],
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 5
+    },
+    "checked_at": "2026-12-11T21:47:02Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 569,
+    "cumulative_found": 140,
+    "cumulative_missing": 429,
+    "cumulative_rejected": 452,
+    "batch_number": 110,
+    "last_batch_at": "2026-12-11T21:47:02Z",
+    "last_successful_batch_at": "2026-12-11T21:47:02Z",
+    "last_rate_limited_at": "2026-12-11T21:47:02Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 441,
+        "with_image": 0,
+        "missing": 441
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
         "with_image": 69,
         "missing": 137
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5804,17 +5881,7 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-11T10:16:47Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 426,
-    "cumulative_rejected": 447,
-    "batch_number": 109,
-    "last_batch_at": "2026-12-11T04:40:41Z",
-    "last_successful_batch_at": "2026-12-11T04:40:41Z",
-    "last_rate_limited_at": "2026-12-10T11:27:56Z",
-    "enrichment_status": "awaiting next scheduled batch",
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-11T10:16:47Z"
 }
