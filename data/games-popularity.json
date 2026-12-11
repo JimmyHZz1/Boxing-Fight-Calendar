@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "IGDB PopScore",
-  "updated_at": "2026-12-10T22:31:12.936Z",
+  "updated_at": "2026-12-11T23:21:07.567Z",
   "status": "ok",
   "methodology": "Daily relative ranking across the upcoming PC and console release list. Weighted IGDB Visits (30%), Want to Play (40%), Playing (15%), Played (5%) and Twitch Hours Watched (10%). Steam-only player, review and sales signals are deliberately excluded so console-only games are not penalised. Missing metrics are omitted and remaining weights are renormalised.",
   "games": [
@@ -15,10 +15,10 @@
       ],
       "verification_status": "estimated",
       "igdb_game_id": 343335,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6pcw.jpg",
+      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar77di.jpg",
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lowts.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lowts.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6pcw.jpg",
+      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar77di.jpg",
       "popularity_score": 100,
       "popularity_signals": [
         "want to play",
@@ -26,30 +26,6 @@
       ],
       "popularity_coverage": 2,
       "popularity_rank": 1
-    },
-    {
-      "slug": "professor-layton-new-world-steam",
-      "title": "Professor Layton and the New World of Steam",
-      "release_date": "2026-12-10",
-      "platforms": [
-        "PC",
-        "PlayStation 5",
-        "Nintendo Switch",
-        "Nintendo Switch 2"
-      ],
-      "verification_status": "estimated",
-      "igdb_game_id": 236665,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar260r.jpg",
-      "igdb_logo_url": null,
-      "logo_url": null,
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar260r.jpg",
-      "popularity_score": 57,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 2
     },
     {
       "slug": "final-fantasy-vii-revelation",
@@ -67,13 +43,13 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62e8.jpg",
-      "popularity_score": 54,
+      "popularity_score": 52,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 3
+      "popularity_rank": 2
     },
     {
       "slug": "there-are-no-ghosts",
@@ -88,37 +64,13 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "popularity_score": 51,
+      "popularity_score": 48,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 4
-    },
-    {
-      "slug": "stage-tour",
-      "title": "Stage Tour",
-      "release_date": "2026-12-10",
-      "platforms": [
-        "PC",
-        "PlayStation 5",
-        "Xbox Series X|S",
-        "Nintendo Switch 2"
-      ],
-      "verification_status": "verified",
-      "igdb_game_id": 393269,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6lhk.jpg",
-      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5n09.jpg",
-      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar5n09.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar6lhk.jpg",
-      "popularity_score": 37,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 5
+      "popularity_rank": 3
     },
     {
       "slug": "romancing-saga-3-destinies-united",
@@ -143,24 +95,7 @@
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 6
-    },
-    {
-      "slug": "attack-on-titan-3",
-      "title": "A.O.T. 3",
-      "release_date": "2026-12-10",
-      "platforms": [
-        "PC",
-        "PlayStation 5",
-        "Xbox Series X|S",
-        "Nintendo Switch 2"
-      ],
-      "verification_status": "verified",
-      "igdb_game_id": null,
-      "popularity_score": null,
-      "popularity_signals": [],
-      "popularity_coverage": 0,
-      "popularity_rank": null
+      "popularity_rank": 4
     }
   ]
 }
