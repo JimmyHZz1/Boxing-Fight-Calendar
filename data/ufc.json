@@ -1074,8 +1074,8 @@
           "ordering": 9,
           "card_section": "prelims",
           "sport": "mma",
-          "weight_class": "Light Heavyweight",
-          "division_slug": "light-heavyweight",
+          "weight_class": "Catchweight",
+          "division_slug": "catchweight",
           "tournament": null,
           "is_title": false,
           "is_main": false,
@@ -1785,5 +1785,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-11T10:16:47Z"
+  "last_updated": "2026-12-12T05:53:28Z"
 }
