@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -3888,7 +3908,17 @@
             {
               "rank": 1,
               "name": "Magomed Ankalaev",
-              "image_url": null
+              "image_url": "./assets/images/ufc/magomed-ankalaev.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Magomed_Ankalaev_at_UFC_Fight_Night_136_in_Moscow,_Russia.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Magomed Ankalaev",
+              "image_verified_at": "2026-11-27T18:50:04Z",
+              "image_local_path": "assets/images/ufc/magomed-ankalaev.jpg"
             },
             {
               "rank": 2,
@@ -3898,22 +3928,62 @@
             {
               "rank": 3,
               "name": "Jiří Procházka",
-              "image_url": null
+              "image_url": "./assets/images/ufc/jiri-prochazka.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD_%22Denisa%22_Proch%C3%A1zka_2020_07_Strahov_Praha.jpg",
+              "image_credit": "Wikimedia Commons · JP#BJP · CC0",
+              "image_license": "CC0",
+              "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Jiří Procházka",
+              "image_verified_at": "2026-11-28T01:49:11Z",
+              "image_local_path": "assets/images/ufc/jiri-prochazka.jpg"
             },
             {
               "rank": 4,
               "name": "Alex Pereira",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alex-pereira.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alex_Pereira_in_Natal.JPG",
+              "image_credit": "Wikimedia Commons · Alexanderps · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alex Pereira",
+              "image_verified_at": "2026-11-28T01:49:11Z",
+              "image_local_path": "assets/images/ufc/alex-pereira.jpg"
             },
             {
               "rank": 5,
               "name": "Khalil Rountree Jr.",
-              "image_url": null
+              "image_url": "./assets/images/ufc/khalil-rountree-jr.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Khalil_Rountree,_Jr.._(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Slsinc · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Khalil Rountree Jr.",
+              "image_verified_at": "2026-11-28T09:57:03Z",
+              "image_local_path": "assets/images/ufc/khalil-rountree-jr.jpg"
             },
             {
               "rank": 6,
               "name": "Dominick Reyes",
-              "image_url": null
+              "image_url": "./assets/images/ufc/dominick-reyes.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Dominick_Reyes_(54451224096).jpg",
+              "image_credit": "Wikimedia Commons · The White House · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Dominick Reyes",
+              "image_verified_at": "2026-11-28T09:57:03Z",
+              "image_local_path": "assets/images/ufc/dominick-reyes.jpg"
             },
             {
               "rank": 7,
@@ -5771,32 +5841,94 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 569,
-    "found": 153,
-    "missing": 399,
-    "rejected": 452,
-    "by_sport": {},
+    "attempted": 4,
+    "found": 157,
+    "missing": 613,
+    "rejected": 2,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 2
+    },
+    "search_details": [
+      {
+        "name": "Derrick Lewis",
+        "queries": 4,
+        "candidate_files": 2,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 2
+        }
+      },
+      {
+        "name": "Carlos Ulberg",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Navajo Stirling",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Paulo Costa",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-12T11:44:50Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 573,
+    "cumulative_found": 140,
+    "cumulative_missing": 433,
+    "cumulative_rejected": 454,
+    "batch_number": 111,
+    "last_batch_at": "2026-12-12T11:44:50Z",
+    "last_successful_batch_at": "2026-12-12T11:44:50Z",
+    "last_rate_limited_at": "2026-12-12T11:44:50Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 376,
+        "with_image": 0,
+        "missing": 376
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 229,
-        "with_image": 50,
-        "missing": 179
+      "darts top 50": {
+        "total": 50,
+        "with_image": 47,
+        "missing": 3
       },
       "ufc": {
         "total": 206,
-        "with_image": 69,
-        "missing": 137
+        "with_image": 74,
+        "missing": 132
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -5804,16 +5936,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-12T05:53:28Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 429,
-    "cumulative_rejected": 452,
-    "batch_number": 110,
-    "last_batch_at": "2026-12-11T21:47:02Z",
-    "last_successful_batch_at": "2026-12-11T21:47:02Z",
-    "last_rate_limited_at": "2026-12-11T21:47:02Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-12T05:53:28Z"
