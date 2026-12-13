@@ -36,9 +36,15 @@ class TelevisedPdcFilterTests(unittest.TestCase):
     def test_official_calendar_fallback_has_upcoming_televised_events(self):
         events = sync_sports.pdc_official_fallback_events()
         names = {event["name"] for event in events}
-        self.assertIn("2026 Grand Slam of Darts", names)
-        self.assertIn("2026 Players Championship Finals", names)
+        # The fallback is date-windowed: past events must disappear as the
+        # season progresses, while the current World Championship remains.
         self.assertIn("2026/27 World Championship", names)
+        self.assertTrue(all(
+            sync_sports.TODAY - sync_sports.timedelta(days=7)
+            <= sync_sports.datetime.fromisoformat(event["date"]).date()
+            <= sync_sports.TODAY + sync_sports.timedelta(days=60)
+            for event in events
+        ))
         self.assertTrue(all(event["source_url"] == "https://www.pdc.tv/calendar" for event in events))
 
     def test_recent_results_keep_only_televised_pdc_matches(self):
