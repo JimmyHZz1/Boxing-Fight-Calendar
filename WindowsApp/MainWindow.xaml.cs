@@ -248,11 +248,88 @@ public partial class MainWindow : Window
                 CalendarBrowser.CoreWebView2.PostWebMessageAsJson(JsonSerializer.Serialize(result));
                 return;
             }
+            if (messageType == "games-companion-launch")
+            {
+                LaunchGamingCompanion(message.RootElement);
+                return;
+            }
             if (messageType != "notification-preferences" ||
                 !message.RootElement.TryGetProperty("preferences", out var preferences)) return;
             var directory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "SportsGamesCalendar");
             Directory.CreateDirectory(directory);
             File.WriteAllText(Path.Combine(directory, "notification-preferences.json"), preferences.GetRawText());
+        }
+        catch { }
+    }
+
+    private void LaunchGamingCompanion(JsonElement message)
+    {
+        var gameId = message.TryGetProperty("gameId", out var game) ? game.GetString() : null;
+        if (!string.Equals(gameId, "marathon", StringComparison.OrdinalIgnoreCase))
+        {
+            PostGamingCompanionResult(false, "That game companion is not available yet.");
+            return;
+        }
+
+        var settingsDirectory = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "TheHub");
+        var settingsPath = Path.Combine(settingsDirectory, "gaming-companion-path.txt");
+        string? executablePath = null;
+        try
+        {
+            if (File.Exists(settingsPath))
+                executablePath = File.ReadAllText(settingsPath).Trim();
+        }
+        catch { }
+
+        if (string.IsNullOrWhiteSpace(executablePath) || !File.Exists(executablePath))
+        {
+            var dialog = new Microsoft.Win32.OpenFileDialog
+            {
+                Title = "Locate Gaming Companion",
+                Filter = "Gaming Companion (GamingCompanion.exe)|GamingCompanion.exe|Applications (*.exe)|*.exe",
+                CheckFileExists = true,
+                Multiselect = false
+            };
+            if (dialog.ShowDialog(this) != true)
+            {
+                PostGamingCompanionResult(false, "Launch cancelled. Select GamingCompanion.exe when you're ready.");
+                return;
+            }
+            executablePath = dialog.FileName;
+            try
+            {
+                Directory.CreateDirectory(settingsDirectory);
+                File.WriteAllText(settingsPath, executablePath);
+            }
+            catch { /* The app can still be launched if saving its location is unavailable. */ }
+        }
+
+        try
+        {
+            var startInfo = new ProcessStartInfo(executablePath) { UseShellExecute = true };
+            startInfo.ArgumentList.Add("--game");
+            startInfo.ArgumentList.Add("marathon");
+            Process.Start(startInfo);
+            PostGamingCompanionResult(true, "Gaming Companion launched. Its window can be used alongside The Hub.");
+        }
+        catch (Exception ex)
+        {
+            PostGamingCompanionResult(false, $"Windows couldn't launch Gaming Companion: {ex.Message}");
+        }
+    }
+
+    private void PostGamingCompanionResult(bool success, string message)
+    {
+        try
+        {
+            if (!_browserReady) return;
+            CalendarBrowser.CoreWebView2.PostWebMessageAsJson(JsonSerializer.Serialize(new
+            {
+                type = "games-companion-launch-result",
+                success,
+                message
+            }));
         }
         catch { }
     }

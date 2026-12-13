@@ -12,6 +12,8 @@
   const bridgeStatus = document.getElementById("games-companion-bridge-status");
   const marathonView = document.getElementById("games-companion-marathon");
   const emptyView = document.getElementById("games-companion-empty");
+  const deviceNote = document.getElementById("games-companion-device-note");
+  const isMobileDevice = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   if (!tabHost || !libraryView || !workspace || !picker || !addButton) return;
 
   const catalogue = {
@@ -87,9 +89,13 @@
     if (launchButton) {
       const connected = Boolean(window.chrome?.webview?.postMessage);
       launchButton.disabled = !connected;
+      launchButton.hidden = isMobileDevice;
       if (bridgeStatus) bridgeStatus.textContent = connected
-        ? "Desktop bridge detected. You can launch the installed companion."
-        : "Desktop bridge not connected on this website test.";
+        ? "The Hub for Windows is connected. Launch the installed Gaming Companion."
+        : isMobileDevice
+          ? "Mobile workspace ready. Windows app launching is available from your PC."
+          : "Open Games Hub in The Hub for Windows to launch the native companion.";
+      if (deviceNote) deviceNote.hidden = !isMobileDevice;
     }
   }
   addButton.addEventListener("click", () => {
@@ -108,8 +114,14 @@
   });
   launchButton?.addEventListener("click", () => {
     if (!window.chrome?.webview?.postMessage) return;
+    launchButton.disabled = true;
+    if (bridgeStatus) bridgeStatus.textContent = "Opening Gaming Companion…";
     window.chrome.webview.postMessage({ type: "games-companion-launch", gameId: "marathon" });
-    if (bridgeStatus) bridgeStatus.textContent = "Launch request sent to the desktop Hub.";
+  });
+  window.chrome?.webview?.addEventListener("message", event => {
+    if (event.data?.type !== "games-companion-launch-result") return;
+    if (bridgeStatus) bridgeStatus.textContent = event.data.message || (event.data.success ? "Gaming Companion opened." : "Gaming Companion could not be opened.");
+    if (launchButton) launchButton.disabled = false;
   });
   render();
   document.addEventListener("sports:screen-changed", event => {

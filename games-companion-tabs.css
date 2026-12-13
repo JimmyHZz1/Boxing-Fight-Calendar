@@ -53,3 +53,40 @@
 .games-companion-empty p{color:#9da7b5;font-size:11px}
 @media(max-width:700px){.games-companion-tabs{gap:3px;padding:4px}.games-companion-tab{padding:0 9px;font-size:8px}.games-companion-tab-wrap .games-companion-tab{padding:0 6px}.games-companion-workspace-heading{padding:16px}.games-companion-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.games-companion-preview-art{min-height:150px}}
 @media(max-width:420px){.games-companion-workspace-mark{width:53px;height:53px;font-size:22px}.games-companion-preview-body{padding:15px}.games-companion-preview-title{align-items:flex-start;flex-direction:column}.games-companion-tools>div{min-height:96px;padding:10px}.games-companion-tab{gap:5px;padding:0 7px}.games-companion-tab-icon{width:17px;height:17px}}
+
+
+/* Cross-device companion workspace refinements. */
+.games-companion-device-note{flex-basis:100%;margin:2px 0 0;color:#b8c6d8;font-size:10px;line-height:1.55}
+.games-companion-preview-actions #games-companion-bridge-status{max-width:560px}
+.games-companion-launch[hidden]{display:none!important}
+@media(max-width:700px){
+  .games-companion-tabs{position:relative;display:flex;flex-wrap:nowrap;align-items:center;gap:4px;min-height:46px;padding:4px;overflow:visible}
+  .games-companion-tabs>[data-companion-tab="library"]{flex:none;min-height:34px;padding:0 9px}
+  .games-companion-open-tabs{flex:1 1 auto;width:0;max-width:calc(100% - 96px);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+  .games-companion-open-tabs::-webkit-scrollbar{display:none}
+  .games-companion-tab-wrap{flex:none}
+  .games-companion-tab-wrap .games-companion-tab{min-height:34px;padding:0 8px}
+  .games-companion-tab-close{width:25px;height:30px}
+  .games-companion-tab-actions{margin-left:auto}
+  .games-companion-add{width:34px;height:34px}
+  .games-companion-picker{position:fixed;top:auto;right:12px;left:12px;bottom:calc(14px + env(safe-area-inset-bottom));width:auto;max-height:min(65vh,440px);overflow-y:auto}
+  .games-companion-workspace{min-height:0;padding:8px 0 24px}
+  .games-companion-workspace-heading{align-items:flex-start;gap:12px;margin:4px 0 14px;padding:14px}
+  .games-companion-workspace-heading p{font-size:12px}
+  .games-companion-workspace-mark{width:48px;height:48px;font-size:20px}
+  .games-companion-preview-art{min-height:132px;padding:16px}
+  .games-companion-preview-mark{right:10px;font-size:132px}
+  .games-companion-preview-body{padding:15px}
+  .games-companion-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:14px 0}
+  .games-companion-tools>div{min-height:96px;padding:10px}
+  .games-companion-preview-actions{align-items:stretch;flex-direction:column;gap:9px}
+  .games-companion-preview-actions #games-companion-bridge-status{max-width:none}
+  .games-companion-device-note{font-size:11px}
+}
+@media(max-width:380px){
+  .games-companion-tabs>[data-companion-tab="library"]{padding:0 7px;font-size:7px}
+  .games-companion-tab-wrap .games-companion-tab{gap:4px;padding:0 6px;font-size:7px}
+  .games-companion-tab-close{width:22px}
+  .games-companion-tools{grid-template-columns:1fr}
+  .games-companion-workspace-heading h1{font-size:30px}
+}
