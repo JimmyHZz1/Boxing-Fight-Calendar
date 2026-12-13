@@ -846,7 +846,7 @@
           "ordering": 4,
           "card_section": "main",
           "sport": "mma",
-          "weight_class": "Catchweight",
+          "weight_class": "Catch Weight",
           "division_slug": "catchweight",
           "tournament": null,
           "is_title": false,
@@ -1074,7 +1074,7 @@
           "ordering": 9,
           "card_section": "prelims",
           "sport": "mma",
-          "weight_class": "Catchweight",
+          "weight_class": "Catch Weight",
           "division_slug": "catchweight",
           "tournament": null,
           "is_title": false,
@@ -1112,7 +1112,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 42,
             "slug": "jacqueline-cavalcanti",
@@ -1129,8 +1129,19 @@
             "nationality": "New Zealand",
             "country_code": "NZ"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 218,
+            "method": "Could Not Continue",
+            "method_normalized": "no_contest",
+            "finish_detail": null,
+            "finish_position": null,
+            "finish_target": null,
+            "round": 2,
+            "time": "2:20",
+            "time_seconds": 140,
+            "details": "Injury"
+          },
+          "referee": "Chris Tognoni",
           "bonus": null
         },
         {
@@ -1144,7 +1155,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 31,
             "slug": "malcolm-wellmaker",
@@ -1161,8 +1172,19 @@
             "nationality": "United States",
             "country_code": "US"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 543,
+            "method": "Decision - Split",
+            "method_normalized": "decision_split",
+            "finish_detail": "Split",
+            "finish_position": null,
+            "finish_target": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 29 - 28. 28 - 29."
+          },
+          "referee": "Herb Dean",
           "bonus": null
         },
         {
@@ -1176,7 +1198,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 73,
             "slug": "angela-hill",
@@ -1193,8 +1215,19 @@
             "nationality": "England",
             "country_code": null
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 73,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "finish_target": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "28 - 29. 28 - 29. 28 - 29."
+          },
+          "referee": "Kerry Hatley",
           "bonus": null
         },
         {
@@ -1208,7 +1241,7 @@
           "is_title": false,
           "is_main": false,
           "scheduled_rounds": 3,
-          "status": "announced",
+          "status": "completed",
           "fighter_a": {
             "id": 31848,
             "slug": "roque-conceicao",
@@ -1225,8 +1258,19 @@
             "nationality": "Peru",
             "country_code": "PE"
           },
-          "result": null,
-          "referee": null,
+          "result": {
+            "winner_fighter_id": 31848,
+            "method": "Decision - Unanimous",
+            "method_normalized": "decision_unanimous",
+            "finish_detail": "Unanimous",
+            "finish_position": null,
+            "finish_target": null,
+            "round": 3,
+            "time": "5:00",
+            "time_seconds": 300,
+            "details": "27 - 30. 27 - 29. 27 - 29."
+          },
+          "referee": "Chris Tognoni",
           "bonus": null
         }
       ],
@@ -1785,5 +1829,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-12T05:53:28Z"
+  "last_updated": "2026-12-13T00:09:33Z"
 }
