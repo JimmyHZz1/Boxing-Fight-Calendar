@@ -2008,7 +2008,7 @@
       "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
     }
   },
-  "updated_at": "2026-12-13T13:29:39Z",
+  "updated_at": "2026-12-13T19:24:34Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2158,8 +2158,8 @@
     "charles johnson": "2026-12-09T23:12:37Z",
     "johnny walker": "2026-12-10T11:27:56Z",
     "abdul rakhman yakhyaev": "2026-12-13T04:04:36Z",
-    "alonzo menifield": "2026-11-28T23:53:34Z",
-    "reinier de ridder": "2026-11-29T06:26:13Z",
+    "alonzo menifield": "2026-12-13T19:24:34Z",
+    "reinier de ridder": "2026-12-13T19:24:34Z",
     "justin gaethje": "2026-11-29T06:26:13Z",
     "ilia topuria": "2026-11-29T06:26:13Z",
     "arman tsarukyan": "2026-11-29T15:49:08Z",
@@ -2167,7 +2167,7 @@
     "max holloway": "2026-11-29T15:49:08Z",
     "paddy pimblett": "2026-11-29T22:34:20Z",
     "benoit saint denis": "2026-11-29T22:34:20Z",
-    "quillan salkilld": "2026-11-29T22:34:20Z",
+    "quillan salkilld": "2026-12-13T19:24:34Z",
     "mauricio ruffy": "2026-11-30T04:00:51Z",
     "salahdine parnasse": "2026-11-30T04:00:51Z",
     "mateusz gamrot": "2026-11-30T04:00:51Z",
@@ -2221,11 +2221,11 @@
     "nora cornolle": "2026-12-06T20:04:00Z",
     "alice pereira": "2026-12-06T20:04:00Z",
     "natalia silva": "2026-12-08T23:18:22Z",
-    "valentina shevchenko": "2026-11-13T21:55:12Z",
+    "valentina shevchenko": "2026-12-13T19:24:34Z",
     "alexa grasso": "2026-11-13T21:55:12Z",
     "manon fiorot": "2026-11-13T21:55:12Z",
     "jasmine jasudavicius": "2026-11-14T02:03:57Z",
-    "erin blanchfield": "2026-11-14T02:03:57Z",
+    "erin blanchfield": "2026-12-13T19:24:34Z",
     "rose namajunas": "2026-11-14T02:03:57Z",
     "maycee barber": "2026-11-14T02:03:57Z",
     "wang cong": "2026-11-14T09:16:34Z",
@@ -2401,24 +2401,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 112,
+    "batch_number": 113,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 578,
+    "cumulative_attempted": 583,
     "cumulative_found": 140,
-    "cumulative_missing": 438,
-    "cumulative_rejected": 454,
-    "last_batch_at": "2026-12-13T04:04:36Z",
-    "last_successful_batch_at": "2026-12-13T04:04:36Z",
+    "cumulative_missing": 443,
+    "cumulative_rejected": 456,
+    "last_batch_at": "2026-12-13T19:24:34Z",
+    "last_successful_batch_at": "2026-12-13T19:24:34Z",
     "last_rate_limited_at": "2026-12-12T11:44:50Z",
     "history": [
-      {
-        "batch": 83,
-        "at": "2026-11-28T23:53:34Z",
-        "attempted": 4,
-        "found": 1,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 84,
         "at": "2026-11-29T06:26:13Z",
@@ -2646,6 +2638,14 @@
       {
         "batch": 112,
         "at": "2026-12-13T04:04:36Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
+      },
+      {
+        "batch": 113,
+        "at": "2026-12-13T19:24:34Z",
         "attempted": 5,
         "found": 0,
         "missing": 5,

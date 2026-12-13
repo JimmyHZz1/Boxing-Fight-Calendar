@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -5222,17 +5242,47 @@
             {
               "rank": 2,
               "name": "Alexa Grasso",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alexa-grasso.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alexa_Grasso_2020_01.png",
+              "image_credit": "Wikimedia Commons · La Tribuna · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alexa Grasso",
+              "image_verified_at": "2026-11-13T21:55:12Z",
+              "image_local_path": "assets/images/ufc/alexa-grasso.png"
             },
             {
               "rank": 3,
               "name": "Manon Fiorot",
-              "image_url": null
+              "image_url": "./assets/images/ufc/manon-fiorot.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:MANON_FIOROT_ET_ALDRIC_CASSATA,_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Lucie Bertaud · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Manon Fiorot",
+              "image_verified_at": "2026-11-13T21:55:12Z",
+              "image_local_path": "assets/images/ufc/manon-fiorot.jpg"
             },
             {
               "rank": 4,
               "name": "Jasmine Jasudavicius",
-              "image_url": null
+              "image_url": "./assets/images/ufc/jasmine-jasudavicius.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Jasmine_Jasudavicius_2023.png",
+              "image_credit": "Wikimedia Commons · MM-eh · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Jasmine Jasudavicius",
+              "image_verified_at": "2026-11-14T02:03:57Z",
+              "image_local_path": "assets/images/ufc/jasmine-jasudavicius.png"
             },
             {
               "rank": 5,
@@ -5242,12 +5292,32 @@
             {
               "rank": 6,
               "name": "Rose Namajunas",
-              "image_url": null
+              "image_url": "./assets/images/ufc/rose-namajunas.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Rose_Namajunas.jpg",
+              "image_credit": "Wikimedia Commons · Andy Grahn · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Rose Namajunas",
+              "image_verified_at": "2026-11-14T02:03:57Z",
+              "image_local_path": "assets/images/ufc/rose-namajunas.jpg"
             },
             {
               "rank": 7,
               "name": "Maycee Barber",
-              "image_url": null
+              "image_url": "./assets/images/ufc/maycee-barber.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Maycee_Barber_(cropped).png",
+              "image_credit": "Wikimedia Commons · Maritza Sanchez · CC BY 4.0",
+              "image_license": "CC BY 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Maycee Barber",
+              "image_verified_at": "2026-11-14T02:03:57Z",
+              "image_local_path": "assets/images/ufc/maycee-barber.png"
             },
             {
               "rank": 8,
@@ -6150,32 +6220,101 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 578,
-    "found": 159,
-    "missing": 422,
-    "rejected": 454,
-    "by_sport": {},
+    "attempted": 5,
+    "found": 162,
+    "missing": 574,
+    "rejected": 2,
+    "by_sport": {
+      "ufc": {
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Alonzo Menifield",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Reinier de Ridder",
+        "queries": 3,
+        "candidate_files": 2,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 2
+        }
+      },
+      {
+        "name": "Quillan Salkilld",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Valentina Shevchenko",
+        "queries": 4,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Erin Blanchfield",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 2
+    },
+    "checked_at": "2026-12-13T19:24:34Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 583,
+    "cumulative_found": 140,
+    "cumulative_missing": 443,
+    "cumulative_rejected": 456,
+    "batch_number": 113,
+    "last_batch_at": "2026-12-13T19:24:34Z",
+    "last_successful_batch_at": "2026-12-13T19:24:34Z",
+    "last_rate_limited_at": "2026-12-12T11:44:50Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 342,
+        "with_image": 0,
+        "missing": 342
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 46,
+        "missing": 4
       },
       "ufc": {
         "total": 206,
-        "with_image": 75,
-        "missing": 131
+        "with_image": 80,
+        "missing": 126
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -6183,16 +6322,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-13T13:29:39Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 438,
-    "cumulative_rejected": 454,
-    "batch_number": 112,
-    "last_batch_at": "2026-12-13T04:04:36Z",
-    "last_successful_batch_at": "2026-12-13T04:04:36Z",
-    "last_rate_limited_at": "2026-12-12T11:44:50Z",
-    "enrichment_status": "awaiting next scheduled batch",
     "rate_limited": false
   },
   "last_updated": "2026-12-13T13:29:39Z"
