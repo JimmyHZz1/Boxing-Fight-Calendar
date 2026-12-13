@@ -6,12 +6,13 @@
   <meta name="theme-color" content="#101114">
   <meta name="description" content="The Hub brings Sports, Games, SWGOH and more together in one place.">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./styles.css?v=20261112-14">
+  <link rel="stylesheet" href="./styles.css?v=20261213-companion-tabs-01">
   <title>The Hub</title>
   <link rel="stylesheet" href="./swgoh.css?v=20261112-06">
   <link rel="stylesheet" href="./esports-hub.css?v=20261123-01">
   <link rel="stylesheet" href="./stocks-hub.css?v=20261125-01">
-  <link rel="stylesheet" href="./f1-timing-test.css?v=20261129-01">\n</head>
+  <link rel="stylesheet" href="./f1-timing-test.css?v=20261129-01">
+  <link rel="stylesheet" href="./games-companion-tabs.css?v=20261213-01">\n</head>
 <body>
   <div class="app-shell">
     <header class="topbar">
@@ -421,6 +422,19 @@
       </section>
 
       <section id="games-calendar-screen" class="screen games-calendar-screen" aria-labelledby="games-calendar-title">
+        <nav class="games-companion-tabs" id="games-companion-tabs" aria-label="Games Hub workspace tabs">
+          <button type="button" class="games-companion-tab is-active" data-companion-tab="library" aria-current="page"><span class="games-companion-tab-icon">▦</span><span>LIBRARY</span></button>
+          <div class="games-companion-open-tabs" id="games-companion-open-tabs" role="tablist" aria-label="Open companion applications"></div>
+          <div class="games-companion-tab-actions">
+            <button type="button" class="games-companion-add" id="games-companion-add" aria-label="Open a companion application" aria-expanded="false">＋</button>
+            <div class="games-companion-picker" id="games-companion-picker" hidden>
+              <span class="eyebrow games-eyebrow">AVAILABLE COMPANIONS</span>
+              <button type="button" data-open-companion="marathon"><span class="games-companion-picker-mark">M</span><span><strong>MARATHON</strong><small>Gaming Companion · Preview</small></span><b>OPEN →</b></button>
+              <p>More game companions will appear here as they are added.</p>
+            </div>
+          </div>
+        </nav>
+        <div class="games-library-view" id="games-library-view">
         <section class="games-up-next-strip" aria-label="Major upcoming PC and console game releases"><div class="games-up-next-label"><span class="eyebrow games-eyebrow">UP NEXT</span><span>MAJOR PC &amp; CONSOLE RELEASES</span></div><div id="games-up-next-ticker" class="games-up-next-ticker next-event-ticker" aria-live="polite"><span class="games-up-next-loading">Loading upcoming releases…</span></div></section>
         <div class="games-hero-layout">
           <div class="games-page-intro games-calendar-hero">
@@ -463,6 +477,34 @@
         </section>
       </div>
         <div class="games-page-footer"><span>GAMES CALENDAR · PC &amp; CONSOLE RELEASES</span></div>
+        </div>
+        <section class="games-companion-workspace" id="games-companion-workspace" hidden aria-live="polite">
+          <div class="games-companion-workspace-heading">
+            <div><span class="eyebrow games-eyebrow">GAME COMPANION WORKSPACE</span><h1>Gaming <em>companions.</em></h1><p>Open game-specific tools alongside your Games Hub library. Your companion tabs stay available while you browse releases.</p></div>
+            <span class="games-companion-workspace-mark" aria-hidden="true">GC</span>
+          </div>
+          <article class="games-companion-preview" id="games-companion-marathon" hidden>
+            <div class="games-companion-preview-art">
+              <div class="games-companion-preview-brand"><span>MARATHON</span><small>BUNGIE · EXTRACTION SHOOTER</small></div>
+              <div class="games-companion-preview-mark" aria-hidden="true">M</div>
+            </div>
+            <div class="games-companion-preview-body">
+              <div class="games-companion-preview-title"><div><span class="eyebrow games-eyebrow">GAMING COMPANION</span><h2>Marathon <em>companion.</em></h2></div><span class="games-companion-preview-status">WEB PREVIEW</span></div>
+              <p>This is the embedded workspace and tab-system test. The native Windows companion and its in-game HUD remain separate applications; launching them requires the desktop integration bridge.</p>
+              <div class="games-companion-tools">
+                <div><span>01</span><strong>LOADOUT PLANNER</strong><small>Plan and save equipment setups</small></div>
+                <div><span>02</span><strong>GAME INTELLIGENCE</strong><small>Reference information and guides</small></div>
+                <div><span>03</span><strong>SESSION NOTES</strong><small>Keep notes between sessions</small></div>
+                <div><span>04</span><strong>HUD CONFIGURATION</strong><small>Manage the separate desktop HUD</small></div>
+              </div>
+              <div class="games-companion-preview-actions">
+                <button type="button" class="games-companion-launch" id="games-companion-launch">↗ LAUNCH WINDOWS COMPANION</button>
+                <span id="games-companion-bridge-status" role="status">Desktop bridge not connected on this website test.</span>
+              </div>
+            </div>
+          </article>
+          <div class="games-companion-empty" id="games-companion-empty" hidden><strong>Companion unavailable</strong><p>This companion profile is not installed or could not be loaded.</p></div>
+        </section>
       </section>
 
       <section id="games-platform-calendar-screen" class="screen games-platform-calendar-screen" aria-labelledby="games-platform-calendar-title">
@@ -718,6 +760,7 @@
   <script src="./games-calendar.js?v=20261112-01"></script>
   <script src="./games-popularity.js?v=20261110-07"></script>
   <script src="./games-discovery.js?v=20261112-02"></script>
+  <script src="./games-companion-tabs.js?v=20261213-01"></script>
   <script src="./entertainment-hub.js?v=20261113-01"></script>
   <script src="./notifications.js?v=20261111-02"></script>
   <script src="./data-health.js?v=20261111-02"></script>
