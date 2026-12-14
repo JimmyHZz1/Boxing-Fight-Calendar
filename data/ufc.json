@@ -1555,7 +1555,7 @@
       "status": "announced",
       "number": null,
       "is_ppv": true,
-      "is_title_card": false,
+      "is_title_card": true,
       "main_card_at": "2027-02-21T01:00:00.000Z",
       "prelims_at": "2027-02-20T23:00:00.000Z",
       "early_prelims_at": null,
@@ -1596,5 +1596,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-13T13:29:39Z"
+  "last_updated": "2026-12-14T06:28:00Z"
 }
