@@ -2008,7 +2008,7 @@
       "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
     }
   },
-  "updated_at": "2026-12-14T06:28:00Z",
+  "updated_at": "2026-12-14T08:42:00Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2171,8 +2171,8 @@
     "mauricio ruffy": "2026-11-30T04:00:51Z",
     "salahdine parnasse": "2026-11-30T04:00:51Z",
     "mateusz gamrot": "2026-11-30T04:00:51Z",
-    "rafael fiziev": "2026-11-30T04:00:51Z",
-    "tom nolan": "2026-11-30T15:59:26Z",
+    "rafael fiziev": "2026-12-14T08:42:00Z",
+    "tom nolan": "2026-12-14T08:42:00Z",
     "renato moicano": "2026-11-30T15:59:26Z",
     "dan hooker": "2026-11-30T15:59:26Z",
     "islam makhachev": "2026-12-01T06:42:28Z",
@@ -2401,24 +2401,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 113,
+    "batch_number": 114,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 583,
+    "cumulative_attempted": 586,
     "cumulative_found": 140,
-    "cumulative_missing": 443,
-    "cumulative_rejected": 456,
-    "last_batch_at": "2026-12-13T19:24:34Z",
-    "last_successful_batch_at": "2026-12-13T19:24:34Z",
-    "last_rate_limited_at": "2026-12-12T11:44:50Z",
+    "cumulative_missing": 446,
+    "cumulative_rejected": 458,
+    "last_batch_at": "2026-12-14T08:42:00Z",
+    "last_successful_batch_at": "2026-12-14T08:42:00Z",
+    "last_rate_limited_at": "2026-12-14T08:42:00Z",
     "history": [
-      {
-        "batch": 84,
-        "at": "2026-11-29T06:26:13Z",
-        "attempted": 4,
-        "found": 2,
-        "missing": 2,
-        "rate_limited": true
-      },
       {
         "batch": 85,
         "at": "2026-11-29T15:49:08Z",
@@ -2650,8 +2642,16 @@
         "found": 0,
         "missing": 5,
         "rate_limited": false
+      },
+      {
+        "batch": 114,
+        "at": "2026-12-14T08:42:00Z",
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
+        "rate_limited": true
       }
     ],
-    "last_batch_rate_limited": false
+    "last_batch_rate_limited": true
   }
 }
