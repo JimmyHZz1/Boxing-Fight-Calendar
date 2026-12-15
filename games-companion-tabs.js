@@ -5,6 +5,7 @@
   if (!screen) return;
   const tabHost = document.getElementById("games-companion-open-tabs");
   const libraryView = document.getElementById("games-library-view");
+  const directoryView = document.getElementById("games-companion-directory");
   const workspace = document.getElementById("games-companion-workspace");
   const picker = document.getElementById("games-companion-picker");
   const addButton = document.getElementById("games-companion-add");
@@ -23,21 +24,21 @@
     "the-division-2": { id: "the-division-2", label: "THE DIVISION 2", icon: "D", available: true, planned: true, title: "The Division 2", detail: "A planned companion for builds, gear, activities and seasonal progression." }
   };
   let openTabs = [];
-  let activeTab = "library";
+  let activeTab = "directory";
 
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
     if (Array.isArray(saved.openTabs)) {
       openTabs = saved.openTabs.filter(id => catalogue[id]?.available).filter((id, i, all) => all.indexOf(id) === i);
     }
-    if (saved.activeTab === "library" || openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
+    if (saved.activeTab === "directory" || saved.activeTab === "library" || openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
   } catch (_) { /* Use the default library tab when storage is unavailable. */ }
 
   const save = () => {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ openTabs, activeTab })); } catch (_) {}
   };
   const selectTab = id => {
-    if (id !== "library" && !openTabs.includes(id)) return;
+    if (id !== "directory" && id !== "library" && !openTabs.includes(id)) return;
     activeTab = id;
     render();
     save();
@@ -51,7 +52,7 @@
   };
   const closeCompanion = id => {
     openTabs = openTabs.filter(tab => tab !== id);
-    if (activeTab === id) activeTab = "library";
+    if (activeTab === id) activeTab = "directory";
     render();
     save();
   };
@@ -83,13 +84,17 @@
       tab.append(select, close);
       tabHost.append(tab);
     });
-    screen.querySelector('[data-companion-tab="library"]').classList.toggle("is-active", activeTab === "library");
-    screen.querySelector('[data-companion-tab="library"]').setAttribute("aria-current", activeTab === "library" ? "page" : "false");
+    screen.querySelectorAll("[data-companion-tab]").forEach(button => {
+      const active = button.dataset.companionTab === activeTab;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-current", active ? "page" : "false");
+    });
+    directoryView.hidden = activeTab !== "directory";
     libraryView.hidden = activeTab !== "library";
-    workspace.hidden = activeTab === "library";
+    workspace.hidden = activeTab === "library" || activeTab === "directory";
     marathonView.hidden = activeTab !== "marathon";
-    emptyView.hidden = activeTab === "marathon" || activeTab === "library";
-    if (activeTab !== "marathon" && activeTab !== "library") {
+    emptyView.hidden = activeTab === "marathon" || activeTab === "library" || activeTab === "directory";
+    if (activeTab !== "marathon" && activeTab !== "library" && activeTab !== "directory") {
       const item = catalogue[activeTab];
       const title = emptyView.querySelector("strong");
       const detail = emptyView.querySelector("p");
