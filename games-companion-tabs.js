@@ -25,7 +25,7 @@
     "the-division-2": { id: "the-division-2", label: "THE DIVISION 2", icon: "D", available: true, planned: true, title: "The Division 2", detail: "A planned companion for builds, gear, activities and seasonal progression." }
   };
   let openTabs = [];
-  let activeTab = "library";
+  let activeTab = "calendar";
 
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY) || "{}");
@@ -33,14 +33,14 @@
       openTabs = saved.openTabs.filter(id => catalogue[id]?.available).filter((id, i, all) => all.indexOf(id) === i);
     }
     if (openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
-    else activeTab = "library"; // The existing Library tab now opens the companion apps directory.
+    else activeTab = "calendar"; // Enter Games Hub on the release calendar, not the companion directory.
   } catch (_) { /* Use the default library tab when storage is unavailable. */ }
 
   const save = () => {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ openTabs, activeTab })); } catch (_) {}
   };
   const selectTab = id => {
-    if (id !== "library" && !openTabs.includes(id)) return;
+    if (id !== "calendar" && id !== "library" && !openTabs.includes(id)) return;
     activeTab = id;
     render();
     save();
@@ -54,7 +54,7 @@
   };
   const closeCompanion = id => {
     openTabs = openTabs.filter(tab => tab !== id);
-    if (activeTab === id) activeTab = "library";
+    if (activeTab === id) activeTab = "calendar";
     render();
     save();
   };
@@ -92,10 +92,10 @@
       button.setAttribute("aria-current", active ? "page" : "false");
     });
     directoryView.hidden = activeTab !== "library";
-    libraryView.hidden = true;
-    workspace.hidden = activeTab === "library";
+    libraryView.hidden = activeTab !== "calendar";
+    workspace.hidden = activeTab === "library" || activeTab === "calendar";
     marathonView.hidden = activeTab !== "marathon";
-    emptyView.hidden = activeTab === "marathon" || activeTab === "library";
+    emptyView.hidden = activeTab === "marathon" || activeTab === "library" || activeTab === "calendar";
     if (activeTab !== "marathon" && activeTab !== "library") {
       const item = catalogue[activeTab];
       const title = emptyView.querySelector("strong");
