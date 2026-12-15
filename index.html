@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="./esports-hub.css?v=20261123-01">
   <link rel="stylesheet" href="./stocks-hub.css?v=20261125-01">
   <link rel="stylesheet" href="./f1-timing-test.css?v=20261129-01">
-  <link rel="stylesheet" href="./games-companion-tabs.css?v=20261214-01">\n</head>
+  <link rel="stylesheet" href="./games-companion-tabs.css?v=20261215-01">\n</head>
 <body>
   <div class="app-shell">
     <header class="topbar">
@@ -423,7 +423,7 @@
 
       <section id="games-calendar-screen" class="screen games-calendar-screen" aria-labelledby="games-calendar-title">
         <nav class="games-companion-tabs" id="games-companion-tabs" aria-label="Games Hub workspace tabs">
-          <button type="button" class="games-companion-tab is-active" data-companion-tab="library" aria-current="page"><span class="games-companion-tab-icon">▦</span><span>LIBRARY</span></button>
+          <button type="button" class="games-companion-tab is-active" data-companion-tab="library" aria-current="page"><span class="games-companion-tab-icon">⌘</span><span>COMPANION APPS</span></button>
           <div class="games-companion-open-tabs" id="games-companion-open-tabs" role="tablist" aria-label="Open companion applications"></div>
           <div class="games-companion-tab-actions">
             <button type="button" class="games-companion-add" id="games-companion-add" aria-label="Open a companion application" aria-expanded="false">＋</button>
@@ -437,6 +437,19 @@
             </div>
           </div>
         </nav>
+        <section class="games-companion-directory" id="games-companion-directory" aria-labelledby="games-companion-directory-title">
+          <div class="games-companion-directory-heading">
+            <div><span class="eyebrow games-eyebrow">YOUR GAME COMPANIONS</span><h1 id="games-companion-directory-title">One game. <em>One companion.</em></h1><p>Open a dedicated workspace for a game. Companion tabs stay available while you move between them.</p></div>
+            <span class="games-companion-directory-count">4 COMPANIONS</span>
+          </div>
+          <div class="games-companion-directory-grid">
+            <article class="games-companion-directory-card is-ready"><span class="games-companion-directory-mark">M</span><div class="games-companion-directory-card-copy"><span class="games-companion-directory-status">PREVIEW AVAILABLE</span><h2>Marathon</h2><p>Companion workspace with Windows app launch support.</p></div><button type="button" data-open-companion="marathon">OPEN COMPANION →</button></article>
+            <article class="games-companion-directory-card"><span class="games-companion-directory-mark">D</span><div class="games-companion-directory-card-copy"><span class="games-companion-directory-status">PLANNED</span><h2>Destiny 2</h2><p>Planned tools for activities, loadouts, vendors and progression.</p></div><button type="button" data-open-companion="destiny-2">VIEW PREVIEW →</button></article>
+            <article class="games-companion-directory-card"><span class="games-companion-directory-mark">H</span><div class="games-companion-directory-card-copy"><span class="games-companion-directory-status">PLANNED</span><h2>Helldivers 2</h2><p>Planned tools for operations, galactic war progress, stratagems and loadouts.</p></div><button type="button" data-open-companion="helldivers-2">VIEW PREVIEW →</button></article>
+            <article class="games-companion-directory-card"><span class="games-companion-directory-mark">D</span><div class="games-companion-directory-card-copy"><span class="games-companion-directory-status">PLANNED</span><h2>The Division 2</h2><p>Planned tools for builds, gear, activities and seasonal progression.</p></div><button type="button" data-open-companion="the-division-2">VIEW PREVIEW →</button></article>
+          </div>
+          <p class="games-companion-directory-note">Planned companions are catalogue entries only; their game integrations are not yet implemented.</p>
+        </section>
         <div class="games-library-view" id="games-library-view">
         <section class="games-up-next-strip" aria-label="Major upcoming PC and console game releases"><div class="games-up-next-label"><span class="eyebrow games-eyebrow">UP NEXT</span><span>MAJOR PC &amp; CONSOLE RELEASES</span></div><div id="games-up-next-ticker" class="games-up-next-ticker next-event-ticker" aria-live="polite"><span class="games-up-next-loading">Loading upcoming releases…</span></div></section>
         <div class="games-hero-layout">
@@ -763,7 +776,7 @@
   <script src="./games-calendar.js?v=20261112-01"></script>
   <script src="./games-popularity.js?v=20261110-07"></script>
   <script src="./games-discovery.js?v=20261112-02"></script>
-  <script src="./games-companion-tabs.js?v=20261213-01"></script>
+  <script src="./games-companion-tabs.js?v=20261215-01"></script>
   <script src="./entertainment-hub.js?v=20261113-01"></script>
   <script src="./notifications.js?v=20261111-02"></script>
   <script src="./data-health.js?v=20261111-02"></script>

@@ -1,10 +1,12 @@
 (() => {
   "use strict";
-  const STORAGE_KEY = "theHubGamesCompanionTabsV1";
+  const STORAGE_KEY = "theHubGamesCompanionTabsV2";
+  const LEGACY_STORAGE_KEY = "theHubGamesCompanionTabsV1";
   const screen = document.getElementById("games-calendar-screen");
   if (!screen) return;
   const tabHost = document.getElementById("games-companion-open-tabs");
   const libraryView = document.getElementById("games-library-view");
+  const directoryView = document.getElementById("games-companion-directory");
   const workspace = document.getElementById("games-companion-workspace");
   const picker = document.getElementById("games-companion-picker");
   const addButton = document.getElementById("games-companion-add");
@@ -26,11 +28,12 @@
   let activeTab = "library";
 
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY) || "{}");
     if (Array.isArray(saved.openTabs)) {
       openTabs = saved.openTabs.filter(id => catalogue[id]?.available).filter((id, i, all) => all.indexOf(id) === i);
     }
-    if (saved.activeTab === "library" || openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
+    if (openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
+    else activeTab = "library"; // The existing Library tab now opens the companion apps directory.
   } catch (_) { /* Use the default library tab when storage is unavailable. */ }
 
   const save = () => {
@@ -83,9 +86,13 @@
       tab.append(select, close);
       tabHost.append(tab);
     });
-    screen.querySelector('[data-companion-tab="library"]').classList.toggle("is-active", activeTab === "library");
-    screen.querySelector('[data-companion-tab="library"]').setAttribute("aria-current", activeTab === "library" ? "page" : "false");
-    libraryView.hidden = activeTab !== "library";
+    screen.querySelectorAll("[data-companion-tab]").forEach(button => {
+      const active = button.dataset.companionTab === activeTab;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-current", active ? "page" : "false");
+    });
+    directoryView.hidden = activeTab !== "library";
+    libraryView.hidden = true;
     workspace.hidden = activeTab === "library";
     marathonView.hidden = activeTab !== "marathon";
     emptyView.hidden = activeTab === "marathon" || activeTab === "library";
@@ -112,10 +119,12 @@
     picker.hidden = !picker.hidden;
     addButton.setAttribute("aria-expanded", String(!picker.hidden));
   });
-  picker.addEventListener("click", event => {
+  const handleOpenCompanion = event => {
     const button = event.target.closest("[data-open-companion]");
     if (button) openCompanion(button.dataset.openCompanion);
-  });
+  };
+  picker.addEventListener("click", handleOpenCompanion);
+  directoryView?.addEventListener("click", handleOpenCompanion);
   document.addEventListener("click", event => {
     if (!picker.hidden && !picker.contains(event.target) && !addButton.contains(event.target)) {
       picker.hidden = true;
