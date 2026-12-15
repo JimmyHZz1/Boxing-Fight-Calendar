@@ -25,25 +25,22 @@
     "the-division-2": { id: "the-division-2", label: "THE DIVISION 2", icon: "D", available: true, planned: true, title: "The Division 2", detail: "A planned companion for builds, gear, activities and seasonal progression." }
   };
   let openTabs = [];
-  let activeTab = "directory";
+  let activeTab = "library";
 
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY) || "{}");
     if (Array.isArray(saved.openTabs)) {
       openTabs = saved.openTabs.filter(id => catalogue[id]?.available).filter((id, i, all) => all.indexOf(id) === i);
     }
-    if (localStorage.getItem(STORAGE_KEY)) {
-      if (saved.activeTab === "directory" || saved.activeTab === "library" || openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
-    } else {
-      activeTab = "directory"; // Upgrade existing installs to the new companion-directory landing view.
-    }
+    if (openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
+    else activeTab = "library"; // The existing Library tab now opens the companion apps directory.
   } catch (_) { /* Use the default library tab when storage is unavailable. */ }
 
   const save = () => {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ openTabs, activeTab })); } catch (_) {}
   };
   const selectTab = id => {
-    if (id !== "directory" && id !== "library" && !openTabs.includes(id)) return;
+    if (id !== "library" && !openTabs.includes(id)) return;
     activeTab = id;
     render();
     save();
@@ -57,7 +54,7 @@
   };
   const closeCompanion = id => {
     openTabs = openTabs.filter(tab => tab !== id);
-    if (activeTab === id) activeTab = "directory";
+    if (activeTab === id) activeTab = "library";
     render();
     save();
   };
@@ -94,12 +91,12 @@
       button.classList.toggle("is-active", active);
       button.setAttribute("aria-current", active ? "page" : "false");
     });
-    directoryView.hidden = activeTab !== "directory";
-    libraryView.hidden = activeTab !== "library";
-    workspace.hidden = activeTab === "library" || activeTab === "directory";
+    directoryView.hidden = activeTab !== "library";
+    libraryView.hidden = true;
+    workspace.hidden = activeTab === "library";
     marathonView.hidden = activeTab !== "marathon";
-    emptyView.hidden = activeTab === "marathon" || activeTab === "library" || activeTab === "directory";
-    if (activeTab !== "marathon" && activeTab !== "library" && activeTab !== "directory") {
+    emptyView.hidden = activeTab === "marathon" || activeTab === "library";
+    if (activeTab !== "marathon" && activeTab !== "library") {
       const item = catalogue[activeTab];
       const title = emptyView.querySelector("strong");
       const detail = emptyView.querySelector("p");
