@@ -17,7 +17,10 @@
   if (!tabHost || !libraryView || !workspace || !picker || !addButton) return;
 
   const catalogue = {
-    marathon: { id: "marathon", label: "MARATHON", icon: "M", available: true }
+    marathon: { id: "marathon", label: "MARATHON", icon: "M", available: true },
+    "destiny-2": { id: "destiny-2", label: "DESTINY 2", icon: "D", available: true, planned: true, title: "Destiny 2", detail: "A planned companion for activities, loadouts, vendors and progression." },
+    "helldivers-2": { id: "helldivers-2", label: "HELLDIVERS 2", icon: "H", available: true, planned: true, title: "Helldivers 2", detail: "A planned companion for operations, war progress, stratagems and loadouts." },
+    "the-division-2": { id: "the-division-2", label: "THE DIVISION 2", icon: "D", available: true, planned: true, title: "The Division 2", detail: "A planned companion for builds, gear, activities and seasonal progression." }
   };
   let openTabs = [];
   let activeTab = "library";
@@ -85,7 +88,14 @@
     libraryView.hidden = activeTab !== "library";
     workspace.hidden = activeTab === "library";
     marathonView.hidden = activeTab !== "marathon";
-    emptyView.hidden = activeTab === "marathon";
+    emptyView.hidden = activeTab === "marathon" || activeTab === "library";
+    if (activeTab !== "marathon" && activeTab !== "library") {
+      const item = catalogue[activeTab];
+      const title = emptyView.querySelector("strong");
+      const detail = emptyView.querySelector("p");
+      if (title) title.textContent = item ? item.title + " companion · planned" : "Companion unavailable";
+      if (detail) detail.textContent = item?.detail || "This companion profile is not available yet.";
+    }
     if (launchButton) {
       const connected = Boolean(window.chrome?.webview?.postMessage);
       launchButton.disabled = !connected;
