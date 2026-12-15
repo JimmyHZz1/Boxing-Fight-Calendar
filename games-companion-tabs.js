@@ -1,6 +1,7 @@
 (() => {
   "use strict";
-  const STORAGE_KEY = "theHubGamesCompanionTabsV1";
+  const STORAGE_KEY = "theHubGamesCompanionTabsV2";
+  const LEGACY_STORAGE_KEY = "theHubGamesCompanionTabsV1";
   const screen = document.getElementById("games-calendar-screen");
   if (!screen) return;
   const tabHost = document.getElementById("games-companion-open-tabs");
@@ -27,11 +28,15 @@
   let activeTab = "directory";
 
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY) || "{}");
     if (Array.isArray(saved.openTabs)) {
       openTabs = saved.openTabs.filter(id => catalogue[id]?.available).filter((id, i, all) => all.indexOf(id) === i);
     }
-    if (saved.activeTab === "directory" || saved.activeTab === "library" || openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
+    if (localStorage.getItem(STORAGE_KEY)) {
+      if (saved.activeTab === "directory" || saved.activeTab === "library" || openTabs.includes(saved.activeTab)) activeTab = saved.activeTab;
+    } else {
+      activeTab = "directory"; // Upgrade existing installs to the new companion-directory landing view.
+    }
   } catch (_) { /* Use the default library tab when storage is unavailable. */ }
 
   const save = () => {
@@ -117,10 +122,12 @@
     picker.hidden = !picker.hidden;
     addButton.setAttribute("aria-expanded", String(!picker.hidden));
   });
-  picker.addEventListener("click", event => {
+  const handleOpenCompanion = event => {
     const button = event.target.closest("[data-open-companion]");
     if (button) openCompanion(button.dataset.openCompanion);
-  });
+  };
+  picker.addEventListener("click", handleOpenCompanion);
+  directoryView?.addEventListener("click", handleOpenCompanion);
   document.addEventListener("click", event => {
     if (!picker.hidden && !picker.contains(event.target) && !addButton.contains(event.target)) {
       picker.hidden = true;
