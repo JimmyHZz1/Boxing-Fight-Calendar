@@ -1,32 +1,10 @@
 {
   "schema_version": 1,
   "provider": "IGDB PopScore",
-  "updated_at": "2026-12-13T21:25:10.917Z",
+  "updated_at": "2026-12-15T01:28:01.468Z",
   "status": "ok",
   "methodology": "Daily relative ranking across the upcoming PC and console release list. Weighted IGDB Visits (30%), Want to Play (40%), Playing (15%), Played (5%) and Twitch Hours Watched (10%). Steam-only player, review and sales signals are deliberately excluded so console-only games are not penalised. Missing metrics are omitted and remaining weights are renormalised.",
   "games": [
-    {
-      "slug": "silver-palace",
-      "title": "Silver Palace",
-      "release_date": "2026-12-14",
-      "platforms": [
-        "PC",
-        "PlayStation 5"
-      ],
-      "verification_status": "estimated",
-      "igdb_game_id": 343335,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar77di.jpg",
-      "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lowts.jpg",
-      "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/lowts.jpg",
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar77di.jpg",
-      "popularity_score": 100,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 1
-    },
     {
       "slug": "final-fantasy-vii-revelation",
       "title": "FINAL FANTASY VII REVELATION",
@@ -43,13 +21,13 @@
       "igdb_logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "logo_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62ze.jpg",
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar62e8.jpg",
-      "popularity_score": 67,
+      "popularity_score": 100,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 2
+      "popularity_rank": 1
     },
     {
       "slug": "there-are-no-ghosts",
@@ -64,13 +42,13 @@
       "igdb_logo_url": null,
       "logo_url": null,
       "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "popularity_score": 33,
+      "popularity_score": 50,
       "popularity_signals": [
         "want to play",
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 3
+      "popularity_rank": 2
     },
     {
       "slug": "romancing-saga-3-destinies-united",
@@ -95,7 +73,7 @@
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 4
+      "popularity_rank": 3
     }
   ]
 }
