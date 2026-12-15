@@ -837,136 +837,8 @@
           "bonus": null
         },
         {
-          "id": 93876,
-          "ordering": 5,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Heavyweight",
-          "division_slug": "heavyweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 556,
-            "slug": "ryan-spann",
-            "name": "Ryan Spann",
-            "nickname": "Superman",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 437,
-            "slug": "louie-sutherland",
-            "name": "Louie Sutherland",
-            "nickname": "Vanilla Gorilla",
-            "nationality": "Scotland",
-            "country_code": null
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93877,
-          "ordering": 6,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Heavyweight",
-          "division_slug": "heavyweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 344,
-            "slug": "kennedy-nzechukwu",
-            "name": "Kennedy Nzechukwu",
-            "nickname": "Chosen",
-            "nationality": "Nigeria",
-            "country_code": "NG"
-          },
-          "fighter_b": {
-            "id": 206,
-            "slug": "elisha-ellison",
-            "name": "Elisha Ellison",
-            "nickname": "The Snack Panther",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93878,
-          "ordering": 7,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Middleweight",
-          "division_slug": "middleweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 758,
-            "slug": "gilbert-urbina",
-            "name": "Gilbert Urbina",
-            "nickname": "The RGV Bad Boy",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 563,
-            "slug": "robert-valentin",
-            "name": "Robert Valentin",
-            "nickname": "Robzilla",
-            "nationality": "Switzerland",
-            "country_code": "CH"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93879,
-          "ordering": 8,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Flyweight",
-          "division_slug": "flyweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 222,
-            "slug": "alden-coria",
-            "name": "Alden Coria",
-            "nickname": "Cobra",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 21764,
-            "slug": "michael-aljarouj",
-            "name": "Michael Aljarouj",
-            "nickname": "The Soldier",
-            "nationality": "France",
-            "country_code": "FR"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
           "id": 93880,
-          "ordering": 9,
+          "ordering": 5,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Lightweight",
@@ -998,7 +870,7 @@
         },
         {
           "id": 93881,
-          "ordering": 10,
+          "ordering": 6,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Lightweight",
@@ -1029,9 +901,137 @@
           "bonus": null
         },
         {
+          "id": 93876,
+          "ordering": 7,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 556,
+            "slug": "ryan-spann",
+            "name": "Ryan Spann",
+            "nickname": "Superman",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 437,
+            "slug": "louie-sutherland",
+            "name": "Louie Sutherland",
+            "nickname": "Vanilla Gorilla",
+            "nationality": "Scotland",
+            "country_code": null
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93877,
+          "ordering": 8,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 344,
+            "slug": "kennedy-nzechukwu",
+            "name": "Kennedy Nzechukwu",
+            "nickname": "Chosen",
+            "nationality": "Nigeria",
+            "country_code": "NG"
+          },
+          "fighter_b": {
+            "id": 206,
+            "slug": "elisha-ellison",
+            "name": "Elisha Ellison",
+            "nickname": "The Snack Panther",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93878,
+          "ordering": 9,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Middleweight",
+          "division_slug": "middleweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 758,
+            "slug": "gilbert-urbina",
+            "name": "Gilbert Urbina",
+            "nickname": "The RGV Bad Boy",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 563,
+            "slug": "robert-valentin",
+            "name": "Robert Valentin",
+            "nickname": "Robzilla",
+            "nationality": "Switzerland",
+            "country_code": "CH"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93879,
+          "ordering": 10,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Flyweight",
+          "division_slug": "flyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 222,
+            "slug": "alden-coria",
+            "name": "Alden Coria",
+            "nickname": "Cobra",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 21764,
+            "slug": "michael-aljarouj",
+            "name": "Michael Aljarouj",
+            "nickname": "The Soldier",
+            "nationality": "France",
+            "country_code": "FR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
           "id": 93882,
           "ordering": 11,
-          "card_section": "main",
+          "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Bantamweight",
           "division_slug": "bantamweight",
@@ -1063,7 +1063,7 @@
         {
           "id": 93883,
           "ordering": 12,
-          "card_section": "main",
+          "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Heavyweight",
           "division_slug": "heavyweight",
@@ -1095,7 +1095,7 @@
         {
           "id": 93884,
           "ordering": 13,
-          "card_section": "main",
+          "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Women's Strawweight",
           "division_slug": "womens-strawweight",
@@ -1596,5 +1596,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-14T06:28:00Z"
+  "last_updated": "2026-12-15T05:11:53Z"
 }
