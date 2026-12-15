@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -6210,32 +6230,101 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 586,
-    "found": 165,
-    "missing": 416,
-    "rejected": 458,
-    "by_sport": {},
+    "attempted": 5,
+    "found": 163,
+    "missing": 469,
+    "rejected": 1,
+    "by_sport": {
+      "ufc": {
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "search_details": [
+      {
+        "name": "Dan Hooker",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Wang Cong",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Miranda Maverick",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Karine Silva",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Casey O'Neill",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-15T06:19:43Z",
+    "library_entries": 140,
     "newly_found": 0,
+    "cumulative_attempted": 591,
+    "cumulative_found": 140,
+    "cumulative_missing": 451,
+    "cumulative_rejected": 459,
+    "batch_number": 115,
+    "last_batch_at": "2026-12-15T06:19:43Z",
+    "last_successful_batch_at": "2026-12-15T06:19:43Z",
+    "last_rate_limited_at": "2026-12-14T08:42:00Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 238,
+        "with_image": 0,
+        "missing": 238
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 46,
+        "missing": 4
       },
       "ufc": {
         "total": 206,
         "with_image": 81,
         "missing": 125
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -6243,17 +6332,7 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-15T05:11:53Z",
-    "library_entries": 140,
-    "cumulative_found": 140,
-    "cumulative_missing": 446,
-    "cumulative_rejected": 458,
-    "batch_number": 114,
-    "last_batch_at": "2026-12-14T08:42:00Z",
-    "last_successful_batch_at": "2026-12-14T08:42:00Z",
-    "last_rate_limited_at": "2026-12-14T08:42:00Z",
-    "enrichment_status": "paused after rate limit",
-    "rate_limited": true
+    "rate_limited": false
   },
   "last_updated": "2026-12-15T05:11:53Z"
 }
