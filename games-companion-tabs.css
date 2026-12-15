@@ -111,6 +111,5 @@
 .games-companion-directory-card>button{grid-column:2;justify-self:start;margin-top:13px;padding:9px 11px;border:1px solid #526b8b;background:#26384e;color:#e4efff;font:800 8px 'DM Sans',sans-serif;letter-spacing:.7px;cursor:pointer}
 .games-companion-directory-card>button:hover{background:#344d6b}
 .games-companion-directory-note{margin:14px 2px 0;color:#8f9bad;font-size:9px;line-height:1.6}
-.games-companion-tabs>.games-companion-library-tab{border-left:1px solid #303746}
 @media(max-width:700px){.games-companion-directory-heading{align-items:flex-start;flex-direction:column;padding:16px}.games-companion-directory-grid{grid-template-columns:1fr}.games-companion-directory-card{min-height:132px}}
 @media(max-width:380px){.games-companion-directory-card{grid-template-columns:42px minmax(0,1fr);gap:0 10px;padding:13px}.games-companion-directory-mark{width:40px;height:40px}}
