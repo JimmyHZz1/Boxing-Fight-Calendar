@@ -1304,8 +1304,40 @@
           "bonus": null
         },
         {
-          "id": 94219,
+          "id": 95691,
           "ordering": 6,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Light Heavyweight",
+          "division_slug": "light-heavyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 5367,
+            "slug": "damian-piwowarczyk",
+            "name": "Damian Piwowarczyk",
+            "nickname": "Damsyn",
+            "nationality": "Poland",
+            "country_code": "PL"
+          },
+          "fighter_b": {
+            "id": 528,
+            "slug": "felipe-franco",
+            "name": "Felipe Franco",
+            "nickname": "Negão",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 94219,
+          "ordering": 7,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Middleweight",
@@ -1337,7 +1369,7 @@
         },
         {
           "id": 94220,
-          "ordering": 7,
+          "ordering": 8,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Featherweight",
@@ -1369,7 +1401,7 @@
         },
         {
           "id": 94221,
-          "ordering": 8,
+          "ordering": 9,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Featherweight",
@@ -1401,7 +1433,7 @@
         },
         {
           "id": 94222,
-          "ordering": 9,
+          "ordering": 10,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Women's Strawweight",
@@ -1433,7 +1465,7 @@
         },
         {
           "id": 94223,
-          "ordering": 10,
+          "ordering": 11,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Welterweight",
@@ -1465,7 +1497,7 @@
         },
         {
           "id": 94224,
-          "ordering": 11,
+          "ordering": 12,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Women's Bantamweight",
@@ -1549,7 +1581,7 @@
     {
       "id": 3608,
       "slug": "ufc-337-2027-02-20",
-      "name": "UFC 337",
+      "name": "UFC 337: Strickland vs Imavov 2",
       "date": "2027-02-20",
       "start_at": "2027-02-20T23:00:00.000Z",
       "status": "announced",
@@ -1593,8 +1625,40 @@
       "early_prelims_at": null,
       "fights": [],
       "source": "UFCalendar"
+    },
+    {
+      "id": 3825,
+      "slug": "ufc-2027-03-20",
+      "name": "UFC London",
+      "date": "2027-03-20",
+      "start_at": "2027-03-20T17:00:00.000Z",
+      "status": "announced",
+      "number": null,
+      "is_ppv": false,
+      "is_title_card": false,
+      "main_card_at": "2027-03-20T20:00:00.000Z",
+      "prelims_at": "2027-03-20T17:00:00.000Z",
+      "early_prelims_at": null,
+      "fights": [],
+      "source": "UFCalendar"
+    },
+    {
+      "id": 3824,
+      "slug": "ufc-2027-03-27",
+      "name": "UFC Japan",
+      "date": "2027-03-27",
+      "start_at": "2027-03-27T23:00:00.000Z",
+      "status": "announced",
+      "number": null,
+      "is_ppv": false,
+      "is_title_card": false,
+      "main_card_at": "2027-03-28T02:00:00.000Z",
+      "prelims_at": "2027-03-27T23:00:00.000Z",
+      "early_prelims_at": null,
+      "fights": [],
+      "source": "UFCalendar"
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-16T15:25:31Z"
+  "last_updated": "2026-12-16T23:04:20Z"
 }

@@ -1,7 +1,7 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-16T15:25:31Z",
-  "provider_as_of": "2026-12-16T15:25:30Z",
+  "last_updated": "2026-12-16T23:04:20Z",
+  "provider_as_of": "2026-12-16T23:04:20Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 31,
   "count_bouts": 161,
@@ -3274,7 +3274,7 @@
       "date": "2026-12-24T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_jk90d3g1",
+          "id": "fx_qghwp9g6",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
