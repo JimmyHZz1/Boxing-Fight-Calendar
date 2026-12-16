@@ -2008,7 +2008,7 @@
       "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
     }
   },
-  "updated_at": "2026-12-16T15:25:31Z",
+  "updated_at": "2026-12-16T22:17:11Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2240,9 +2240,9 @@
     "tatiana suarez": "2026-11-14T15:57:49Z",
     "virna jandiroba": "2026-11-14T20:36:38Z",
     "denise gomes": "2026-12-16T14:03:32Z",
-    "gillian robertson": "2026-11-14T20:36:38Z",
-    "fatima kline": "2026-11-14T20:36:38Z",
-    "yan xiaonan": "2026-11-14T20:36:38Z",
+    "gillian robertson": "2026-12-16T22:17:11Z",
+    "fatima kline": "2026-12-16T22:17:11Z",
+    "yan xiaonan": "2026-12-16T22:17:11Z",
     "loopy godinez": "2026-11-14T20:40:17Z",
     "alexia thainara": "2026-11-14T20:40:17Z",
     "tabatha ricci": "2026-11-14T20:40:17Z",
@@ -2401,24 +2401,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 117,
+    "batch_number": 118,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 599,
+    "cumulative_attempted": 603,
     "cumulative_found": 140,
-    "cumulative_missing": 459,
+    "cumulative_missing": 463,
     "cumulative_rejected": 461,
-    "last_batch_at": "2026-12-16T14:03:32Z",
-    "last_successful_batch_at": "2026-12-16T14:03:32Z",
-    "last_rate_limited_at": "2026-12-16T14:03:32Z",
+    "last_batch_at": "2026-12-16T22:17:11Z",
+    "last_successful_batch_at": "2026-12-16T22:17:11Z",
+    "last_rate_limited_at": "2026-12-16T22:17:11Z",
     "history": [
-      {
-        "batch": 88,
-        "at": "2026-11-30T15:59:26Z",
-        "attempted": 4,
-        "found": 1,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 89,
         "at": "2026-12-01T06:42:28Z",
@@ -2646,6 +2638,14 @@
       {
         "batch": 117,
         "at": "2026-12-16T14:03:32Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 118,
+        "at": "2026-12-16T22:17:11Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,
