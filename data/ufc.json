@@ -773,40 +773,8 @@
           "fighter1_image_credit": "Wikimedia Commons · Air Force Tech. Sgt. Adam M. Stump · Public domain"
         },
         {
-          "id": 93875,
-          "ordering": 3,
-          "card_section": "main",
-          "sport": "mma",
-          "weight_class": "Welterweight",
-          "division_slug": "welterweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 491,
-            "slug": "geoff-neal",
-            "name": "Geoff Neal",
-            "nickname": "Handz of Steel",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 537,
-            "slug": "chris-curtis",
-            "name": "Chris Curtis",
-            "nickname": "Action-Man",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
           "id": 93825,
-          "ordering": 4,
+          "ordering": 3,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Welterweight",
@@ -831,6 +799,38 @@
             "nickname": "La Jaula",
             "nationality": "Chile",
             "country_code": "CL"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93875,
+          "ordering": 4,
+          "card_section": "main",
+          "sport": "mma",
+          "weight_class": "Welterweight",
+          "division_slug": "welterweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 491,
+            "slug": "geoff-neal",
+            "name": "Geoff Neal",
+            "nickname": "Handz of Steel",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 537,
+            "slug": "chris-curtis",
+            "name": "Chris Curtis",
+            "nickname": "Action-Man",
+            "nationality": "United States",
+            "country_code": "US"
           },
           "result": null,
           "referee": null,
@@ -901,7 +901,7 @@
           "bonus": null
         },
         {
-          "id": 93876,
+          "id": 93883,
           "ordering": 7,
           "card_section": "prelims",
           "sport": "mma",
@@ -913,52 +913,20 @@
           "scheduled_rounds": 3,
           "status": "announced",
           "fighter_a": {
-            "id": 556,
-            "slug": "ryan-spann",
-            "name": "Ryan Spann",
-            "nickname": "Superman",
+            "id": 337,
+            "slug": "steven-asplund",
+            "name": "Steven Asplund",
+            "nickname": "Concrete",
             "nationality": "United States",
             "country_code": "US"
           },
           "fighter_b": {
-            "id": 437,
-            "slug": "louie-sutherland",
-            "name": "Louie Sutherland",
-            "nickname": "Vanilla Gorilla",
-            "nationality": "Scotland",
-            "country_code": null
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93877,
-          "ordering": 8,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Heavyweight",
-          "division_slug": "heavyweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 344,
-            "slug": "kennedy-nzechukwu",
-            "name": "Kennedy Nzechukwu",
-            "nickname": "Chosen",
-            "nationality": "Nigeria",
-            "country_code": "NG"
-          },
-          "fighter_b": {
-            "id": 206,
-            "slug": "elisha-ellison",
-            "name": "Elisha Ellison",
-            "nickname": "The Snack Panther",
-            "nationality": "United States",
-            "country_code": "US"
+            "id": 561,
+            "slug": "gokhan-saricam",
+            "name": "Gokhan Saricam",
+            "nickname": null,
+            "nationality": "Turkey",
+            "country_code": "TR"
           },
           "result": null,
           "referee": null,
@@ -966,7 +934,7 @@
         },
         {
           "id": 93878,
-          "ordering": 9,
+          "ordering": 8,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Middleweight",
@@ -991,6 +959,38 @@
             "nickname": "Robzilla",
             "nationality": "Switzerland",
             "country_code": "CH"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93876,
+          "ordering": 9,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 556,
+            "slug": "ryan-spann",
+            "name": "Ryan Spann",
+            "nickname": "Superman",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 437,
+            "slug": "louie-sutherland",
+            "name": "Louie Sutherland",
+            "nickname": "Vanilla Gorilla",
+            "nationality": "Scotland",
+            "country_code": null
           },
           "result": null,
           "referee": null,
@@ -1029,40 +1029,8 @@
           "bonus": null
         },
         {
-          "id": 93882,
+          "id": 93877,
           "ordering": 11,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Bantamweight",
-          "division_slug": "bantamweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 102761,
-            "slug": "john-garza",
-            "name": "John Garza",
-            "nickname": "Mowgli",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 2786,
-            "slug": "toshiomi-kazama",
-            "name": "Toshiomi Kazama",
-            "nickname": null,
-            "nationality": "Japan",
-            "country_code": "JP"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null
-        },
-        {
-          "id": 93883,
-          "ordering": 12,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Heavyweight",
@@ -1073,20 +1041,20 @@
           "scheduled_rounds": 3,
           "status": "announced",
           "fighter_a": {
-            "id": 337,
-            "slug": "steven-asplund",
-            "name": "Steven Asplund",
-            "nickname": "Concrete",
-            "nationality": "United States",
-            "country_code": "US"
+            "id": 344,
+            "slug": "kennedy-nzechukwu",
+            "name": "Kennedy Nzechukwu",
+            "nickname": "Chosen",
+            "nationality": "Nigeria",
+            "country_code": "NG"
           },
           "fighter_b": {
-            "id": 561,
-            "slug": "gokhan-saricam",
-            "name": "Gokhan Saricam",
-            "nickname": null,
-            "nationality": "Turkey",
-            "country_code": "TR"
+            "id": 206,
+            "slug": "elisha-ellison",
+            "name": "Elisha Ellison",
+            "nickname": "The Snack Panther",
+            "nationality": "United States",
+            "country_code": "US"
           },
           "result": null,
           "referee": null,
@@ -1094,7 +1062,7 @@
         },
         {
           "id": 93884,
-          "ordering": 13,
+          "ordering": 12,
           "card_section": "prelims",
           "sport": "mma",
           "weight_class": "Women's Strawweight",
@@ -1119,6 +1087,38 @@
             "nickname": null,
             "nationality": "Poland",
             "country_code": "PL"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null
+        },
+        {
+          "id": 93882,
+          "ordering": 13,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Bantamweight",
+          "division_slug": "bantamweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 102761,
+            "slug": "john-garza",
+            "name": "John Garza",
+            "nickname": "Mowgli",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 2786,
+            "slug": "toshiomi-kazama",
+            "name": "Toshiomi Kazama",
+            "nickname": null,
+            "nationality": "Japan",
+            "country_code": "JP"
           },
           "result": null,
           "referee": null,
@@ -1596,5 +1596,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-15T05:11:53Z"
+  "last_updated": "2026-12-16T03:44:51Z"
 }
