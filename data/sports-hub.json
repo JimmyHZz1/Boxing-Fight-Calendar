@@ -6230,25 +6230,29 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 5,
+    "attempted": 4,
     "found": 163,
     "missing": 469,
     "rejected": 1,
     "by_sport": {
       "ufc": {
-        "attempted": 5,
+        "attempted": 4,
         "found": 0,
-        "missing": 5,
+        "missing": 4,
         "rejected": 0
       }
     },
-    "rejection_reasons": {
-      "exact_name_pair_not_matched": 1
-    },
     "search_details": [
       {
-        "name": "Dan Hooker",
-        "queries": 4,
+        "name": "David Onama",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Dricus Du Plessis",
+        "queries": 3,
         "candidate_files": 1,
         "accepted": 0,
         "rejections": {
@@ -6256,45 +6260,34 @@
         }
       },
       {
-        "name": "Wang Cong",
+        "name": "Eduarda Moura",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Miranda Maverick",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Karine Silva",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Casey O'Neill",
+        "name": "Regina Tarin",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-15T06:19:43Z",
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-16T02:32:55Z",
     "library_entries": 140,
     "newly_found": 0,
-    "cumulative_attempted": 591,
+    "cumulative_attempted": 595,
     "cumulative_found": 140,
-    "cumulative_missing": 451,
-    "cumulative_rejected": 459,
-    "batch_number": 115,
-    "last_batch_at": "2026-12-15T06:19:43Z",
-    "last_successful_batch_at": "2026-12-15T06:19:43Z",
-    "last_rate_limited_at": "2026-12-14T08:42:00Z",
+    "cumulative_missing": 455,
+    "cumulative_rejected": 460,
+    "batch_number": 116,
+    "last_batch_at": "2026-12-16T02:32:55Z",
+    "last_successful_batch_at": "2026-12-16T02:32:55Z",
+    "last_rate_limited_at": "2026-12-16T02:32:55Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 238,
@@ -6332,7 +6325,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-15T05:11:53Z"
 }
