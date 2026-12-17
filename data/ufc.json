@@ -763,7 +763,7 @@
           "fighter_b": {
             "id": 4967,
             "slug": "roberto-soldic",
-            "name": "Roberto Soldic",
+            "name": "Roberto Soldić",
             "nickname": "Robocop",
             "nationality": "Croatia",
             "country_code": "HR"
@@ -1662,5 +1662,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-17T15:06:05Z"
+  "last_updated": "2026-12-17T20:34:35Z"
 }
