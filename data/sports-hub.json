@@ -6339,58 +6339,65 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 4,
-    "found": 178,
-    "missing": 513,
+    "attempted": 5,
+    "found": 183,
+    "missing": 508,
     "rejected": 0,
     "by_sport": {
       "speedway": {
-        "attempted": 4,
+        "attempted": 5,
         "found": 0,
-        "missing": 4,
+        "missing": 5,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Robert Lambert",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Leon Madsen",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Max Fricke",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Kacper Woryna",
-        "queries": 1,
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Andzejs Lebedevs",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Jack Holder",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Dan Bewley",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Rohan Tungate",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-17T15:58:28Z",
+    "checked_at": "2026-12-17T20:28:36Z",
     "library_entries": 141,
     "newly_found": 0,
-    "cumulative_attempted": 616,
+    "cumulative_attempted": 621,
     "cumulative_found": 141,
-    "cumulative_missing": 475,
+    "cumulative_missing": 480,
     "cumulative_rejected": 466,
-    "batch_number": 121,
-    "last_batch_at": "2026-12-17T15:58:28Z",
-    "last_successful_batch_at": "2026-12-17T15:58:28Z",
+    "batch_number": 122,
+    "last_batch_at": "2026-12-17T20:28:36Z",
+    "last_successful_batch_at": "2026-12-17T20:28:36Z",
     "last_rate_limited_at": "2026-12-17T15:58:28Z",
     "coverage": {
       "boxing fight card fighters": {
@@ -6420,8 +6427,8 @@
       },
       "speedway GP riders": {
         "total": 21,
-        "with_image": 4,
-        "missing": 17
+        "with_image": 9,
+        "missing": 12
       },
       "boxing": {
         "total": 81,
@@ -6429,7 +6436,7 @@
         "missing": 81
       }
     },
-    "rate_limited": true
+    "rate_limited": false
   },
   "last_updated": "2026-12-17T15:06:05Z"
 }
