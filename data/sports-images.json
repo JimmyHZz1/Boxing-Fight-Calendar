@@ -2023,7 +2023,7 @@
       "image_local_path": "assets/images/ufc/angela-hill.png"
     }
   },
-  "updated_at": "2026-12-17T15:06:05Z",
+  "updated_at": "2026-12-17T15:58:28Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2265,13 +2265,13 @@
     "jessica andrade": "2026-11-14T20:52:50Z",
     "amanda ribas": "2026-12-17T09:25:00Z",
     "piera rodriguez": "2026-12-17T09:25:00Z",
-    "robert lambert": "2026-11-15T00:53:17Z",
+    "robert lambert": "2026-12-17T15:58:28Z",
     "bartosz zmarzlik": "2026-11-15T00:53:17Z",
     "brady kurtz": "2026-11-15T00:53:17Z",
     "michael jepsen jensen": "2026-11-15T07:40:38Z",
     "patryk dudek": "2026-11-15T07:40:38Z",
-    "leon madsen": "2026-11-15T07:40:38Z",
-    "max fricke": "2026-11-15T07:40:38Z",
+    "leon madsen": "2026-12-17T15:58:28Z",
+    "max fricke": "2026-12-17T15:58:28Z",
     "kacper woryna": "2026-11-15T07:40:38Z",
     "andzejs lebedevs": "2026-11-15T15:28:41Z",
     "jack holder": "2026-11-15T15:28:41Z",
@@ -2417,24 +2417,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 120,
+    "batch_number": 121,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 612,
+    "cumulative_attempted": 616,
     "cumulative_found": 141,
-    "cumulative_missing": 471,
+    "cumulative_missing": 475,
     "cumulative_rejected": 466,
-    "last_batch_at": "2026-12-17T09:25:00Z",
-    "last_successful_batch_at": "2026-12-17T09:25:00Z",
-    "last_rate_limited_at": "2026-12-17T09:25:00Z",
+    "last_batch_at": "2026-12-17T15:58:28Z",
+    "last_successful_batch_at": "2026-12-17T15:58:28Z",
+    "last_rate_limited_at": "2026-12-17T15:58:28Z",
     "history": [
-      {
-        "batch": 91,
-        "at": "2026-12-03T04:10:03Z",
-        "attempted": 3,
-        "found": 1,
-        "missing": 2,
-        "rate_limited": true
-      },
       {
         "batch": 92,
         "at": "2026-12-04T05:28:56Z",
@@ -2665,6 +2657,14 @@
         "attempted": 4,
         "found": 1,
         "missing": 3,
+        "rate_limited": true
+      },
+      {
+        "batch": 121,
+        "at": "2026-12-17T15:58:28Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
         "rate_limited": true
       }
     ],
