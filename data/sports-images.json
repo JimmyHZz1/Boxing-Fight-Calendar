@@ -2006,9 +2006,24 @@
       "image_match_method": "category:Category:Anthony Hernandez",
       "image_verified_at": "2026-12-04T05:28:56Z",
       "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
+    },
+    "angela hill": {
+      "name": "Angela Hill",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/angela-hill.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Angela_Hill_honored_by_New_Orleans_City_Council.png",
+      "image_credit": "Wikimedia Commons · Schwartzenberg · CC BY-SA 3.0",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Angela Hill",
+      "image_verified_at": "2026-12-17T09:25:00Z",
+      "image_local_path": "assets/images/ufc/angela-hill.png"
     }
   },
-  "updated_at": "2026-12-17T05:54:33Z",
+  "updated_at": "2026-12-17T09:25:00Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2248,8 +2263,8 @@
     "tabatha ricci": "2026-12-17T02:41:36Z",
     "amanda lemos": "2026-12-17T02:41:36Z",
     "jessica andrade": "2026-11-14T20:52:50Z",
-    "amanda ribas": "2026-11-14T20:52:50Z",
-    "piera rodriguez": "2026-11-14T20:52:50Z",
+    "amanda ribas": "2026-12-17T09:25:00Z",
+    "piera rodriguez": "2026-12-17T09:25:00Z",
     "robert lambert": "2026-11-15T00:53:17Z",
     "bartosz zmarzlik": "2026-11-15T00:53:17Z",
     "brady kurtz": "2026-11-15T00:53:17Z",
@@ -2364,7 +2379,8 @@
     "pat sabatini": "2026-12-09T07:50:47Z",
     "shara magomedov": "2026-12-04T14:04:11Z",
     "roman kopylov": "2026-12-09T23:12:37Z",
-    "chelsea chandler": "2026-12-09T23:12:37Z"
+    "chelsea chandler": "2026-12-09T23:12:37Z",
+    "angela hill": "2026-12-17T09:25:00Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2401,24 +2417,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 119,
+    "batch_number": 120,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 608,
-    "cumulative_found": 140,
-    "cumulative_missing": 468,
-    "cumulative_rejected": 462,
-    "last_batch_at": "2026-12-17T02:41:36Z",
-    "last_successful_batch_at": "2026-12-17T02:41:36Z",
-    "last_rate_limited_at": "2026-12-16T22:17:11Z",
+    "cumulative_attempted": 612,
+    "cumulative_found": 141,
+    "cumulative_missing": 471,
+    "cumulative_rejected": 466,
+    "last_batch_at": "2026-12-17T09:25:00Z",
+    "last_successful_batch_at": "2026-12-17T09:25:00Z",
+    "last_rate_limited_at": "2026-12-17T09:25:00Z",
     "history": [
-      {
-        "batch": 90,
-        "at": "2026-12-02T04:08:10Z",
-        "attempted": 4,
-        "found": 1,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 91,
         "at": "2026-12-03T04:10:03Z",
@@ -2650,8 +2658,16 @@
         "found": 0,
         "missing": 5,
         "rate_limited": false
+      },
+      {
+        "batch": 120,
+        "at": "2026-12-17T09:25:00Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
+        "rate_limited": true
       }
     ],
-    "last_batch_rate_limited": false
+    "last_batch_rate_limited": true
   }
 }

@@ -640,7 +640,9 @@
             "details": "28 - 29. 28 - 29. 28 - 29."
           },
           "referee": "Kerry Hatley",
-          "bonus": null
+          "bonus": null,
+          "fighter1_image": "./assets/images/ufc/angela-hill.png",
+          "fighter1_image_credit": "Wikimedia Commons · Schwartzenberg · CC BY-SA 3.0"
         },
         {
           "id": 94147,
