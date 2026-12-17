@@ -2008,7 +2008,7 @@
       "image_local_path": "assets/images/ufc/anthony-hernandez.jpg"
     }
   },
-  "updated_at": "2026-12-16T23:04:20Z",
+  "updated_at": "2026-12-17T02:41:36Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2180,7 +2180,7 @@
     "khamzat chimaev": "2026-12-01T06:42:28Z",
     "dricus du plessis": "2026-12-16T02:32:55Z",
     "nassourdine imavov": "2026-12-02T04:08:10Z",
-    "brendan allen": "2026-12-03T04:10:03Z",
+    "brendan allen": "2026-12-17T02:41:36Z",
     "caio borralho": "2026-12-03T04:10:03Z",
     "joe pyfer": "2026-12-04T05:28:56Z",
     "gregory rodrigues": "2026-12-04T05:28:56Z",
@@ -2243,10 +2243,10 @@
     "gillian robertson": "2026-12-16T22:17:11Z",
     "fatima kline": "2026-12-16T22:17:11Z",
     "yan xiaonan": "2026-12-16T22:17:11Z",
-    "loopy godinez": "2026-11-14T20:40:17Z",
-    "alexia thainara": "2026-11-14T20:40:17Z",
-    "tabatha ricci": "2026-11-14T20:40:17Z",
-    "amanda lemos": "2026-11-14T20:52:50Z",
+    "loopy godinez": "2026-12-17T02:41:36Z",
+    "alexia thainara": "2026-12-17T02:41:36Z",
+    "tabatha ricci": "2026-12-17T02:41:36Z",
+    "amanda lemos": "2026-12-17T02:41:36Z",
     "jessica andrade": "2026-11-14T20:52:50Z",
     "amanda ribas": "2026-11-14T20:52:50Z",
     "piera rodriguez": "2026-11-14T20:52:50Z",
@@ -2401,24 +2401,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 118,
+    "batch_number": 119,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 603,
+    "cumulative_attempted": 608,
     "cumulative_found": 140,
-    "cumulative_missing": 463,
-    "cumulative_rejected": 461,
-    "last_batch_at": "2026-12-16T22:17:11Z",
-    "last_successful_batch_at": "2026-12-16T22:17:11Z",
+    "cumulative_missing": 468,
+    "cumulative_rejected": 462,
+    "last_batch_at": "2026-12-17T02:41:36Z",
+    "last_successful_batch_at": "2026-12-17T02:41:36Z",
     "last_rate_limited_at": "2026-12-16T22:17:11Z",
     "history": [
-      {
-        "batch": 89,
-        "at": "2026-12-01T06:42:28Z",
-        "attempted": 4,
-        "found": 3,
-        "missing": 1,
-        "rate_limited": true
-      },
       {
         "batch": 90,
         "at": "2026-12-02T04:08:10Z",
@@ -2650,8 +2642,16 @@
         "found": 0,
         "missing": 4,
         "rate_limited": true
+      },
+      {
+        "batch": 119,
+        "at": "2026-12-17T02:41:36Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }
