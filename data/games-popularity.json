@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "IGDB PopScore",
-  "updated_at": "2026-12-16T17:07:22.938Z",
+  "updated_at": "2026-12-17T12:54:59.014Z",
   "status": "ok",
   "methodology": "Daily relative ranking across the upcoming PC and console release list. Weighted IGDB Visits (30%), Want to Play (40%), Playing (15%), Played (5%) and Twitch Hours Watched (10%). Steam-only player, review and sales signals are deliberately excluded so console-only games are not penalised. Missing metrics are omitted and remaining weights are renormalised.",
   "games": [
@@ -30,27 +30,6 @@
       "popularity_rank": 1
     },
     {
-      "slug": "there-are-no-ghosts",
-      "title": "There Are No Ghosts at the Grand",
-      "release_date": "2026-12-16",
-      "platforms": [
-        "PC"
-      ],
-      "verification_status": "estimated",
-      "igdb_game_id": 347841,
-      "igdb_artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "igdb_logo_url": null,
-      "logo_url": null,
-      "artwork_url": "https://images.igdb.com/igdb/image/upload/t_720p/ar3oxp.jpg",
-      "popularity_score": 50,
-      "popularity_signals": [
-        "want to play",
-        "visits"
-      ],
-      "popularity_coverage": 2,
-      "popularity_rank": 2
-    },
-    {
       "slug": "romancing-saga-3-destinies-united",
       "title": "Romancing SaGa 3: Destinies United",
       "release_date": "2027-02-16",
@@ -73,7 +52,7 @@
         "visits"
       ],
       "popularity_coverage": 2,
-      "popularity_rank": 3
+      "popularity_rank": 2
     }
   ]
 }
