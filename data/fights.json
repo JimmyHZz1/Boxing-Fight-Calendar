@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-18T05:26:04Z",
-  "provider_as_of": "2026-12-18T05:25:48Z",
+  "last_updated": "2026-12-18T15:01:40Z",
+  "provider_as_of": "2026-12-18T15:01:39Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 28,
-  "count_bouts": 146,
+  "count_bouts": 148,
   "count_confirmed_events": 25,
   "count_confirmed_bouts": 134,
-  "count_additional_bouts": 12,
+  "count_additional_bouts": 14,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -390,7 +390,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_3g145qq2",
+          "id": "fx_5p6bn0ah",
           "fighter1": "Miguel Angel Arias",
           "fighter2": "Zeuz Varguez Soberanis",
           "date": "2026-12-19",
@@ -402,7 +402,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_qrttydg6",
+          "id": "fx_3g145qq2",
           "fighter1": "Nicolas Polanco",
           "fighter2": "Kurt Scoby",
           "date": "2026-12-19",
@@ -414,7 +414,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_7cs59qp1",
+          "id": "fx_qe57k6ty",
           "fighter1": "Cristian Pinales",
           "fighter2": "Mario Andrade Rodriguez",
           "date": "2026-12-19",
@@ -426,7 +426,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_j1q0dk7k",
+          "id": "fx_vk7ghen4",
           "fighter1": "Lucas Szeto-Biswana",
           "fighter2": "Mark Andrejev",
           "date": "2026-12-19",
@@ -438,7 +438,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_9kms1r9j",
+          "id": "fx_j1q0dk7k",
           "fighter1": "Bobbi Flood",
           "fighter2": "Jensen Irving",
           "date": "2026-12-19",
@@ -1270,6 +1270,11 @@
           "name": "DAZN",
           "region": "NZ",
           "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-NZ%2Fschedule&s=ai"
+        },
+        {
+          "name": "DAZN PPV",
+          "region": "US",
+          "url": "https://boxerbook.com/go/dazn-ppv?s=ai"
         }
       ],
       "bouts": [
@@ -2181,6 +2186,18 @@
           "data_source": "Boxing Data API"
         },
         {
+          "id": "fx_1gdzkc5c",
+          "fighter1": "Abdul Aziz Quartey",
+          "fighter2": "Abu Kamoko",
+          "date": "2026-12-20",
+          "start_time_utc": "16:20",
+          "start_datetime_utc": "2026-12-20T16:20:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
           "id": "fx_w1svnev6",
           "fighter1": "Charlie Edwards",
           "fighter2": "Theophilous Allotey",
@@ -2207,7 +2224,7 @@
       "city": "Accra",
       "country": "GH",
       "country_code": null,
-      "start_time_utc": "2026-12-20T14:00Z",
+      "start_time_utc": "2026-12-20T18:00Z",
       "broadcasters": [
         {
           "name": "DAZN",
@@ -2358,11 +2375,11 @@
         {
           "id": 209681,
           "fighter1": "Abdul Aziz Quartey",
-          "fighter2": "Abu Kamoko",
+          "fighter2": "Abubakar Kamoko",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
-          "fighter2_nationality": null,
+          "fighter2_nationality": "GH",
           "record1": null,
           "record2": null,
           "date": "2026-12-20",
@@ -2372,7 +2389,7 @@
           "rounds": 10,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209681/abdul-aziz-quartey-vs-abu-kamoko",
+          "url": "https://boxerbook.com/bouts/209681/abdul-aziz-quartey-vs-abubakar-kamoko",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -2390,7 +2407,7 @@
           "start_time_utc": null,
           "start_datetime_utc": null,
           "weight_class": null,
-          "rounds": 4,
+          "rounds": 6,
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/209902/ally-mbukwa-vs-odel-kamara",
@@ -2889,6 +2906,18 @@
           "rounds": null,
           "status": "scheduled",
           "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_53f6kg2w",
+          "fighter1": "Alistair Overeem",
+          "fighter2": "Jimi Manuwa",
+          "date": "2026-12-24",
+          "start_time_utc": "22:00",
+          "start_datetime_utc": "2026-12-24T22:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
         }
       ],
       "data_source": "Boxing Data API",
@@ -2968,6 +2997,11 @@
           "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-NZ%2Fschedule&s=ai"
         },
         {
+          "name": "DAZN",
+          "region": "MX",
+          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-MX%2Fschedule&s=ai"
+        },
+        {
           "name": "Prime Video",
           "region": "US",
           "url": null
@@ -3018,27 +3052,6 @@
           "title_text": "WBO, WBA and WBC women's junior middleweight titles",
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/204422/chantelle-cameron-vs-mikaela-mayer",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        },
-        {
-          "id": 204423,
-          "fighter1": "Jimi Manuwa",
-          "fighter2": "Alistair Overeem",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": null,
-          "fighter2_nationality": "NL",
-          "record1": null,
-          "record2": null,
-          "date": "2026-12-24",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": 6,
-          "title_text": null,
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/204423/jimi-manuwa-vs-alistair-overeem",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -3270,6 +3283,27 @@
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/210015/anahit-aroyan-vs-sharadene-fortuin",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        },
+        {
+          "id": 210177,
+          "fighter1": "Errol Zimmerman",
+          "fighter2": "Alistair Overeem",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": "NL",
+          "record1": null,
+          "record2": null,
+          "date": "2026-12-24",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": 6,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210177/errol-zimmerman-vs-alistair-overeem",
           "broadcaster": null,
           "data_source": "Boxerbook"
         }
