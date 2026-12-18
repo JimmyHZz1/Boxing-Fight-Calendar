@@ -6362,74 +6362,67 @@
     "attempted": 5,
     "found": 187,
     "missing": 504,
-    "rejected": 0,
+    "rejected": 1,
     "by_sport": {
       "ufc": {
-        "attempted": 1,
+        "attempted": 5,
         "found": 0,
-        "missing": 1,
-        "rejected": 0
-      },
-      "speedway": {
-        "attempted": 2,
-        "found": 0,
-        "missing": 2,
-        "rejected": 0
-      },
-      "boxing": {
-        "attempted": 2,
-        "found": 0,
-        "missing": 2,
+        "missing": 5,
         "rejected": 0
       }
     },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
     "search_details": [
       {
-        "name": "Tagir Ulanbekov",
+        "name": "Joe Pyfer",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Gregory Rodrigues",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Jan Kvech",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Nazar Parnitskyi",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Inoue",
+        "name": "Christian Leroy Duncan",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Moloney",
+        "name": "Abus Magomedov",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Ian Machado Garry",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-17T23:48:43Z",
+    "checked_at": "2026-12-18T04:36:49Z",
     "library_entries": 141,
     "newly_found": 0,
-    "cumulative_attempted": 626,
+    "cumulative_attempted": 631,
     "cumulative_found": 141,
-    "cumulative_missing": 485,
-    "cumulative_rejected": 466,
-    "batch_number": 123,
-    "last_batch_at": "2026-12-17T23:48:43Z",
-    "last_successful_batch_at": "2026-12-17T23:48:43Z",
+    "cumulative_missing": 490,
+    "cumulative_rejected": 467,
+    "batch_number": 124,
+    "last_batch_at": "2026-12-18T04:36:49Z",
+    "last_successful_batch_at": "2026-12-18T04:36:49Z",
     "last_rate_limited_at": "2026-12-17T15:58:28Z",
     "coverage": {
       "boxing fight card fighters": {
