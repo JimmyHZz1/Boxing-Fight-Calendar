@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4981,17 +5001,47 @@
             {
               "rank": 6,
               "name": "Sean Brady",
-              "image_url": null
+              "image_url": "./assets/images/ufc/sean-brady.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Cardinal_Sean_Brady_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Irish Jesuits · CC BY 2.0",
+              "image_license": "CC BY 2.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Seán Brady",
+              "image_verified_at": "2026-11-12T03:12:25Z",
+              "image_local_path": "assets/images/ufc/sean-brady.jpg"
             },
             {
               "rank": 7,
               "name": "Belal Muhammad",
-              "image_url": null
+              "image_url": "./assets/images/ufc/belal-muhammad.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Belal_Muhammad_delivering_speech_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Rahat · CC BY-SA 3.0",
+              "image_license": "CC BY-SA 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Belal Muhammad",
+              "image_verified_at": "2026-11-12T03:12:25Z",
+              "image_local_path": "assets/images/ufc/belal-muhammad.jpg"
             },
             {
               "rank": 8,
               "name": "Leon Edwards",
-              "image_url": null
+              "image_url": "./assets/images/ufc/leon-edwards.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Leon_Edwards_2021.png",
+              "image_credit": "Wikimedia Commons · James English · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Leon Edwards",
+              "image_verified_at": "2026-11-12T03:12:25Z",
+              "image_local_path": "assets/images/ufc/leon-edwards.png"
             },
             {
               "rank": 9,
@@ -5001,7 +5051,17 @@
             {
               "rank": 10,
               "name": "Kamaru Usman",
-              "image_url": null
+              "image_url": "./assets/images/ufc/kamaru-usman.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Kamaru_Usman.jpg",
+              "image_credit": "Wikimedia Commons · JoeKhanMMA · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Kamaru Usman",
+              "image_verified_at": "2026-11-12T11:37:10Z",
+              "image_local_path": "assets/images/ufc/kamaru-usman.jpg"
             },
             {
               "rank": 11,
@@ -5021,12 +5081,32 @@
             {
               "rank": 14,
               "name": "Kevin Holland",
-              "image_url": null
+              "image_url": "./assets/images/ufc/kevin-holland.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Kevin_Holland_at_UFC_316_(54576727207).jpg",
+              "image_credit": "Wikimedia Commons · The White House · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Kevin Holland",
+              "image_verified_at": "2026-11-18T02:14:27Z",
+              "image_local_path": "assets/images/ufc/kevin-holland.jpg"
             },
             {
               "rank": 15,
               "name": "Daniel Rodriguez",
-              "image_url": null
+              "image_url": "./assets/images/ufc/daniel-rodriguez.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Daniel_Rodriguez_-_USO_Metro_awards.jpg",
+              "image_credit": "Wikimedia Commons · Air Force Tech. Sgt. Adam M. Stump · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Daniel Rodriguez",
+              "image_verified_at": "2026-11-12T19:47:10Z",
+              "image_local_path": "assets/images/ufc/daniel-rodriguez.jpg"
             }
           ]
         },
@@ -6279,32 +6359,102 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 631,
-    "found": 172,
-    "missing": 409,
-    "rejected": 467,
-    "by_sport": {},
+    "attempted": 5,
+    "found": 187,
+    "missing": 486,
+    "rejected": 0,
+    "by_sport": {
+      "ufc": {
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
+        "rejected": 0
+      },
+      "boxing": {
+        "attempted": 2,
+        "found": 0,
+        "missing": 2,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Michael Morales",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Jack Della Maddalena",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Gabriel Bonfim",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Rozanski",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Goulamirian",
+        "queries": 0,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-18T10:59:17Z",
+    "library_entries": 141,
     "newly_found": 0,
+    "cumulative_attempted": 636,
+    "cumulative_found": 141,
+    "cumulative_missing": 495,
+    "cumulative_rejected": 467,
+    "batch_number": 125,
+    "last_batch_at": "2026-12-18T10:59:17Z",
+    "last_successful_batch_at": "2026-12-18T10:59:17Z",
+    "last_rate_limited_at": "2026-12-18T10:59:17Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 279,
+        "with_image": 0,
+        "missing": 279
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 46,
+        "missing": 4
       },
       "ufc": {
         "total": 206,
-        "with_image": 88,
-        "missing": 118
+        "with_image": 94,
+        "missing": 112
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 11,
+        "missing": 10
       },
       "boxing": {
         "total": 81,
@@ -6312,17 +6462,7 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-18T05:26:04Z",
-    "library_entries": 141,
-    "cumulative_found": 141,
-    "cumulative_missing": 490,
-    "cumulative_rejected": 467,
-    "batch_number": 124,
-    "last_batch_at": "2026-12-18T04:36:49Z",
-    "last_successful_batch_at": "2026-12-18T04:36:49Z",
-    "last_rate_limited_at": "2026-12-17T15:58:28Z",
-    "enrichment_status": "awaiting next scheduled batch",
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-18T05:26:04Z"
 }
