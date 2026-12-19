@@ -5046,7 +5046,17 @@
             {
               "rank": 9,
               "name": "Mike Malott",
-              "image_url": null
+              "image_url": "./assets/images/ufc/mike-malott.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Mike-malott-2023-ufc-fighter-canada.png",
+              "image_credit": "Wikimedia Commons · Btcfight · CC BY-SA 4.0",
+              "image_license": "CC BY-SA 4.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Mike Malott",
+              "image_verified_at": "2026-12-19T00:18:48Z",
+              "image_local_path": "assets/images/ufc/mike-malott.png"
             },
             {
               "rank": 10,
@@ -6360,65 +6370,65 @@
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
     "attempted": 5,
-    "found": 186,
-    "missing": 489,
+    "found": 187,
+    "missing": 488,
     "rejected": 0,
     "by_sport": {
-      "boxing": {
+      "ufc": {
         "attempted": 5,
-        "found": 0,
-        "missing": 5,
+        "found": 1,
+        "missing": 4,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Vargas",
-        "queries": 2,
+        "name": "Mike Malott",
+        "queries": 3,
+        "candidate_files": 1,
+        "accepted": 1,
+        "rejections": {}
+      },
+      {
+        "name": "Uroš Medić",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Lopez",
-        "queries": 2,
+        "name": "Yaroslav Amosov",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Ramirez",
-        "queries": 2,
+        "name": "Joaquin Buckley",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Wood",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Dalakian",
+        "name": "Joselyne Edwards",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-18T20:58:38Z",
-    "library_entries": 141,
-    "newly_found": 0,
-    "cumulative_attempted": 646,
-    "cumulative_found": 141,
-    "cumulative_missing": 505,
+    "checked_at": "2026-12-19T00:18:48Z",
+    "library_entries": 142,
+    "newly_found": 1,
+    "cumulative_attempted": 651,
+    "cumulative_found": 142,
+    "cumulative_missing": 509,
     "cumulative_rejected": 467,
-    "batch_number": 127,
-    "last_batch_at": "2026-12-18T20:58:38Z",
-    "last_successful_batch_at": "2026-12-18T20:58:38Z",
-    "last_rate_limited_at": "2026-12-18T16:43:01Z",
+    "batch_number": 128,
+    "last_batch_at": "2026-12-19T00:18:48Z",
+    "last_successful_batch_at": "2026-12-19T00:18:48Z",
+    "last_rate_limited_at": "2026-12-19T00:18:48Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 281,
@@ -6442,8 +6452,8 @@
       },
       "ufc": {
         "total": 206,
-        "with_image": 94,
-        "missing": 112
+        "with_image": 95,
+        "missing": 111
       },
       "speedway GP riders": {
         "total": 21,
@@ -6456,7 +6466,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-18T20:32:24Z"
 }

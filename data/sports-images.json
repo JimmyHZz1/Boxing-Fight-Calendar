@@ -2021,9 +2021,24 @@
       "image_match_method": "category:Category:Angela Hill",
       "image_verified_at": "2026-12-17T09:25:00Z",
       "image_local_path": "assets/images/ufc/angela-hill.png"
+    },
+    "mike malott": {
+      "name": "Mike Malott",
+      "sport": "ufc",
+      "image_url": "./assets/images/ufc/mike-malott.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Mike-malott-2023-ufc-fighter-canada.png",
+      "image_credit": "Wikimedia Commons · Btcfight · CC BY-SA 4.0",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Mike Malott",
+      "image_verified_at": "2026-12-19T00:18:48Z",
+      "image_local_path": "assets/images/ufc/mike-malott.png"
     }
   },
-  "updated_at": "2026-12-18T20:58:38Z",
+  "updated_at": "2026-12-19T00:18:48Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2214,11 +2229,11 @@
     "sean brady": "2026-11-12T03:12:25Z",
     "belal muhammad": "2026-11-12T03:12:25Z",
     "leon edwards": "2026-11-12T03:12:25Z",
-    "mike malott": "2026-12-05T03:45:03Z",
+    "mike malott": "2026-12-19T00:18:48Z",
     "kamaru usman": "2026-11-12T11:37:10Z",
-    "uros medic": "2026-12-05T03:45:03Z",
-    "yaroslav amosov": "2026-12-05T03:45:03Z",
-    "joaquin buckley": "2026-12-05T13:04:17Z",
+    "uros medic": "2026-12-19T00:18:48Z",
+    "yaroslav amosov": "2026-12-19T00:18:48Z",
+    "joaquin buckley": "2026-12-19T00:18:48Z",
     "daniel rodriguez": "2026-11-12T19:47:10Z",
     "kayla harrison": "2026-11-12T19:47:10Z",
     "joselyne edwards": "2026-12-05T13:04:17Z",
@@ -2417,24 +2432,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 127,
+    "batch_number": 128,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 646,
-    "cumulative_found": 141,
-    "cumulative_missing": 505,
+    "cumulative_attempted": 651,
+    "cumulative_found": 142,
+    "cumulative_missing": 509,
     "cumulative_rejected": 467,
-    "last_batch_at": "2026-12-18T20:58:38Z",
-    "last_successful_batch_at": "2026-12-18T20:58:38Z",
-    "last_rate_limited_at": "2026-12-18T16:43:01Z",
+    "last_batch_at": "2026-12-19T00:18:48Z",
+    "last_successful_batch_at": "2026-12-19T00:18:48Z",
+    "last_rate_limited_at": "2026-12-19T00:18:48Z",
     "history": [
-      {
-        "batch": 98,
-        "at": "2026-12-06T02:37:10Z",
-        "attempted": 3,
-        "found": 0,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 99,
         "at": "2026-12-06T11:33:30Z",
@@ -2666,8 +2673,16 @@
         "found": 0,
         "missing": 5,
         "rate_limited": false
+      },
+      {
+        "batch": 128,
+        "at": "2026-12-19T00:18:48Z",
+        "attempted": 5,
+        "found": 1,
+        "missing": 4,
+        "rate_limited": true
       }
     ],
-    "last_batch_rate_limited": false
+    "last_batch_rate_limited": true
   }
 }
