@@ -2038,7 +2038,7 @@
       "image_local_path": "assets/images/ufc/mike-malott.png"
     }
   },
-  "updated_at": "2026-12-19T05:37:36Z",
+  "updated_at": "2026-12-19T11:40:55Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2313,11 +2313,11 @@
     "ramirez": "2026-12-18T20:58:38Z",
     "wood": "2026-12-18T20:58:38Z",
     "dalakian": "2026-12-18T20:58:38Z",
-    "martinez": "2026-11-16T18:07:49Z",
-    "edwards": "2026-11-16T18:07:49Z",
-    "rodriguez": "2026-11-17T01:58:13Z",
-    "fury": "2026-11-17T01:58:13Z",
-    "usyk": "2026-11-17T01:58:13Z",
+    "martinez": "2026-12-19T11:40:55Z",
+    "edwards": "2026-12-19T11:40:55Z",
+    "rodriguez": "2026-12-19T11:40:55Z",
+    "fury": "2026-12-19T11:40:55Z",
+    "usyk": "2026-12-19T11:40:55Z",
     "dubois": "2026-11-17T01:58:13Z",
     "gonzalez": "2026-11-17T01:58:13Z",
     "teraji": "2026-11-17T10:32:05Z",
@@ -2432,24 +2432,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 129,
+    "batch_number": 130,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 656,
+    "cumulative_attempted": 661,
     "cumulative_found": 142,
-    "cumulative_missing": 514,
+    "cumulative_missing": 519,
     "cumulative_rejected": 467,
-    "last_batch_at": "2026-12-19T05:37:36Z",
-    "last_successful_batch_at": "2026-12-19T05:37:36Z",
+    "last_batch_at": "2026-12-19T11:40:55Z",
+    "last_successful_batch_at": "2026-12-19T11:40:55Z",
     "last_rate_limited_at": "2026-12-19T00:18:48Z",
     "history": [
-      {
-        "batch": 100,
-        "at": "2026-12-06T20:04:00Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 101,
         "at": "2026-12-07T01:59:27Z",
@@ -2677,6 +2669,14 @@
       {
         "batch": 129,
         "at": "2026-12-19T05:37:36Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
+      },
+      {
+        "batch": 130,
+        "at": "2026-12-19T11:40:55Z",
         "attempted": 5,
         "found": 0,
         "missing": 5,

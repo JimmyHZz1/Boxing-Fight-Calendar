@@ -6374,7 +6374,7 @@
     "missing": 460,
     "rejected": 0,
     "by_sport": {
-      "ufc": {
+      "boxing": {
         "attempted": 5,
         "found": 0,
         "missing": 5,
@@ -6383,51 +6383,51 @@
     },
     "search_details": [
       {
-        "name": "Joselyne Edwards",
-        "queries": 3,
+        "name": "Martinez",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Ailin Perez",
-        "queries": 3,
+        "name": "Edwards",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Yana Santos",
-        "queries": 3,
+        "name": "Rodriguez",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Bia Mesquita",
-        "queries": 3,
+        "name": "Fury",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Jacqueline Cavalcanti",
-        "queries": 3,
+        "name": "Usyk",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-19T05:37:36Z",
+    "checked_at": "2026-12-19T11:40:55Z",
     "library_entries": 142,
     "newly_found": 0,
-    "cumulative_attempted": 656,
+    "cumulative_attempted": 661,
     "cumulative_found": 142,
-    "cumulative_missing": 514,
+    "cumulative_missing": 519,
     "cumulative_rejected": 467,
-    "batch_number": 129,
-    "last_batch_at": "2026-12-19T05:37:36Z",
-    "last_successful_batch_at": "2026-12-19T05:37:36Z",
+    "batch_number": 130,
+    "last_batch_at": "2026-12-19T11:40:55Z",
+    "last_successful_batch_at": "2026-12-19T11:40:55Z",
     "last_rate_limited_at": "2026-12-19T00:18:48Z",
     "coverage": {
       "boxing fight card fighters": {
