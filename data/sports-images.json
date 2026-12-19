@@ -2038,7 +2038,7 @@
       "image_local_path": "assets/images/ufc/mike-malott.png"
     }
   },
-  "updated_at": "2026-12-19T23:03:03Z",
+  "updated_at": "2026-12-19T23:19:37Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2328,14 +2328,14 @@
     "davis": "2026-12-19T20:06:31Z",
     "charlo": "2026-12-19T20:06:31Z",
     "golovkin": "2026-12-19T20:06:31Z",
-    "lara": "2026-11-17T19:40:30Z",
-    "alimkhanuly": "2026-11-17T19:40:30Z",
+    "lara": "2026-12-19T23:19:37Z",
+    "alimkhanuly": "2026-12-19T23:19:37Z",
     "david onama": "2026-12-16T02:32:55Z",
     "kevin holland": "2026-11-18T02:14:27Z",
     "amanda nunes": "2026-11-18T02:14:27Z",
-    "cp freshmart": "2026-11-18T10:32:47Z",
-    "pradabsri": "2026-11-18T10:32:47Z",
-    "rosa": "2026-11-18T10:32:47Z",
+    "cp freshmart": "2026-12-19T23:19:37Z",
+    "pradabsri": "2026-12-19T23:19:37Z",
+    "rosa": "2026-12-19T23:19:37Z",
     "valladares": "2026-11-18T10:32:47Z",
     "collazo": "2026-11-18T10:32:47Z",
     "fulton": "2026-11-18T19:16:54Z",
@@ -2432,24 +2432,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 132,
+    "batch_number": 133,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 671,
+    "cumulative_attempted": 676,
     "cumulative_found": 142,
-    "cumulative_missing": 529,
+    "cumulative_missing": 534,
     "cumulative_rejected": 467,
-    "last_batch_at": "2026-12-19T20:06:31Z",
-    "last_successful_batch_at": "2026-12-19T20:06:31Z",
+    "last_batch_at": "2026-12-19T23:19:37Z",
+    "last_successful_batch_at": "2026-12-19T23:19:37Z",
     "last_rate_limited_at": "2026-12-19T00:18:48Z",
     "history": [
-      {
-        "batch": 103,
-        "at": "2026-12-08T00:42:13Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 104,
         "at": "2026-12-08T11:43:16Z",
@@ -2677,6 +2669,14 @@
       {
         "batch": 132,
         "at": "2026-12-19T20:06:31Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
+      },
+      {
+        "batch": 133,
+        "at": "2026-12-19T23:19:37Z",
         "attempted": 5,
         "found": 0,
         "missing": 5,
