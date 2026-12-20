@@ -6395,51 +6395,51 @@
     },
     "search_details": [
       {
-        "name": "Valladares",
+        "name": "Navarrete",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Collazo",
+        "name": "Foster",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Fulton",
+        "name": "Cordina",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Tapales",
+        "name": "Estrada",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Garcia",
+        "name": "Nakatani",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-20T15:07:53Z",
+    "checked_at": "2026-12-20T19:29:00Z",
     "library_entries": 142,
     "newly_found": 0,
-    "cumulative_attempted": 690,
+    "cumulative_attempted": 695,
     "cumulative_found": 142,
-    "cumulative_missing": 548,
+    "cumulative_missing": 553,
     "cumulative_rejected": 468,
-    "batch_number": 136,
-    "last_batch_at": "2026-12-20T15:07:53Z",
-    "last_successful_batch_at": "2026-12-20T15:07:53Z",
+    "batch_number": 137,
+    "last_batch_at": "2026-12-20T19:29:00Z",
+    "last_successful_batch_at": "2026-12-20T19:29:00Z",
     "last_rate_limited_at": "2026-12-20T08:38:19Z",
     "coverage": {
       "boxing fight card fighters": {
