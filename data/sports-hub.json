@@ -6372,9 +6372,9 @@
     "attempted": 5,
     "found": 187,
     "missing": 496,
-    "rejected": 0,
+    "rejected": 1,
     "by_sport": {
-      "boxing": {
+      "ufc": {
         "attempted": 5,
         "found": 0,
         "missing": 5,
@@ -6383,52 +6383,57 @@
     },
     "search_details": [
       {
-        "name": "Lara",
-        "queries": 2,
+        "name": "Song Yadong",
+        "queries": 4,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Alimkhanuly",
-        "queries": 2,
-        "candidate_files": 0,
+        "name": "Umar Nurmagomedov",
+        "queries": 4,
+        "candidate_files": 1,
         "accepted": 0,
-        "rejections": {}
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
       },
       {
-        "name": "CP Freshmart",
+        "name": "Payton Talbott",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Pradabsri",
-        "queries": 2,
+        "name": "Michelle Montague",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Rosa",
+        "name": "Karol Rosa",
         "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-19T23:19:37Z",
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-20T02:11:45Z",
     "library_entries": 142,
     "newly_found": 0,
-    "cumulative_attempted": 676,
+    "cumulative_attempted": 681,
     "cumulative_found": 142,
-    "cumulative_missing": 534,
-    "cumulative_rejected": 467,
-    "batch_number": 133,
-    "last_batch_at": "2026-12-19T23:19:37Z",
-    "last_successful_batch_at": "2026-12-19T23:19:37Z",
-    "last_rate_limited_at": "2026-12-19T00:18:48Z",
+    "cumulative_missing": 539,
+    "cumulative_rejected": 468,
+    "batch_number": 134,
+    "last_batch_at": "2026-12-20T02:11:45Z",
+    "last_successful_batch_at": "2026-12-20T02:11:45Z",
+    "last_rate_limited_at": "2026-12-20T02:11:45Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 289,
@@ -6466,7 +6471,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-19T23:03:03Z"
 }
