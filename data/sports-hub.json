@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -6349,32 +6369,96 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 695,
-    "found": 179,
-    "missing": 402,
-    "rejected": 468,
-    "by_sport": {},
+    "attempted": 5,
+    "found": 187,
+    "missing": 386,
+    "rejected": 0,
+    "by_sport": {
+      "boxing": {
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Ioka",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Prograis",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Matias",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Romero",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Canelo",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-20T22:44:22Z",
+    "library_entries": 142,
     "newly_found": 0,
+    "cumulative_attempted": 700,
+    "cumulative_found": 142,
+    "cumulative_missing": 558,
+    "cumulative_rejected": 468,
+    "batch_number": 138,
+    "last_batch_at": "2026-12-20T22:44:22Z",
+    "last_successful_batch_at": "2026-12-20T22:44:22Z",
+    "last_rate_limited_at": "2026-12-20T08:38:19Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 179,
+        "with_image": 0,
+        "missing": 179
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 45,
+        "missing": 5
       },
       "ufc": {
         "total": 206,
         "with_image": 95,
         "missing": 111
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 11,
+        "missing": 10
       },
       "boxing": {
         "total": 81,
@@ -6382,16 +6466,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-20T20:06:47Z",
-    "library_entries": 142,
-    "cumulative_found": 142,
-    "cumulative_missing": 553,
-    "cumulative_rejected": 468,
-    "batch_number": 137,
-    "last_batch_at": "2026-12-20T19:29:00Z",
-    "last_successful_batch_at": "2026-12-20T19:29:00Z",
-    "last_rate_limited_at": "2026-12-20T08:38:19Z",
-    "enrichment_status": "awaiting next scheduled batch",
     "rate_limited": false
   },
   "last_updated": "2026-12-20T20:06:47Z"
