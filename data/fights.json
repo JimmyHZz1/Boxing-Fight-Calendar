@@ -1,150 +1,15 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-20T05:03:28Z",
-  "provider_as_of": "2026-12-20T05:03:28Z",
+  "last_updated": "2026-12-20T14:34:57Z",
+  "provider_as_of": "2026-12-20T14:34:56Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 18,
-  "count_bouts": 92,
+  "count_bouts": 93,
   "count_confirmed_events": 15,
-  "count_confirmed_bouts": 82,
-  "count_additional_bouts": 10,
+  "count_confirmed_bouts": 81,
+  "count_additional_bouts": 12,
   "count_fighter_photos": 17,
   "events": [
-    {
-      "id": "boxerbook-21043",
-      "source_id": 21043,
-      "name": "San Francisco boxing event",
-      "date": "2026-12-19T12:00:00Z",
-      "event_url": "https://boxerbook.com/events/21043/2026-12-19-san-francisco",
-      "promoter": null,
-      "location": "Chase Center",
-      "city": "San Francisco",
-      "country": "US",
-      "country_code": null,
-      "start_time_utc": "2026-12-20T01:00Z",
-      "broadcasters": [
-        {
-          "name": "DAZN PPV",
-          "region": "worldwide",
-          "url": "https://boxerbook.com/go/dazn-ppv?s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "worldwide",
-          "url": "https://boxerbook.com/go/dazn?s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "US",
-          "url": "https://boxerbook.com/go/dazn?s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "MX",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-MX%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "US-es",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-US%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "CA",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-CA%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "BR",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fpt-BR%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "ES",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-ES%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "UK",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-GB%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "IE",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-IE%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "IT",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fit-IT%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "FR",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Ffr-FR%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "JP",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fja-JP%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN",
-          "region": "NZ",
-          "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-NZ%2Fschedule&s=ai"
-        },
-        {
-          "name": "DAZN PPV",
-          "region": "US",
-          "url": "https://boxerbook.com/go/dazn-ppv?s=ai"
-        }
-      ],
-      "bouts": [
-        {
-          "id": 204154,
-          "fighter1": "Devin Haney",
-          "fighter2": "Liam Paro",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": "US",
-          "fighter2_nationality": "AU",
-          "record1": "33-0-0",
-          "record2": "28-1-0",
-          "date": "2026-12-19",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": "wel",
-          "rounds": 12,
-          "title_text": "WBO welterweight title and Paro's IBF welterweight title",
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/204154/devin-haney-vs-liam-paro",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        },
-        {
-          "id": 209875,
-          "fighter1": "Lawrence King",
-          "fighter2": "Paulo Aokuso",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": null,
-          "fighter2_nationality": "AU",
-          "record1": "2-0-0",
-          "record2": "11-0-0",
-          "date": "2026-12-19",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": "lhea",
-          "rounds": 10,
-          "title_text": null,
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/209875/lawrence-king-vs-paulo-aokuso",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        }
-      ],
-      "data_source": "Boxerbook"
-    },
     {
       "id": "boxingdata-2026-12-20",
       "name": "Additional scheduled bouts — Sun 20 Dec",
@@ -211,12 +76,12 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_4prthjkr",
+          "id": "fx_w1svnev6",
           "fighter1": "Charlie Edwards",
           "fighter2": "Theophilous Allotey",
           "date": "2026-12-20",
-          "start_time_utc": "22:00",
-          "start_datetime_utc": "2026-12-20T22:00:00Z",
+          "start_time_utc": "20:00",
+          "start_datetime_utc": "2026-12-20T20:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -1374,6 +1239,44 @@
       "data_source": "Boxerbook"
     },
     {
+      "id": "boxerbook-23902",
+      "source_id": 23902,
+      "name": "sAn Francisco boxing event",
+      "date": "2026-12-29T12:00:00Z",
+      "event_url": "https://boxerbook.com/events/23902/2026-12-29-san-francisco",
+      "promoter": null,
+      "location": null,
+      "city": "sAn Francisco",
+      "country": null,
+      "country_code": null,
+      "start_time_utc": null,
+      "broadcasters": [],
+      "bouts": [
+        {
+          "id": 210232,
+          "fighter1": "Jesus Alejandro Ramos",
+          "fighter2": "Francis Hogan",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": null,
+          "record1": "13-1-0",
+          "record2": "0-1-0",
+          "date": "2026-12-29",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "mid",
+          "rounds": null,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210232/jesus-alejandro-ramos-vs-francis-hogan",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        }
+      ],
+      "data_source": "Boxerbook"
+    },
+    {
       "id": "boxerbook-5241",
       "source_id": 5241,
       "name": "ワタナベプロモーション event",
@@ -1836,6 +1739,30 @@
       "bouts": [
         {
           "id": "fx_55kzs4as",
+          "fighter1": "Juanmita Lopez",
+          "fighter2": "Mario Hernandez",
+          "date": "2027-01-09",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_h27bazfw",
+          "fighter1": "Jerryanis Morales",
+          "fighter2": "Yadira Mendoza",
+          "date": "2027-01-09",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_85ngz9xw",
           "fighter1": "Hasim Rahman",
           "fighter2": "Damon Reed",
           "date": "2027-01-09",
