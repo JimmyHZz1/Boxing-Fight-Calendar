@@ -6,15 +6,18 @@
   ],
   "events": [
     {
-      "id": "pdc-2026-27-world-championship",
-      "name": "2026/27 World Championship",
-      "date": "2026-12-11",
-      "end_date": "2027-01-03",
-      "venue": "Alexandra Palace, London",
-      "tier": "majors",
-      "status": "ongoing",
+      "id": "ev_85PNXS",
+      "name": "PDC World Championship, 19 Dec 2026",
+      "date": "2026-12-19",
+      "start_at": null,
+      "end_date": null,
+      "status": "completed",
       "organiser": "pdc",
-      "source": "Official PDC calendar",
+      "tier": "tour_other",
+      "venue": null,
+      "matches": 0,
+      "competition_id": "cp_P0X9NS",
+      "source": "Darts API",
       "source_url": "https://www.pdc.tv/calendar"
     },
     {
@@ -27,22 +30,167 @@
       "organiser": "pdc",
       "tier": "majors",
       "venue": null,
-      "matches": 43,
+      "matches": 74,
       "competition_id": "cp_P0X9NS",
       "source": "Darts API",
       "source_url": "https://www.pdc.tv/calendar"
     }
   ],
   "notice": "Main televised PDC tournaments only. The Darts API supplies available event records; official PDC calendar dates fill gaps in upcoming headline events. U23, youth, development, affiliate, qualifier and non-televised Players Championship events are excluded.",
-  "sync_attempted_at": "2026-12-14T22:49:26Z",
+  "sync_attempted_at": "2026-12-21T13:06:24Z",
   "data_status": "current",
-  "results": [],
-  "results_last_successful_update": "2026-12-14T22:49:26Z",
+  "results": [
+    {
+      "match_id": "mt_1SF83TMEE0M0S70C0WEC",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Andrew Gilding",
+        "score": 3
+      },
+      "loser": {
+        "name": "Haruki Muramatsu",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1VT5S1HN5MZPZ1J0H2WC",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Kevin Doets",
+        "score": 3
+      },
+      "loser": {
+        "name": "Connor Scutt",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0BHJT6NB7H4H6VAMGAD3",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Scott Williams",
+        "score": 3
+      },
+      "loser": {
+        "name": "Joe Cullen",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_00R9FPKCBNE95QTCH9WG",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Cor Dekker",
+        "score": 3
+      },
+      "loser": {
+        "name": "Ian White",
+        "score": 1
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1K0A0NMHDQKW0M3HB0VE",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Luke Littler",
+        "score": 3
+      },
+      "loser": {
+        "name": "Adam Sevada",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_0JWNGGJHQ4V2HFZSKBST",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Beau Greaves",
+        "score": 3
+      },
+      "loser": {
+        "name": "Gabriel Clemens",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_04YAVV9E325XEJ327M38",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Jermaine Wattimena",
+        "score": 3
+      },
+      "loser": {
+        "name": "Ricky Evans",
+        "score": 0
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    },
+    {
+      "match_id": "mt_1FDR6TX9J5BGYQ7ZX4EE",
+      "played_on": "2026-12-20",
+      "round": "last_64",
+      "winner": {
+        "name": "Jack Drayton",
+        "score": 3
+      },
+      "loser": {
+        "name": "Jeffrey de Graaf",
+        "score": 2
+      },
+      "result_status": "final",
+      "event_id": "ev_N0V4RZ",
+      "competition_id": "cp_P0X9NS",
+      "event_name": "World Championship",
+      "event_tier": "majors"
+    }
+  ],
+  "results_last_successful_update": "2026-12-21T13:06:24Z",
   "results_window": {
-    "from": "2026-11-30",
-    "to": "2026-12-13",
+    "from": "2026-12-07",
+    "to": "2026-12-20",
     "note": "Recent settled-results snapshot through yesterday; live match scores are not included."
   },
-  "last_successful_update": "2026-12-14T22:49:26Z",
-  "last_updated": "2026-12-14T22:49:26Z"
+  "last_successful_update": "2026-12-21T13:06:24Z",
+  "last_updated": "2026-12-21T13:06:24Z"
 }
