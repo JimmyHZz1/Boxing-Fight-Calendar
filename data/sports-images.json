@@ -2038,7 +2038,7 @@
       "image_local_path": "assets/images/ufc/mike-malott.png"
     }
   },
-  "updated_at": "2026-12-21T17:55:54Z",
+  "updated_at": "2026-12-21T18:43:48Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2352,9 +2352,9 @@
     "romero": "2026-12-20T22:44:22Z",
     "canelo": "2026-12-20T22:44:22Z",
     "morrell": "2026-12-21T08:34:54Z",
-    "spence jr": "2026-11-19T18:31:43Z",
-    "crawford": "2026-11-19T18:31:43Z",
-    "stanionis": "2026-11-19T18:31:43Z",
+    "spence jr": "2026-12-21T18:43:48Z",
+    "crawford": "2026-12-21T18:43:48Z",
+    "stanionis": "2026-12-21T18:43:48Z",
     "aaron mckenna": "2026-11-19T18:31:43Z",
     "adian williamson": "2026-11-19T18:31:43Z",
     "adrian king": "2026-11-20T01:06:03Z",
@@ -2395,7 +2395,9 @@
     "shara magomedov": "2026-12-04T14:04:11Z",
     "roman kopylov": "2026-12-09T23:12:37Z",
     "chelsea chandler": "2026-12-09T23:12:37Z",
-    "angela hill": "2026-12-17T09:25:00Z"
+    "angela hill": "2026-12-17T09:25:00Z",
+    "abraham nova": "2026-12-21T18:43:48Z",
+    "adelaida ruiz": "2026-12-21T18:43:48Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2432,24 +2434,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 140,
+    "batch_number": 141,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 709,
+    "cumulative_attempted": 714,
     "cumulative_found": 142,
-    "cumulative_missing": 567,
+    "cumulative_missing": 572,
     "cumulative_rejected": 469,
-    "last_batch_at": "2026-12-21T08:34:54Z",
-    "last_successful_batch_at": "2026-12-21T08:34:54Z",
+    "last_batch_at": "2026-12-21T18:43:48Z",
+    "last_successful_batch_at": "2026-12-21T18:43:48Z",
     "last_rate_limited_at": "2026-12-21T08:34:54Z",
     "history": [
-      {
-        "batch": 111,
-        "at": "2026-12-12T11:44:50Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 112,
         "at": "2026-12-13T04:04:36Z",
@@ -2681,8 +2675,16 @@
         "found": 0,
         "missing": 5,
         "rate_limited": true
+      },
+      {
+        "batch": 141,
+        "at": "2026-12-21T18:43:48Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }
