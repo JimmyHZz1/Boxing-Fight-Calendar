@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-21T05:42:44Z",
-  "provider_as_of": "2026-12-21T05:42:43Z",
+  "last_updated": "2026-12-21T17:55:54Z",
+  "provider_as_of": "2026-12-21T17:55:53Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 14,
-  "count_bouts": 66,
-  "count_confirmed_events": 12,
-  "count_confirmed_bouts": 60,
-  "count_additional_bouts": 6,
+  "count_events": 15,
+  "count_bouts": 69,
+  "count_confirmed_events": 13,
+  "count_confirmed_bouts": 61,
+  "count_additional_bouts": 8,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -134,19 +134,31 @@
       "date": "2026-12-24T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_jk90d3g1",
-          "fighter1": "Alistair Overeem",
-          "fighter2": "Jimi Manuwa",
+          "id": "fx_pq9ybjhf",
+          "fighter1": "Noah Villaverde",
+          "fighter2": "Pedro da Silva Conceicao",
           "date": "2026-12-24",
-          "start_time_utc": "18:00",
-          "start_datetime_utc": "2026-12-24T18:00:00Z",
+          "start_time_utc": "14:30",
+          "start_datetime_utc": "2026-12-24T14:30:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_pq9ybjhf",
+          "id": "fx_qghwp9g6",
+          "fighter1": "Nelvie Tiafack",
+          "fighter2": "Sergio Sarabia",
+          "date": "2026-12-24",
+          "start_time_utc": "15:40",
+          "start_datetime_utc": "2026-12-24T15:40:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_jk90d3g1",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
@@ -158,7 +170,19 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_2qdk9f4t",
+          "id": "fx_j1pwhkap",
+          "fighter1": "Alistair Overeem",
+          "fighter2": "Jimi Manuwa",
+          "date": "2026-12-24",
+          "start_time_utc": "20:15",
+          "start_datetime_utc": "2026-12-24T20:15:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_ra900hxg",
           "fighter1": "Albina Moldazhanova",
           "fighter2": "Helene Connart",
           "date": "2026-12-24",
@@ -679,8 +703,8 @@
         },
         {
           "id": 210191,
-          "fighter1": "加藤 拓弥",
-          "fighter2": "流 拓巳",
+          "fighter1": "Takuya Kato",
+          "fighter2": "Takumi Nagare",
           "fighter1_image": null,
           "fighter2_image": null,
           "fighter1_nationality": null,
@@ -694,7 +718,7 @@
           "rounds": 4,
           "title_text": null,
           "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/210191",
+          "url": "https://boxerbook.com/bouts/210191/takuya-kato-vs-takumi-nagare",
           "broadcaster": null,
           "data_source": "Boxerbook"
         },
@@ -1027,6 +1051,44 @@
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/210044/peeyalux-sanpokang-vs-akane-fujiwara",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        }
+      ],
+      "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxerbook-23905",
+      "source_id": 23905,
+      "name": "Bangkok boxing event",
+      "date": "2027-01-02T12:00:00Z",
+      "event_url": "https://boxerbook.com/events/23905/2027-01-02-bangkok",
+      "promoter": null,
+      "location": null,
+      "city": "Bangkok",
+      "country": "TH",
+      "country_code": null,
+      "start_time_utc": null,
+      "broadcasters": [],
+      "bouts": [
+        {
+          "id": 210239,
+          "fighter1": "Floyd Mayweather",
+          "fighter2": "Matty Floyd",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": null,
+          "record1": null,
+          "record2": null,
+          "date": "2027-01-02",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": 8,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210239/floyd-mayweather-vs-matty-floyd",
           "broadcaster": null,
           "data_source": "Boxerbook"
         }
@@ -1600,7 +1662,13 @@
       "country": "JP",
       "country_code": null,
       "start_time_utc": null,
-      "broadcasters": [],
+      "broadcasters": [
+        {
+          "name": "DAZN",
+          "region": "US",
+          "url": "https://boxerbook.com/go/dazn?s=ai"
+        }
+      ],
       "bouts": [
         {
           "id": 204498,
