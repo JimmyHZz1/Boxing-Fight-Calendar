@@ -1,7 +1,7 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-21T17:55:54Z",
-  "provider_as_of": "2026-12-21T17:55:53Z",
+  "last_updated": "2026-12-22T02:09:55Z",
+  "provider_as_of": "2026-12-22T02:09:54Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 15,
   "count_bouts": 69,
@@ -158,7 +158,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_jk90d3g1",
+          "id": "fx_53f6kg2w",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
@@ -208,7 +208,7 @@
       "city": "Dubai",
       "country": "AE",
       "country_code": null,
-      "start_time_utc": "2026-12-24T14:00Z",
+      "start_time_utc": "2026-12-24T15:00Z",
       "broadcasters": [
         {
           "name": "DAZN",
