@@ -1,7 +1,7 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-22T11:38:50Z",
-  "provider_as_of": "2026-12-22T11:38:50Z",
+  "last_updated": "2026-12-22T19:21:16Z",
+  "provider_as_of": "2026-12-22T19:21:15Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 15,
   "count_bouts": 69,
@@ -141,6 +141,18 @@
       "bouts": [
         {
           "id": "fx_pq9ybjhf",
+          "fighter1": "Albina Moldazhanova",
+          "fighter2": "Helene Connart",
+          "date": "2026-12-24",
+          "start_time_utc": "13:10",
+          "start_datetime_utc": "2026-12-24T13:10:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_5x7pac08",
           "fighter1": "Noah Villaverde",
           "fighter2": "Pedro da Silva Conceicao",
           "date": "2026-12-24",
@@ -152,7 +164,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_qghwp9g6",
+          "id": "fx_53f6kg2w",
           "fighter1": "Nelvie Tiafack",
           "fighter2": "Sergio Sarabia",
           "date": "2026-12-24",
@@ -164,12 +176,12 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_53f6kg2w",
+          "id": "fx_0engwkw4",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
-          "start_time_utc": "19:40",
-          "start_datetime_utc": "2026-12-24T19:40:00Z",
+          "start_time_utc": "20:00",
+          "start_datetime_utc": "2026-12-24T20:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -180,20 +192,8 @@
           "fighter1": "Alistair Overeem",
           "fighter2": "Jimi Manuwa",
           "date": "2026-12-24",
-          "start_time_utc": "20:15",
-          "start_datetime_utc": "2026-12-24T20:15:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_ra900hxg",
-          "fighter1": "Albina Moldazhanova",
-          "fighter2": "Helene Connart",
-          "date": "2026-12-24",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
+          "start_time_utc": "21:00",
+          "start_datetime_utc": "2026-12-24T21:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
