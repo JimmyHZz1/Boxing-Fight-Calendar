@@ -6369,72 +6369,59 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 5,
+    "attempted": 4,
     "found": 188,
     "missing": 338,
     "rejected": 0,
     "by_sport": {
-      "boxing": {
-        "attempted": 3,
+      "ufc": {
+        "attempted": 4,
         "found": 0,
-        "missing": 3,
-        "rejected": 0
-      },
-      "boxing fighters": {
-        "attempted": 2,
-        "found": 0,
-        "missing": 2,
+        "missing": 4,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Spence Jr",
+        "name": "Kevin Vallejos",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Crawford",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Stanionis",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Abraham Nova",
+        "name": "Patricio Pitbull",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Adelaida Ruiz",
+        "name": "Joshua Van",
         "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Manel Kape",
+        "queries": 1,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-21T18:43:48Z",
+    "checked_at": "2026-12-22T01:14:17Z",
     "library_entries": 142,
     "newly_found": 0,
-    "cumulative_attempted": 714,
+    "cumulative_attempted": 718,
     "cumulative_found": 142,
-    "cumulative_missing": 572,
+    "cumulative_missing": 576,
     "cumulative_rejected": 469,
-    "batch_number": 141,
-    "last_batch_at": "2026-12-21T18:43:48Z",
-    "last_successful_batch_at": "2026-12-21T18:43:48Z",
-    "last_rate_limited_at": "2026-12-21T08:34:54Z",
+    "batch_number": 142,
+    "last_batch_at": "2026-12-22T01:14:17Z",
+    "last_successful_batch_at": "2026-12-22T01:14:17Z",
+    "last_rate_limited_at": "2026-12-22T01:14:17Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 132,
@@ -6472,7 +6459,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-21T17:55:54Z"
 }
