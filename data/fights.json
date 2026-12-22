@@ -1,7 +1,7 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-22T02:09:55Z",
-  "provider_as_of": "2026-12-22T02:09:54Z",
+  "last_updated": "2026-12-22T11:38:50Z",
+  "provider_as_of": "2026-12-22T11:38:50Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 15,
   "count_bouts": 69,
@@ -60,7 +60,13 @@
       "country": "JP",
       "country_code": null,
       "start_time_utc": null,
-      "broadcasters": [],
+      "broadcasters": [
+        {
+          "name": "YouTube",
+          "region": null,
+          "url": null
+        }
+      ],
       "bouts": [
         {
           "id": 210172,
