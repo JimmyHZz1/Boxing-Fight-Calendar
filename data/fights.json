@@ -1,14 +1,14 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-23T11:30:05Z",
-  "provider_as_of": "2026-12-23T11:30:05Z",
+  "last_updated": "2026-12-23T19:00:24Z",
+  "provider_as_of": "2026-12-23T19:00:23Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 16,
   "count_bouts": 76,
   "count_confirmed_events": 13,
   "count_confirmed_bouts": 65,
   "count_additional_bouts": 11,
-  "count_fighter_photos": 17,
+  "count_fighter_photos": 18,
   "events": [
     {
       "id": "boxerbook-23469",
@@ -141,11 +141,11 @@
       "bouts": [
         {
           "id": "fx_pq9ybjhf",
-          "fighter1": "Albina Moldazhanova",
-          "fighter2": "Helene Connart",
+          "fighter1": "Noah Villaverde",
+          "fighter2": "Pedro da Silva Conceicao",
           "date": "2026-12-24",
-          "start_time_utc": "13:10",
-          "start_datetime_utc": "2026-12-24T13:10:00Z",
+          "start_time_utc": "15:00",
+          "start_datetime_utc": "2026-12-24T15:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -153,11 +153,11 @@
         },
         {
           "id": "fx_5x7pac08",
-          "fighter1": "Noah Villaverde",
-          "fighter2": "Pedro da Silva Conceicao",
+          "fighter1": "Albina Moldazhanova",
+          "fighter2": "Helene Connart",
           "date": "2026-12-24",
-          "start_time_utc": "14:30",
-          "start_datetime_utc": "2026-12-24T14:30:00Z",
+          "start_time_utc": "15:00",
+          "start_datetime_utc": "2026-12-24T15:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
@@ -168,15 +168,15 @@
           "fighter1": "Nelvie Tiafack",
           "fighter2": "Sergio Sarabia",
           "date": "2026-12-24",
-          "start_time_utc": "15:40",
-          "start_datetime_utc": "2026-12-24T15:40:00Z",
+          "start_time_utc": "15:00",
+          "start_datetime_utc": "2026-12-24T15:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_0engwkw4",
+          "id": "fx_hmv1anve",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
@@ -202,7 +202,7 @@
       "city": "Dubai",
       "country": "AE",
       "country_code": null,
-      "start_time_utc": "2026-12-24T15:15Z",
+      "start_time_utc": "2026-12-24T15:30Z",
       "broadcasters": [
         {
           "name": "DAZN",
