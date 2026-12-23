@@ -146,6 +146,14 @@
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source": "Wikimedia Commons"
+    },
+    "alistair overeem": {
+      "url": "./assets/images/boxing-fighters/alistair-overeem.png",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Alistair_Overeem.png",
+      "artist": "Wikimedia Commons · THE REEM · CC BY 3.0",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "Wikimedia Commons"
     }
   },
   "attempted": {
@@ -360,5 +368,5 @@
     "yuberjen martinez": "2026-11-08",
     "yudai nakazato": "2026-11-08"
   },
-  "updated_at": "2026-12-23T11:30:05Z"
+  "updated_at": "2026-12-23T15:58:15Z"
 }

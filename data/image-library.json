@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T00:18:48Z",
+  "updated_at": "2026-12-23T15:58:15Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1499,6 +1499,17 @@
       "attribution": "Wikimedia Commons · Btcfight · CC BY-SA 4.0",
       "verified_at": "2026-12-19T00:18:48Z",
       "sport": "ufc"
+    },
+    "alistair overeem": {
+      "name": "Alistair Overeem",
+      "path": "assets/images/boxing-fighters/alistair-overeem.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alistair_Overeem.png",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "creator": "Wikimedia Commons · THE REEM · CC BY 3.0",
+      "attribution": "Wikimedia Commons · THE REEM · CC BY 3.0",
+      "verified_at": "2026-12-23T15:58:15Z",
+      "sport": "boxing fighters"
     }
   },
   "collections": {

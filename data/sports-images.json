@@ -2036,9 +2036,24 @@
       "image_match_method": "category:Category:Mike Malott",
       "image_verified_at": "2026-12-19T00:18:48Z",
       "image_local_path": "assets/images/ufc/mike-malott.png"
+    },
+    "alistair overeem": {
+      "name": "Alistair Overeem",
+      "sport": "boxing fighters",
+      "image_url": "./assets/images/boxing-fighters/alistair-overeem.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Alistair_Overeem.png",
+      "image_credit": "Wikimedia Commons · THE REEM · CC BY 3.0",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Alistair Overeem",
+      "image_verified_at": "2026-12-23T15:58:15Z",
+      "image_local_path": "assets/images/boxing-fighters/alistair-overeem.png"
     }
   },
-  "updated_at": "2026-12-23T11:30:06Z",
+  "updated_at": "2026-12-23T15:58:15Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2394,14 +2409,16 @@
     "pat sabatini": "2026-12-23T01:36:43Z",
     "shara magomedov": "2026-12-04T14:04:11Z",
     "roman kopylov": "2026-12-23T08:30:04Z",
-    "chelsea chandler": "2026-12-09T23:12:37Z",
+    "chelsea chandler": "2026-12-23T15:58:15Z",
     "angela hill": "2026-12-17T09:25:00Z",
     "abraham nova": "2026-12-21T18:43:48Z",
     "adelaida ruiz": "2026-12-21T18:43:48Z",
     "aisha kamaleldin": "2026-12-22T21:16:44Z",
     "akane fujiwara": "2026-12-22T21:16:44Z",
     "albina moldazhanova": "2026-12-22T21:16:44Z",
-    "alex santisima jr": "2026-12-22T21:16:44Z"
+    "alex santisima jr": "2026-12-22T21:16:44Z",
+    "alexis chaparro": "2026-12-23T15:58:15Z",
+    "alistair overeem": "2026-12-23T15:58:15Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2438,24 +2455,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 147,
+    "batch_number": 148,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 740,
-    "cumulative_found": 142,
-    "cumulative_missing": 598,
+    "cumulative_attempted": 744,
+    "cumulative_found": 143,
+    "cumulative_missing": 601,
     "cumulative_rejected": 470,
-    "last_batch_at": "2026-12-23T08:30:04Z",
-    "last_successful_batch_at": "2026-12-23T08:30:04Z",
-    "last_rate_limited_at": "2026-12-23T08:30:04Z",
+    "last_batch_at": "2026-12-23T15:58:15Z",
+    "last_successful_batch_at": "2026-12-23T15:58:15Z",
+    "last_rate_limited_at": "2026-12-23T15:58:15Z",
     "history": [
-      {
-        "batch": 118,
-        "at": "2026-12-16T22:17:11Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 119,
         "at": "2026-12-17T02:41:36Z",
@@ -2686,6 +2695,14 @@
         "attempted": 4,
         "found": 0,
         "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 148,
+        "at": "2026-12-23T15:58:15Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
         "rate_limited": true
       }
     ],
