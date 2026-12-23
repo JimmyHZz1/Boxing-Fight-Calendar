@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-23T00:30:20Z",
-  "provider_as_of": "2026-12-23T00:30:20Z",
+  "last_updated": "2026-12-23T11:30:05Z",
+  "provider_as_of": "2026-12-23T11:30:05Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 15,
-  "count_bouts": 68,
+  "count_events": 16,
+  "count_bouts": 76,
   "count_confirmed_events": 13,
-  "count_confirmed_bouts": 61,
-  "count_additional_bouts": 7,
+  "count_confirmed_bouts": 65,
+  "count_additional_bouts": 11,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -176,7 +176,7 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_j1pwhkap",
+          "id": "fx_0engwkw4",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
@@ -202,7 +202,7 @@
       "city": "Dubai",
       "country": "AE",
       "country_code": null,
-      "start_time_utc": "2026-12-24T15:00Z",
+      "start_time_utc": "2026-12-24T15:15Z",
       "broadcasters": [
         {
           "name": "DAZN",
@@ -1047,6 +1047,27 @@
           "url": "https://boxerbook.com/bouts/210044/peeyalux-sanpokang-vs-akane-fujiwara",
           "broadcaster": null,
           "data_source": "Boxerbook"
+        },
+        {
+          "id": 210275,
+          "fighter1": "Masataka Taniguchi",
+          "fighter2": "Erick Rosa",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": "JP",
+          "fighter2_nationality": "DO",
+          "record1": "23-6-0",
+          "record2": "9-1-0",
+          "date": "2026-12-31",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "lfly",
+          "rounds": 10,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210275/masataka-taniguchi-vs-erick-rosa",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
         }
       ],
       "data_source": "Boxerbook"
@@ -1154,7 +1175,31 @@
       "date": "2027-01-09T12:00:00Z",
       "bouts": [
         {
-          "id": "fx_55kzs4as",
+          "id": "fx_z95988cc",
+          "fighter1": "Arthur Biyarslanov",
+          "fighter2": "Lindolfo Delgado",
+          "date": "2027-01-09",
+          "start_time_utc": "04:00",
+          "start_datetime_utc": "2027-01-09T04:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_eawsgf7j",
+          "fighter1": "Jacob Bank",
+          "fighter2": "Zhanibek Alimkhanuly",
+          "date": "2027-01-09",
+          "start_time_utc": "22:00",
+          "start_datetime_utc": "2027-01-09T22:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_1bax380m",
           "fighter1": "Juanmita Lopez",
           "fighter2": "Mario Hernandez",
           "date": "2027-01-09",
@@ -1645,6 +1690,39 @@
       "data_source": "Boxerbook"
     },
     {
+      "id": "boxingdata-2027-01-11",
+      "name": "Additional scheduled bouts — Mon 11 Jan",
+      "date": "2027-01-11T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_kabyvehd",
+          "fighter1": "Yuma Kojo",
+          "fighter2": "Benz Gabriel Siro",
+          "date": "2027-01-11",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_5ah738vf",
+          "fighter1": "Sota Nakayama",
+          "fighter2": "Mark Anthony Brias",
+          "date": "2027-01-11",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
+    },
+    {
       "id": "boxerbook-21253",
       "source_id": 21253,
       "name": "Tokyo boxing event",
@@ -1724,6 +1802,69 @@
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/204500/tenshin-nasukawa-vs-antonio-vargas",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        },
+        {
+          "id": 210276,
+          "fighter1": "Venz Gabriel Silo",
+          "fighter2": "Yuma Kojo",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": null,
+          "record1": null,
+          "record2": null,
+          "date": "2027-01-11",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": 6,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210276/venz-gabriel-silo-vs-yuma-kojo",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        },
+        {
+          "id": 210277,
+          "fighter1": "Mark Anthony Burias",
+          "fighter2": "Sota Nakayama",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": null,
+          "record1": null,
+          "record2": null,
+          "date": "2027-01-11",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": 6,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210277/mark-anthony-burias-vs-sota-nakayama",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        },
+        {
+          "id": 210278,
+          "fighter1": "Keisuke Ozawa",
+          "fighter2": "Teruki Suzuki",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": null,
+          "record1": null,
+          "record2": null,
+          "date": "2027-01-11",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": 4,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210278/keisuke-ozawa-vs-teruki-suzuki",
           "broadcaster": null,
           "data_source": "Boxerbook"
         }
