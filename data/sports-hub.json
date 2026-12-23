@@ -4131,7 +4131,17 @@
             {
               "rank": 3,
               "name": "Alex Pereira",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alex-pereira.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alex_Pereira_in_Natal.JPG",
+              "image_credit": "Wikimedia Commons · Alexanderps · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alex Pereira",
+              "image_verified_at": "2026-11-28T01:49:11Z",
+              "image_local_path": "assets/images/ufc/alex-pereira.jpg"
             },
             {
               "rank": 4,
@@ -4141,12 +4151,32 @@
             {
               "rank": 5,
               "name": "Sergei Pavlovich",
-              "image_url": null
+              "image_url": "./assets/images/ufc/sergei-pavlovich.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Sergei_Pavlovich_vs_Alexander_Volkov_face_off_(cropped).png",
+              "image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Sergei Pavlovich",
+              "image_verified_at": "2026-11-26T05:19:56Z",
+              "image_local_path": "assets/images/ufc/sergei-pavlovich.png"
             },
             {
               "rank": 6,
               "name": "Curtis Blaydes",
-              "image_url": null
+              "image_url": "./assets/images/ufc/curtis-blaydes.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Curtis_Blaydes_at_UFC_221.png",
+              "image_credit": "Wikimedia Commons · MMA Zone · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Curtis Blaydes",
+              "image_verified_at": "2026-11-26T15:38:07Z",
+              "image_local_path": "assets/images/ufc/curtis-blaydes.png"
             },
             {
               "rank": 7,
@@ -6339,66 +6369,59 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 5,
-    "found": 185,
-    "missing": 340,
+    "attempted": 4,
+    "found": 188,
+    "missing": 337,
     "rejected": 0,
     "by_sport": {
       "ufc": {
-        "attempted": 5,
+        "attempted": 4,
         "found": 0,
-        "missing": 5,
+        "missing": 4,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Pat Sabatini",
+        "name": "Sumudaerji",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Tom Aspinall",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Amir Albazi",
+        "name": "Roman Kopylov",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Ramazan Temirov",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Tim Elliott",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Steve Erceg",
-        "queries": 3,
+        "name": "Chelsea Chandler",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-23T01:36:43Z",
+    "checked_at": "2026-12-23T08:30:04Z",
     "library_entries": 142,
     "newly_found": 0,
-    "cumulative_attempted": 736,
+    "cumulative_attempted": 740,
     "cumulative_found": 142,
-    "cumulative_missing": 594,
+    "cumulative_missing": 598,
     "cumulative_rejected": 470,
-    "batch_number": 146,
-    "last_batch_at": "2026-12-23T01:36:43Z",
-    "last_successful_batch_at": "2026-12-23T01:36:43Z",
-    "last_rate_limited_at": "2026-12-22T15:39:21Z",
+    "batch_number": 147,
+    "last_batch_at": "2026-12-23T08:30:04Z",
+    "last_successful_batch_at": "2026-12-23T08:30:04Z",
+    "last_rate_limited_at": "2026-12-23T08:30:04Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 131,
@@ -6422,8 +6445,8 @@
       },
       "ufc": {
         "total": 206,
-        "with_image": 92,
-        "missing": 114
+        "with_image": 95,
+        "missing": 111
       },
       "speedway GP riders": {
         "total": 21,
@@ -6436,7 +6459,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-23T00:30:20Z"
 }
