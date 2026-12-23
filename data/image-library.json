@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:58:15Z",
+  "updated_at": "2026-12-23T21:13:55Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1509,6 +1509,17 @@
       "creator": "Wikimedia Commons · THE REEM · CC BY 3.0",
       "attribution": "Wikimedia Commons · THE REEM · CC BY 3.0",
       "verified_at": "2026-12-23T15:58:15Z",
+      "sport": "boxing fighters"
+    },
+    "amanda serrano": {
+      "name": "Amanda Serrano",
+      "path": "assets/images/boxing-fighters/amanda-serrano.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amanda_Serrano_(Aviator_Arena,_2011)_(cropped).jpg",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "creator": "Wikimedia Commons · See source file · CC0",
+      "attribution": "Wikimedia Commons · See source file · CC0",
+      "verified_at": "2026-12-23T21:13:55Z",
       "sport": "boxing fighters"
     }
   },

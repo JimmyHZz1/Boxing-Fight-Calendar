@@ -154,6 +154,14 @@
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source": "Wikimedia Commons"
+    },
+    "amanda serrano": {
+      "url": "./assets/images/boxing-fighters/amanda-serrano.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Amanda_Serrano_(Aviator_Arena,_2011)_(cropped).jpg",
+      "artist": "Wikimedia Commons · See source file · CC0",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons"
     }
   },
   "attempted": {
@@ -368,5 +376,5 @@
     "yuberjen martinez": "2026-11-08",
     "yudai nakazato": "2026-11-08"
   },
-  "updated_at": "2026-12-23T19:00:24Z"
+  "updated_at": "2026-12-23T21:13:55Z"
 }
