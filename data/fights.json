@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-22T19:21:16Z",
-  "provider_as_of": "2026-12-22T19:21:15Z",
+  "last_updated": "2026-12-23T00:30:20Z",
+  "provider_as_of": "2026-12-23T00:30:20Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 15,
-  "count_bouts": 69,
+  "count_bouts": 68,
   "count_confirmed_events": 13,
   "count_confirmed_bouts": 61,
-  "count_additional_bouts": 8,
+  "count_additional_bouts": 7,
   "count_fighter_photos": 17,
   "events": [
     {
@@ -176,24 +176,12 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_0engwkw4",
+          "id": "fx_j1pwhkap",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
           "start_time_utc": "20:00",
           "start_datetime_utc": "2026-12-24T20:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_j1pwhkap",
-          "fighter1": "Alistair Overeem",
-          "fighter2": "Jimi Manuwa",
-          "date": "2026-12-24",
-          "start_time_utc": "21:00",
-          "start_datetime_utc": "2026-12-24T21:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
