@@ -2066,9 +2066,24 @@
       "image_match_method": "category:Category:Amanda Serrano",
       "image_verified_at": "2026-12-23T21:13:55Z",
       "image_local_path": "assets/images/boxing-fighters/amanda-serrano.jpg"
+    },
+    "anthony pettis": {
+      "name": "Anthony Pettis",
+      "sport": "boxing fighters",
+      "image_url": "./assets/images/boxing-fighters/anthony-pettis.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Anthony_Pettis_WEC_53.jpg",
+      "image_credit": "Wikimedia Commons · Marianamizzle · CC BY-SA 3.0",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Anthony Pettis",
+      "image_verified_at": "2026-12-24T01:43:47Z",
+      "image_local_path": "assets/images/boxing-fighters/anthony-pettis.jpg"
     }
   },
-  "updated_at": "2026-12-24T00:23:51Z",
+  "updated_at": "2026-12-24T01:43:47Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2190,9 +2205,9 @@
     "tagir ulanbekov": "2026-12-17T23:48:43Z",
     "ciryl gane": "2026-11-25T23:14:05Z",
     "tom aspinall": "2026-12-23T08:30:04Z",
-    "alexander volkov": "2026-12-10T11:27:56Z",
+    "alexander volkov": "2026-12-24T01:43:47Z",
     "sergei pavlovich": "2026-11-26T05:19:56Z",
-    "josh hokit": "2026-12-10T11:27:56Z",
+    "josh hokit": "2026-12-24T01:43:47Z",
     "curtis blaydes": "2026-11-26T15:38:07Z",
     "waldo cortes acosta": "2026-12-11T04:40:41Z",
     "rizvan kuniev": "2026-12-11T04:40:41Z",
@@ -2216,7 +2231,7 @@
     "azamat murzakanov": "2026-12-13T04:04:36Z",
     "robert whittaker": "2026-12-13T04:04:36Z",
     "charles johnson": "2026-12-09T23:12:37Z",
-    "johnny walker": "2026-12-10T11:27:56Z",
+    "johnny walker": "2026-12-24T01:43:47Z",
     "abdul rakhman yakhyaev": "2026-12-13T04:04:36Z",
     "alonzo menifield": "2026-12-13T19:24:34Z",
     "reinier de ridder": "2026-12-13T19:24:34Z",
@@ -2436,7 +2451,9 @@
     "alistair overeem": "2026-12-23T15:58:15Z",
     "amanda serrano": "2026-12-23T21:13:55Z",
     "anahit aroyan": "2026-12-23T21:13:55Z",
-    "antonio vargas": "2026-12-23T21:13:55Z"
+    "antonio vargas": "2026-12-23T21:13:55Z",
+    "ahmad el ahmad": "2026-12-24T01:43:47Z",
+    "anthony pettis": "2026-12-24T01:43:47Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2473,24 +2490,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 149,
+    "batch_number": 150,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 748,
-    "cumulative_found": 144,
-    "cumulative_missing": 604,
-    "cumulative_rejected": 471,
-    "last_batch_at": "2026-12-23T21:13:55Z",
-    "last_successful_batch_at": "2026-12-23T21:13:55Z",
+    "cumulative_attempted": 753,
+    "cumulative_found": 145,
+    "cumulative_missing": 608,
+    "cumulative_rejected": 480,
+    "last_batch_at": "2026-12-24T01:43:47Z",
+    "last_successful_batch_at": "2026-12-24T01:43:47Z",
     "last_rate_limited_at": "2026-12-23T21:13:55Z",
     "history": [
-      {
-        "batch": 120,
-        "at": "2026-12-17T09:25:00Z",
-        "attempted": 4,
-        "found": 1,
-        "missing": 3,
-        "rate_limited": true
-      },
       {
         "batch": 121,
         "at": "2026-12-17T15:58:28Z",
@@ -2722,8 +2731,16 @@
         "found": 1,
         "missing": 3,
         "rate_limited": true
+      },
+      {
+        "batch": 150,
+        "at": "2026-12-24T01:43:47Z",
+        "attempted": 5,
+        "found": 1,
+        "missing": 4,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }

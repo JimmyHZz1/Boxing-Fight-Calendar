@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -4111,7 +4131,17 @@
             {
               "rank": 3,
               "name": "Alex Pereira",
-              "image_url": null
+              "image_url": "./assets/images/ufc/alex-pereira.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Alex_Pereira_in_Natal.JPG",
+              "image_credit": "Wikimedia Commons · Alexanderps · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Alex Pereira",
+              "image_verified_at": "2026-11-28T01:49:11Z",
+              "image_local_path": "assets/images/ufc/alex-pereira.jpg"
             },
             {
               "rank": 4,
@@ -4121,12 +4151,32 @@
             {
               "rank": 5,
               "name": "Sergei Pavlovich",
-              "image_url": null
+              "image_url": "./assets/images/ufc/sergei-pavlovich.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Sergei_Pavlovich_vs_Alexander_Volkov_face_off_(cropped).png",
+              "image_credit": "Wikimedia Commons · Sexto Round · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Sergei Pavlovich",
+              "image_verified_at": "2026-11-26T05:19:56Z",
+              "image_local_path": "assets/images/ufc/sergei-pavlovich.png"
             },
             {
               "rank": 6,
               "name": "Curtis Blaydes",
-              "image_url": null
+              "image_url": "./assets/images/ufc/curtis-blaydes.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Curtis_Blaydes_at_UFC_221.png",
+              "image_credit": "Wikimedia Commons · MMA Zone · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Curtis Blaydes",
+              "image_verified_at": "2026-11-26T15:38:07Z",
+              "image_local_path": "assets/images/ufc/curtis-blaydes.png"
             },
             {
               "rank": 7,
@@ -6319,32 +6369,109 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 748,
-    "found": 176,
-    "missing": 405,
-    "rejected": 471,
-    "by_sport": {},
-    "newly_found": 0,
+    "attempted": 5,
+    "found": 191,
+    "missing": 349,
+    "rejected": 9,
+    "by_sport": {
+      "ufc": {
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
+        "rejected": 0
+      },
+      "boxing fighters": {
+        "attempted": 2,
+        "found": 1,
+        "missing": 1,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Alexander Volkov",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Josh Hokit",
+        "queries": 4,
+        "candidate_files": 4,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 4
+        }
+      },
+      {
+        "name": "Johnny Walker",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Ahmad El Ahmad",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Anthony Pettis",
+        "queries": 3,
+        "candidate_files": 6,
+        "accepted": 1,
+        "rejections": {
+          "exact_name_pair_not_matched": 5
+        }
+      }
+    ],
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 9
+    },
+    "checked_at": "2026-12-24T01:43:47Z",
+    "library_entries": 145,
+    "newly_found": 1,
+    "cumulative_attempted": 753,
+    "cumulative_found": 145,
+    "cumulative_missing": 608,
+    "cumulative_rejected": 480,
+    "batch_number": 150,
+    "last_batch_at": "2026-12-24T01:43:47Z",
+    "last_successful_batch_at": "2026-12-24T01:43:47Z",
+    "last_rate_limited_at": "2026-12-23T21:13:55Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 146,
+        "with_image": 3,
+        "missing": 143
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 46,
+        "missing": 4
       },
       "ufc": {
         "total": 206,
-        "with_image": 92,
-        "missing": 114
+        "with_image": 95,
+        "missing": 111
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 11,
+        "missing": 10
       },
       "boxing": {
         "total": 81,
@@ -6352,17 +6479,7 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-24T00:23:51Z",
-    "library_entries": 144,
-    "cumulative_found": 144,
-    "cumulative_missing": 604,
-    "cumulative_rejected": 471,
-    "batch_number": 149,
-    "last_batch_at": "2026-12-23T21:13:55Z",
-    "last_successful_batch_at": "2026-12-23T21:13:55Z",
-    "last_rate_limited_at": "2026-12-23T21:13:55Z",
-    "enrichment_status": "paused after rate limit",
-    "rate_limited": true
+    "rate_limited": false
   },
   "last_updated": "2026-12-24T00:23:51Z"
 }

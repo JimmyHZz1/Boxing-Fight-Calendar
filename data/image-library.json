@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T21:13:55Z",
+  "updated_at": "2026-12-24T01:43:47Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1520,6 +1520,17 @@
       "creator": "Wikimedia Commons · See source file · CC0",
       "attribution": "Wikimedia Commons · See source file · CC0",
       "verified_at": "2026-12-23T21:13:55Z",
+      "sport": "boxing fighters"
+    },
+    "anthony pettis": {
+      "name": "Anthony Pettis",
+      "path": "assets/images/boxing-fighters/anthony-pettis.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Pettis_WEC_53.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Wikimedia Commons · Marianamizzle · CC BY-SA 3.0",
+      "attribution": "Wikimedia Commons · Marianamizzle · CC BY-SA 3.0",
+      "verified_at": "2026-12-24T01:43:47Z",
       "sport": "boxing fighters"
     }
   },
