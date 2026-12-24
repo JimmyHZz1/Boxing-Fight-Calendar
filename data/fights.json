@@ -1,14 +1,14 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-24T00:23:51Z",
-  "provider_as_of": "2026-12-24T00:23:51Z",
+  "last_updated": "2026-12-24T11:30:03Z",
+  "provider_as_of": "2026-12-24T11:30:02Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 15,
   "count_bouts": 77,
   "count_confirmed_events": 11,
   "count_confirmed_bouts": 61,
   "count_additional_bouts": 16,
-  "count_fighter_photos": 19,
+  "count_fighter_photos": 20,
   "events": [
     {
       "id": "boxingdata-2026-12-24",
@@ -44,15 +44,15 @@
           "fighter1": "Nelvie Tiafack",
           "fighter2": "Sergio Sarabia",
           "date": "2026-12-24",
-          "start_time_utc": "15:00",
-          "start_datetime_utc": "2026-12-24T15:00:00Z",
+          "start_time_utc": "15:40",
+          "start_datetime_utc": "2026-12-24T15:40:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_hmv1anve",
+          "id": "fx_0engwkw4",
           "fighter1": "Melinda Watpool",
           "fighter2": "Tamm Thibeault",
           "date": "2026-12-24",
@@ -193,7 +193,7 @@
           "start_datetime_utc": null,
           "weight_class": "w_swel",
           "rounds": 10,
-          "title_text": "WBO and WBA women's junior middleweight titles",
+          "title_text": "WBO, WBA and WBC women's junior middleweight titles",
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/204422/chantelle-cameron-vs-mikaela-mayer",
           "broadcaster": null,
@@ -960,7 +960,13 @@
       "country": "TH",
       "country_code": null,
       "start_time_utc": null,
-      "broadcasters": [],
+      "broadcasters": [
+        {
+          "name": "Wynn Records Network",
+          "region": "US",
+          "url": null
+        }
+      ],
       "bouts": [
         {
           "id": 210239,
@@ -1631,9 +1637,9 @@
           "date": "2027-01-11",
           "start_time_utc": null,
           "start_datetime_utc": null,
-          "weight_class": "sfea",
+          "weight_class": "lfly",
           "rounds": 12,
-          "title_text": "WBC junior lightweight title and Santiago's WBA and WBO junior lightweight titles",
+          "title_text": "WBC junior flyweight title and Santiago's WBA and WBO junior flyweight titles",
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/204498/shokichi-iwata-vs-rene-santiago",
           "broadcaster": null,
