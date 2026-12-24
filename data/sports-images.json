@@ -2083,7 +2083,7 @@
       "image_local_path": "assets/images/boxing-fighters/anthony-pettis.jpg"
     }
   },
-  "updated_at": "2026-12-24T18:45:25Z",
+  "updated_at": "2026-12-24T21:08:42Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2459,7 +2459,12 @@
     "avious griffin": "2026-12-24T08:29:17Z",
     "azaad nasir": "2026-12-24T15:53:18Z",
     "benito mayorga": "2026-12-24T15:53:18Z",
-    "benz gabriel siro": "2026-12-24T15:53:18Z"
+    "benz gabriel siro": "2026-12-24T15:53:18Z",
+    "brandon adams": "2026-12-24T21:08:42Z",
+    "brittany dukes": "2026-12-24T21:08:42Z",
+    "brook sibrian": "2026-12-24T21:08:42Z",
+    "chantelle cameron": "2026-12-24T21:08:42Z",
+    "craig morgan": "2026-12-24T21:08:42Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2496,24 +2501,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 152,
+    "batch_number": 153,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 761,
+    "cumulative_attempted": 766,
     "cumulative_found": 145,
-    "cumulative_missing": 616,
+    "cumulative_missing": 621,
     "cumulative_rejected": 480,
-    "last_batch_at": "2026-12-24T15:53:18Z",
-    "last_successful_batch_at": "2026-12-24T15:53:18Z",
+    "last_batch_at": "2026-12-24T21:08:42Z",
+    "last_successful_batch_at": "2026-12-24T21:08:42Z",
     "last_rate_limited_at": "2026-12-24T15:53:18Z",
     "history": [
-      {
-        "batch": 123,
-        "at": "2026-12-17T23:48:43Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 124,
         "at": "2026-12-18T04:36:49Z",
@@ -2745,8 +2742,16 @@
         "found": 0,
         "missing": 4,
         "rate_limited": true
+      },
+      {
+        "batch": 153,
+        "at": "2026-12-24T21:08:42Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }
