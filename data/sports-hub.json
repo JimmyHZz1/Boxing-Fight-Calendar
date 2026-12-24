@@ -6369,79 +6369,59 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 5,
+    "attempted": 4,
     "found": 191,
     "missing": 349,
-    "rejected": 9,
+    "rejected": 0,
     "by_sport": {
-      "ufc": {
-        "attempted": 3,
-        "found": 0,
-        "missing": 3,
-        "rejected": 0
-      },
       "boxing fighters": {
-        "attempted": 2,
-        "found": 1,
-        "missing": 1,
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Alexander Volkov",
+        "name": "Arthur Biyarslanov",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Josh Hokit",
-        "queries": 4,
-        "candidate_files": 4,
-        "accepted": 0,
-        "rejections": {
-          "exact_name_pair_not_matched": 4
-        }
-      },
-      {
-        "name": "Johnny Walker",
+        "name": "Arvin Magramo",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Ahmad El Ahmad",
-        "queries": 2,
+        "name": "Avious Griffin",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Anthony Pettis",
-        "queries": 3,
-        "candidate_files": 6,
-        "accepted": 1,
-        "rejections": {
-          "exact_name_pair_not_matched": 5
-        }
+        "name": "Azaad Nasir",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
       }
     ],
-    "rejection_reasons": {
-      "exact_name_pair_not_matched": 9
-    },
-    "checked_at": "2026-12-24T01:43:47Z",
+    "checked_at": "2026-12-24T08:29:17Z",
     "library_entries": 145,
-    "newly_found": 1,
-    "cumulative_attempted": 753,
+    "newly_found": 0,
+    "cumulative_attempted": 757,
     "cumulative_found": 145,
-    "cumulative_missing": 608,
+    "cumulative_missing": 612,
     "cumulative_rejected": 480,
-    "batch_number": 150,
-    "last_batch_at": "2026-12-24T01:43:47Z",
-    "last_successful_batch_at": "2026-12-24T01:43:47Z",
-    "last_rate_limited_at": "2026-12-23T21:13:55Z",
+    "batch_number": 151,
+    "last_batch_at": "2026-12-24T08:29:17Z",
+    "last_successful_batch_at": "2026-12-24T08:29:17Z",
+    "last_rate_limited_at": "2026-12-24T08:29:17Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 146,
@@ -6479,7 +6459,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-24T00:23:51Z"
 }

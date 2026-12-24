@@ -2083,7 +2083,7 @@
       "image_local_path": "assets/images/boxing-fighters/anthony-pettis.jpg"
     }
   },
-  "updated_at": "2026-12-24T01:43:47Z",
+  "updated_at": "2026-12-24T08:29:17Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2453,7 +2453,10 @@
     "anahit aroyan": "2026-12-23T21:13:55Z",
     "antonio vargas": "2026-12-23T21:13:55Z",
     "ahmad el ahmad": "2026-12-24T01:43:47Z",
-    "anthony pettis": "2026-12-24T01:43:47Z"
+    "anthony pettis": "2026-12-24T01:43:47Z",
+    "arthur biyarslanov": "2026-12-24T08:29:17Z",
+    "arvin magramo": "2026-12-24T08:29:17Z",
+    "avious griffin": "2026-12-24T08:29:17Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2490,24 +2493,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 150,
+    "batch_number": 151,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 753,
+    "cumulative_attempted": 757,
     "cumulative_found": 145,
-    "cumulative_missing": 608,
+    "cumulative_missing": 612,
     "cumulative_rejected": 480,
-    "last_batch_at": "2026-12-24T01:43:47Z",
-    "last_successful_batch_at": "2026-12-24T01:43:47Z",
-    "last_rate_limited_at": "2026-12-23T21:13:55Z",
+    "last_batch_at": "2026-12-24T08:29:17Z",
+    "last_successful_batch_at": "2026-12-24T08:29:17Z",
+    "last_rate_limited_at": "2026-12-24T08:29:17Z",
     "history": [
-      {
-        "batch": 121,
-        "at": "2026-12-17T15:58:28Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 122,
         "at": "2026-12-17T20:28:36Z",
@@ -2739,8 +2734,16 @@
         "found": 1,
         "missing": 4,
         "rate_limited": false
+      },
+      {
+        "batch": 151,
+        "at": "2026-12-24T08:29:17Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
       }
     ],
-    "last_batch_rate_limited": false
+    "last_batch_rate_limited": true
   }
 }
