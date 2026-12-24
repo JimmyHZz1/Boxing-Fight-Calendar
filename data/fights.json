@@ -1,12 +1,12 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-24T11:30:03Z",
-  "provider_as_of": "2026-12-24T11:30:02Z",
+  "last_updated": "2026-12-24T18:45:25Z",
+  "provider_as_of": "2026-12-24T18:45:25Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 15,
-  "count_bouts": 77,
-  "count_confirmed_events": 11,
-  "count_confirmed_bouts": 61,
+  "count_events": 14,
+  "count_bouts": 75,
+  "count_confirmed_events": 10,
+  "count_confirmed_bouts": 59,
   "count_additional_bouts": 16,
   "count_fighter_photos": 20,
   "events": [
@@ -78,7 +78,7 @@
       "city": "Dubai",
       "country": "AE",
       "country_code": null,
-      "start_time_utc": "2026-12-24T15:30Z",
+      "start_time_utc": "2026-12-24T15:10Z",
       "broadcasters": [
         {
           "name": "DAZN",
@@ -187,7 +187,7 @@
           "fighter1_nationality": "GB",
           "fighter2_nationality": "US",
           "record1": "23-1-0",
-          "record2": "23-3-0",
+          "record2": "22-3-0",
           "date": "2026-12-24",
           "start_time_utc": null,
           "start_datetime_utc": null,
@@ -1121,71 +1121,6 @@
       "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
     },
     {
-      "id": "boxerbook-11926",
-      "source_id": 11926,
-      "name": "Bournemouth boxing event",
-      "date": "2027-01-09T12:00:00Z",
-      "event_url": "https://boxerbook.com/events/11926/2027-01-09-bournemouth",
-      "promoter": null,
-      "location": null,
-      "city": "Bournemouth",
-      "country": "GB",
-      "country_code": null,
-      "start_time_utc": "2027-01-09T22:00Z",
-      "broadcasters": [
-        {
-          "name": "DAZN",
-          "region": "US",
-          "url": "https://boxerbook.com/go/dazn?s=ai"
-        }
-      ],
-      "bouts": [
-        {
-          "id": 193233,
-          "fighter1": "Ryan Garner",
-          "fighter2": "James Dickens",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": "GB",
-          "fighter2_nationality": "GB",
-          "record1": "20-0-0",
-          "record2": "37-6-0",
-          "date": "2027-01-09",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": "sfea",
-          "rounds": 12,
-          "title_text": "WBC interim junior lightweight title",
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/193233/ryan-garner-vs-james-dickens",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        },
-        {
-          "id": 210175,
-          "fighter1": "James Dicken",
-          "fighter2": "Ryan Garner",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": null,
-          "fighter2_nationality": "GB",
-          "record1": null,
-          "record2": "20-0-0",
-          "date": "2027-01-09",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": "sfea",
-          "rounds": null,
-          "title_text": null,
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/210175/james-dicken-vs-ryan-garner",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        }
-      ],
-      "data_source": "Boxerbook"
-    },
-    {
       "id": "boxerbook-11954",
       "source_id": 11954,
       "name": "Most Valuable Promotions (MVP) event",
@@ -1198,6 +1133,11 @@
       "country_code": null,
       "start_time_utc": "2027-01-10T03:00Z",
       "broadcasters": [
+        {
+          "name": "DAZN",
+          "region": "worldwide",
+          "url": "https://boxerbook.com/go/dazn?s=ai"
+        },
         {
           "name": "TNT Sports",
           "region": "US",
@@ -1617,6 +1557,11 @@
       "country_code": null,
       "start_time_utc": null,
       "broadcasters": [
+        {
+          "name": "Prime Video",
+          "region": "JP",
+          "url": null
+        },
         {
           "name": "DAZN",
           "region": "US",
