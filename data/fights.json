@@ -1,72 +1,15 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-24T18:45:25Z",
-  "provider_as_of": "2026-12-24T18:45:25Z",
+  "last_updated": "2026-12-25T00:16:27Z",
+  "provider_as_of": "2026-12-25T00:16:26Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 14,
-  "count_bouts": 75,
-  "count_confirmed_events": 10,
-  "count_confirmed_bouts": 59,
-  "count_additional_bouts": 16,
+  "count_events": 15,
+  "count_bouts": 72,
+  "count_confirmed_events": 12,
+  "count_confirmed_bouts": 62,
+  "count_additional_bouts": 10,
   "count_fighter_photos": 20,
   "events": [
-    {
-      "id": "boxingdata-2026-12-24",
-      "name": "Additional scheduled bouts — Thu 24 Dec",
-      "date": "2026-12-24T12:00:00Z",
-      "bouts": [
-        {
-          "id": "fx_pq9ybjhf",
-          "fighter1": "Noah Villaverde",
-          "fighter2": "Pedro da Silva Conceicao",
-          "date": "2026-12-24",
-          "start_time_utc": "15:00",
-          "start_datetime_utc": "2026-12-24T15:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_5x7pac08",
-          "fighter1": "Albina Moldazhanova",
-          "fighter2": "Helene Connart",
-          "date": "2026-12-24",
-          "start_time_utc": "15:00",
-          "start_datetime_utc": "2026-12-24T15:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_53f6kg2w",
-          "fighter1": "Nelvie Tiafack",
-          "fighter2": "Sergio Sarabia",
-          "date": "2026-12-24",
-          "start_time_utc": "15:40",
-          "start_datetime_utc": "2026-12-24T15:40:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_0engwkw4",
-          "fighter1": "Melinda Watpool",
-          "fighter2": "Tamm Thibeault",
-          "date": "2026-12-24",
-          "start_time_utc": "20:00",
-          "start_datetime_utc": "2026-12-24T20:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        }
-      ],
-      "data_source": "Boxing Data API",
-      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
-    },
     {
       "id": "boxerbook-12895",
       "source_id": 12895,
@@ -78,7 +21,7 @@
       "city": "Dubai",
       "country": "AE",
       "country_code": null,
-      "start_time_utc": "2026-12-24T15:10Z",
+      "start_time_utc": "2026-12-24T19:00Z",
       "broadcasters": [
         {
           "name": "DAZN",
@@ -1512,39 +1455,6 @@
       "data_source": "Boxerbook"
     },
     {
-      "id": "boxingdata-2027-01-11",
-      "name": "Additional scheduled bouts — Mon 11 Jan",
-      "date": "2027-01-11T12:00:00Z",
-      "bouts": [
-        {
-          "id": "fx_kabyvehd",
-          "fighter1": "Yuma Kojo",
-          "fighter2": "Benz Gabriel Siro",
-          "date": "2027-01-11",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_5ah738vf",
-          "fighter1": "Sota Nakayama",
-          "fighter2": "Mark Anthony Brias",
-          "date": "2027-01-11",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        }
-      ],
-      "data_source": "Boxing Data API",
-      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
-    },
-    {
       "id": "boxerbook-21253",
       "source_id": 21253,
       "name": "Tokyo boxing event",
@@ -1728,18 +1638,6 @@
           "data_source": "Boxing Data API"
         },
         {
-          "id": "fx_vj4drnsf",
-          "fighter1": "Brandon Adams",
-          "fighter2": "Ermal Hadribeaj",
-          "date": "2027-01-23",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
           "id": "fx_ntdvdsfz",
           "fighter1": "Thorbjorn Boudigaard",
           "fighter2": "Jordan Thompson",
@@ -1758,6 +1656,130 @@
           "date": "2027-01-23",
           "start_time_utc": null,
           "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
+    },
+    {
+      "id": "boxerbook-21121",
+      "source_id": 21121,
+      "name": "Anaheim boxing event",
+      "date": "2027-01-23T12:00:00Z",
+      "event_url": "https://boxerbook.com/events/21121/2027-01-23-anaheim",
+      "promoter": null,
+      "location": null,
+      "city": "Anaheim",
+      "country": "US",
+      "country_code": null,
+      "start_time_utc": null,
+      "broadcasters": [
+        {
+          "name": "DAZN",
+          "region": "US",
+          "url": "https://boxerbook.com/go/dazn?s=ai"
+        }
+      ],
+      "bouts": [
+        {
+          "id": 204425,
+          "fighter1": "Arnold Barboza Jr.",
+          "fighter2": "Oscar Duarte",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": "US",
+          "fighter2_nationality": "MX",
+          "record1": "33-1-0",
+          "record2": "36-2-1",
+          "date": "2027-01-23",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "wel",
+          "rounds": 12,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/204425/arnold-barboza-jr-vs-oscar-duarte",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        },
+        {
+          "id": 210176,
+          "fighter1": "Ermal Hadribeaj",
+          "fighter2": "Brandon Adams",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": "US",
+          "record1": "6-1-0",
+          "record2": "30-8-0",
+          "date": "2027-01-23",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "swel",
+          "rounds": null,
+          "title_text": null,
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/210176/ermal-hadribeaj-vs-brandon-adams",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        }
+      ],
+      "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxerbook-11886",
+      "source_id": 11886,
+      "name": "Horsens boxing event",
+      "date": "2027-01-23T12:00:00Z",
+      "event_url": "https://boxerbook.com/events/11886/2027-01-23-horsens",
+      "promoter": null,
+      "location": null,
+      "city": "Horsens",
+      "country": "DK",
+      "country_code": null,
+      "start_time_utc": "2027-01-23T21:00Z",
+      "broadcasters": [],
+      "bouts": [
+        {
+          "id": 192297,
+          "fighter1": "Jacob Bank",
+          "fighter2": "Zhanibek Alimkhanuly",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": "DK",
+          "fighter2_nationality": "KZ",
+          "record1": "20-0-0",
+          "record2": "17-0-0",
+          "date": "2027-01-23",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "smid",
+          "rounds": 12,
+          "title_text": "Vacant WBO super middleweight title",
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/192297/jacob-bank-vs-zhanibek-alimkhanuly",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        }
+      ],
+      "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxingdata-2027-01-24",
+      "name": "Additional scheduled bouts — Sun 24 Jan",
+      "date": "2027-01-24T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_2y81ax7s",
+          "fighter1": "Arnold Barboza Jr",
+          "fighter2": "Oscar Duarte",
+          "date": "2027-01-24",
+          "start_time_utc": "04:00",
+          "start_datetime_utc": "2027-01-24T04:00:00Z",
           "weight_class": null,
           "rounds": null,
           "status": "scheduled",
