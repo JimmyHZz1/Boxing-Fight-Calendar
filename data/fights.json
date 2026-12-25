@@ -1,12 +1,12 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-25T06:25:21Z",
-  "provider_as_of": "2026-12-25T06:25:20Z",
+  "last_updated": "2026-12-25T15:44:48Z",
+  "provider_as_of": "2026-12-25T15:44:48Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 14,
-  "count_bouts": 58,
+  "count_bouts": 57,
   "count_confirmed_events": 11,
-  "count_confirmed_bouts": 48,
+  "count_confirmed_bouts": 47,
   "count_additional_bouts": 10,
   "count_fighter_photos": 20,
   "events": [
@@ -233,27 +233,6 @@
           "data_source": "Boxerbook"
         },
         {
-          "id": 210196,
-          "fighter1": "Yoshito Miura",
-          "fighter2": "Tatsuya Matsumoto",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": null,
-          "fighter2_nationality": null,
-          "record1": null,
-          "record2": null,
-          "date": "2026-12-29",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": 6,
-          "title_text": null,
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/210196/yoshito-miura-vs-tatsuya-matsumoto",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        },
-        {
           "id": 210197,
           "fighter1": "Tanaka Azuma",
           "fighter2": "Taiga Hayashi",
@@ -301,16 +280,22 @@
     {
       "id": "boxerbook-23571",
       "source_id": 23571,
-      "name": "Tokyo boxing event",
+      "name": "志成プロモーション event",
       "date": "2026-12-31T12:00:00Z",
       "event_url": "https://boxerbook.com/events/23571/2026-12-31-tokyo",
-      "promoter": null,
-      "location": null,
+      "promoter": "志成プロモーション",
+      "location": "Ota Ward General Gymnasium",
       "city": "Tokyo",
       "country": "JP",
       "country_code": null,
       "start_time_utc": null,
-      "broadcasters": [],
+      "broadcasters": [
+        {
+          "name": "U-NEXT",
+          "region": "JP",
+          "url": null
+        }
+      ],
       "bouts": [
         {
           "id": 209672,
@@ -367,9 +352,9 @@
           "date": "2026-12-31",
           "start_time_utc": null,
           "start_datetime_utc": null,
-          "weight_class": "lfly",
+          "weight_class": "fly",
           "rounds": 12,
-          "title_text": null,
+          "title_text": "Vacant WBA flyweight title",
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/210039/jean-carlos-vargas-vs-daiya-kira",
           "broadcaster": null,
@@ -698,11 +683,6 @@
           "name": "TNT Sports",
           "region": "US",
           "url": null
-        },
-        {
-          "name": "DAZN",
-          "region": "US",
-          "url": "https://boxerbook.com/go/dazn?s=ai"
         },
         {
           "name": "truTV",
