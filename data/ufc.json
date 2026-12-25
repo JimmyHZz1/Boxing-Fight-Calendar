@@ -1156,14 +1156,6 @@
           "scheduled_rounds": 5,
           "status": "announced",
           "fighter_a": {
-            "id": 78,
-            "slug": "gabriel-bonfim",
-            "name": "Gabriel Bonfim",
-            "nickname": "Marretinha",
-            "nationality": "Brazil",
-            "country_code": "BR"
-          },
-          "fighter_b": {
             "id": 7,
             "slug": "sean-brady",
             "name": "Sean Brady",
@@ -1171,11 +1163,19 @@
             "nationality": "United States",
             "country_code": "US"
           },
+          "fighter_b": {
+            "id": 78,
+            "slug": "gabriel-bonfim",
+            "name": "Gabriel Bonfim",
+            "nickname": "Marretinha",
+            "nationality": "Brazil",
+            "country_code": "BR"
+          },
           "result": null,
           "referee": null,
           "bonus": null,
-          "fighter2_image": "./assets/images/ufc/sean-brady.jpg",
-          "fighter2_image_credit": "Wikimedia Commons · Irish Jesuits · CC BY 2.0"
+          "fighter1_image": "./assets/images/ufc/sean-brady.jpg",
+          "fighter1_image_credit": "Wikimedia Commons · Irish Jesuits · CC BY 2.0"
         },
         {
           "id": 94215,
@@ -1662,5 +1662,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-25T00:16:27Z"
+  "last_updated": "2026-12-25T06:25:21Z"
 }
