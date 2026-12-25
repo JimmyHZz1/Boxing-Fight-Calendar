@@ -2083,7 +2083,7 @@
       "image_local_path": "assets/images/boxing-fighters/anthony-pettis.jpg"
     }
   },
-  "updated_at": "2026-12-25T15:44:48Z",
+  "updated_at": "2026-12-25T16:21:22Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2465,7 +2465,10 @@
     "brook sibrian": "2026-12-24T21:08:42Z",
     "chantelle cameron": "2026-12-24T21:08:42Z",
     "craig morgan": "2026-12-24T21:08:42Z",
-    "arnold barboza jr": "2026-12-25T08:44:31Z"
+    "arnold barboza jr": "2026-12-25T08:44:31Z",
+    "cristobal lorente": "2026-12-25T16:21:22Z",
+    "daigo higa": "2026-12-25T16:21:22Z",
+    "daine smikle": "2026-12-25T16:21:22Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2502,24 +2505,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 155,
+    "batch_number": 156,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 775,
+    "cumulative_attempted": 779,
     "cumulative_found": 145,
-    "cumulative_missing": 630,
+    "cumulative_missing": 634,
     "cumulative_rejected": 483,
-    "last_batch_at": "2026-12-25T08:44:31Z",
-    "last_successful_batch_at": "2026-12-25T08:44:31Z",
-    "last_rate_limited_at": "2026-12-25T08:44:31Z",
+    "last_batch_at": "2026-12-25T16:21:22Z",
+    "last_successful_batch_at": "2026-12-25T16:21:22Z",
+    "last_rate_limited_at": "2026-12-25T16:21:22Z",
     "history": [
-      {
-        "batch": 126,
-        "at": "2026-12-18T16:43:01Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": true
-      },
       {
         "batch": 127,
         "at": "2026-12-18T20:58:38Z",
@@ -2747,6 +2742,14 @@
       {
         "batch": 155,
         "at": "2026-12-25T08:44:31Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 156,
+        "at": "2026-12-25T16:21:22Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,
