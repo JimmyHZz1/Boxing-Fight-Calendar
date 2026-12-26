@@ -6369,71 +6369,64 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 5,
-    "found": 189,
-    "missing": 326,
+    "attempted": 4,
+    "found": 190,
+    "missing": 325,
     "rejected": 0,
     "by_sport": {
       "boxing fighters": {
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Chloe Watson",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Colm Murphy",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Floyd Mayweather",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Francis Hogan",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Hasim Rahman",
-        "queries": 0,
+        "queries": 3,
+        "candidate_files": 3,
+        "accepted": 3,
+        "rejections": {}
+      },
+      {
+        "name": "Hassan Tiamiyu",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Henry Mason",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Hidehiro Nakajima",
+        "queries": 1,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-26T15:07:54Z",
-    "library_entries": 145,
-    "newly_found": 0,
-    "cumulative_attempted": 796,
-    "cumulative_found": 145,
-    "cumulative_missing": 651,
+    "checked_at": "2026-12-26T19:36:03Z",
+    "library_entries": 146,
+    "newly_found": 1,
+    "cumulative_attempted": 800,
+    "cumulative_found": 146,
+    "cumulative_missing": 654,
     "cumulative_rejected": 483,
-    "batch_number": 160,
-    "last_batch_at": "2026-12-26T15:07:54Z",
-    "last_successful_batch_at": "2026-12-26T15:07:54Z",
-    "last_rate_limited_at": "2026-12-26T15:07:54Z",
+    "batch_number": 161,
+    "last_batch_at": "2026-12-26T19:36:03Z",
+    "last_successful_batch_at": "2026-12-26T19:36:03Z",
+    "last_rate_limited_at": "2026-12-26T19:36:03Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 121,
-        "with_image": 2,
-        "missing": 119
+        "with_image": 3,
+        "missing": 118
       },
       "f1 drivers": {
         "total": 25,

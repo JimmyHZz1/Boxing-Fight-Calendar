@@ -2081,9 +2081,24 @@
       "image_match_method": "category:Category:Anthony Pettis",
       "image_verified_at": "2026-12-24T01:43:47Z",
       "image_local_path": "assets/images/boxing-fighters/anthony-pettis.jpg"
+    },
+    "hasim rahman": {
+      "name": "Hasim Rahman",
+      "sport": "boxing fighters",
+      "image_url": "./assets/images/boxing-fighters/hasim-rahman.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hasim_Rahman_2008.jpg",
+      "image_credit": "Wikimedia Commons · Christian Sahm · CC BY 2.0",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Hasim Rahman",
+      "image_verified_at": "2026-12-26T19:36:03Z",
+      "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
     }
   },
-  "updated_at": "2026-12-26T15:07:54Z",
+  "updated_at": "2026-12-26T19:36:03Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2479,7 +2494,10 @@
     "chloe watson": "2026-12-26T15:07:54Z",
     "colm murphy": "2026-12-26T15:07:54Z",
     "floyd mayweather": "2026-12-26T15:07:54Z",
-    "francis hogan": "2026-12-26T15:07:54Z"
+    "francis hogan": "2026-12-26T15:07:54Z",
+    "hasim rahman": "2026-12-26T19:36:03Z",
+    "hassan tiamiyu": "2026-12-26T19:36:03Z",
+    "henry mason": "2026-12-26T19:36:03Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2516,24 +2534,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 160,
+    "batch_number": 161,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 796,
-    "cumulative_found": 145,
-    "cumulative_missing": 651,
+    "cumulative_attempted": 800,
+    "cumulative_found": 146,
+    "cumulative_missing": 654,
     "cumulative_rejected": 483,
-    "last_batch_at": "2026-12-26T15:07:54Z",
-    "last_successful_batch_at": "2026-12-26T15:07:54Z",
-    "last_rate_limited_at": "2026-12-26T15:07:54Z",
+    "last_batch_at": "2026-12-26T19:36:03Z",
+    "last_successful_batch_at": "2026-12-26T19:36:03Z",
+    "last_rate_limited_at": "2026-12-26T19:36:03Z",
     "history": [
-      {
-        "batch": 131,
-        "at": "2026-12-19T16:43:49Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 132,
         "at": "2026-12-19T20:06:31Z",
@@ -2764,6 +2774,14 @@
         "attempted": 5,
         "found": 0,
         "missing": 5,
+        "rate_limited": true
+      },
+      {
+        "batch": 161,
+        "at": "2026-12-26T19:36:03Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
         "rate_limited": true
       }
     ],

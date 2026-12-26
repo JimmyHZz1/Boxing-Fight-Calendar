@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T01:43:47Z",
+  "updated_at": "2026-12-26T19:36:03Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1531,6 +1531,17 @@
       "creator": "Wikimedia Commons · Marianamizzle · CC BY-SA 3.0",
       "attribution": "Wikimedia Commons · Marianamizzle · CC BY-SA 3.0",
       "verified_at": "2026-12-24T01:43:47Z",
+      "sport": "boxing fighters"
+    },
+    "hasim rahman": {
+      "name": "Hasim Rahman",
+      "path": "assets/images/boxing-fighters/hasim-rahman.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hasim_Rahman_2008.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "creator": "Wikimedia Commons · Christian Sahm · CC BY 2.0",
+      "attribution": "Wikimedia Commons · Christian Sahm · CC BY 2.0",
+      "verified_at": "2026-12-26T19:36:03Z",
       "sport": "boxing fighters"
     }
   },
