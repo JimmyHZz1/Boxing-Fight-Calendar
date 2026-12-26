@@ -2098,7 +2098,7 @@
       "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
     }
   },
-  "updated_at": "2026-12-26T20:08:38Z",
+  "updated_at": "2026-12-26T23:27:53Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2497,7 +2497,11 @@
     "francis hogan": "2026-12-26T15:07:54Z",
     "hasim rahman": "2026-12-26T19:36:03Z",
     "hassan tiamiyu": "2026-12-26T19:36:03Z",
-    "henry mason": "2026-12-26T19:36:03Z"
+    "henry mason": "2026-12-26T19:36:03Z",
+    "hidehiro nakajima": "2026-12-26T23:27:53Z",
+    "hideyuki watanabe": "2026-12-26T23:27:53Z",
+    "ibraheem sulaimaan": "2026-12-26T23:27:53Z",
+    "ionut baluta": "2026-12-26T23:27:53Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2534,24 +2538,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 161,
+    "batch_number": 162,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 800,
+    "cumulative_attempted": 805,
     "cumulative_found": 146,
-    "cumulative_missing": 654,
+    "cumulative_missing": 659,
     "cumulative_rejected": 483,
-    "last_batch_at": "2026-12-26T19:36:03Z",
-    "last_successful_batch_at": "2026-12-26T19:36:03Z",
-    "last_rate_limited_at": "2026-12-26T19:36:03Z",
+    "last_batch_at": "2026-12-26T23:27:53Z",
+    "last_successful_batch_at": "2026-12-26T23:27:53Z",
+    "last_rate_limited_at": "2026-12-26T23:27:53Z",
     "history": [
-      {
-        "batch": 132,
-        "at": "2026-12-19T20:06:31Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 133,
         "at": "2026-12-19T23:19:37Z",
@@ -2782,6 +2778,14 @@
         "attempted": 4,
         "found": 1,
         "missing": 3,
+        "rate_limited": true
+      },
+      {
+        "batch": 162,
+        "at": "2026-12-26T23:27:53Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
         "rate_limited": true
       }
     ],
