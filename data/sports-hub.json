@@ -6374,30 +6374,29 @@
     "missing": 315,
     "rejected": 0,
     "by_sport": {
-      "boxing fighters": {
-        "attempted": 4,
+      "ufc": {
+        "attempted": 2,
         "found": 0,
-        "missing": 4,
+        "missing": 2,
+        "rejected": 0
+      },
+      "boxing fighters": {
+        "attempted": 2,
+        "found": 0,
+        "missing": 2,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Daiya Kira",
+        "name": "Carlos Ulberg",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Damon Reed",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "DeShon Webster",
+        "name": "Navajo Stirling",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
@@ -6405,23 +6404,30 @@
       },
       {
         "name": "Dimar Ortuz",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Elise Soto",
         "queries": 1,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-25T21:28:30Z",
+    "checked_at": "2026-12-26T01:36:31Z",
     "library_entries": 145,
     "newly_found": 0,
-    "cumulative_attempted": 783,
+    "cumulative_attempted": 787,
     "cumulative_found": 145,
-    "cumulative_missing": 638,
+    "cumulative_missing": 642,
     "cumulative_rejected": 483,
-    "batch_number": 157,
-    "last_batch_at": "2026-12-25T21:28:30Z",
-    "last_successful_batch_at": "2026-12-25T21:28:30Z",
-    "last_rate_limited_at": "2026-12-25T21:28:30Z",
+    "batch_number": 158,
+    "last_batch_at": "2026-12-26T01:36:31Z",
+    "last_successful_batch_at": "2026-12-26T01:36:31Z",
+    "last_rate_limited_at": "2026-12-26T01:36:31Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 110,

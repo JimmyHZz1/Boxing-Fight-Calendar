@@ -2083,7 +2083,7 @@
       "image_local_path": "assets/images/boxing-fighters/anthony-pettis.jpg"
     }
   },
-  "updated_at": "2026-12-25T21:28:30Z",
+  "updated_at": "2026-12-26T01:36:31Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2218,12 +2218,12 @@
     "tyrell fortune": "2026-12-25T08:44:31Z",
     "derrick lewis": "2026-12-12T11:44:50Z",
     "aleksandar rakic": "2026-11-10T13:10:28Z",
-    "carlos ulberg": "2026-12-12T11:44:50Z",
+    "carlos ulberg": "2026-12-26T01:36:31Z",
     "magomed ankalaev": "2026-11-27T18:50:04Z",
     "jiri prochazka": "2026-11-28T01:49:11Z",
     "alex pereira": "2026-11-28T01:49:11Z",
     "khalil rountree jr": "2026-11-28T09:57:03Z",
-    "navajo stirling": "2026-12-12T11:44:50Z",
+    "navajo stirling": "2026-12-26T01:36:31Z",
     "paulo costa": "2026-12-13T04:04:36Z",
     "dominick reyes": "2026-11-28T09:57:03Z",
     "bogdan guskov": "2026-12-13T04:04:36Z",
@@ -2471,7 +2471,8 @@
     "daine smikle": "2026-12-25T16:21:22Z",
     "daiya kira": "2026-12-25T21:28:30Z",
     "damon reed": "2026-12-25T21:28:30Z",
-    "deshon webster": "2026-12-25T21:28:30Z"
+    "deshon webster": "2026-12-25T21:28:30Z",
+    "dimar ortuz": "2026-12-26T01:36:31Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2508,24 +2509,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 157,
+    "batch_number": 158,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 783,
+    "cumulative_attempted": 787,
     "cumulative_found": 145,
-    "cumulative_missing": 638,
+    "cumulative_missing": 642,
     "cumulative_rejected": 483,
-    "last_batch_at": "2026-12-25T21:28:30Z",
-    "last_successful_batch_at": "2026-12-25T21:28:30Z",
-    "last_rate_limited_at": "2026-12-25T21:28:30Z",
+    "last_batch_at": "2026-12-26T01:36:31Z",
+    "last_successful_batch_at": "2026-12-26T01:36:31Z",
+    "last_rate_limited_at": "2026-12-26T01:36:31Z",
     "history": [
-      {
-        "batch": 128,
-        "at": "2026-12-19T00:18:48Z",
-        "attempted": 5,
-        "found": 1,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 129,
         "at": "2026-12-19T05:37:36Z",
@@ -2753,6 +2746,14 @@
       {
         "batch": 157,
         "at": "2026-12-25T21:28:30Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 158,
+        "at": "2026-12-26T01:36:31Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,
