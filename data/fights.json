@@ -1,14 +1,14 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-26T14:55:31Z",
-  "provider_as_of": "2026-12-26T14:55:30Z",
+  "last_updated": "2026-12-26T20:08:38Z",
+  "provider_as_of": "2026-12-26T20:08:38Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 16,
-  "count_bouts": 63,
+  "count_events": 15,
+  "count_bouts": 62,
   "count_confirmed_events": 12,
   "count_confirmed_bouts": 51,
-  "count_additional_bouts": 12,
-  "count_fighter_photos": 20,
+  "count_additional_bouts": 11,
+  "count_fighter_photos": 21,
   "events": [
     {
       "id": "boxerbook-23879",
@@ -1500,27 +1500,6 @@
         }
       ],
       "data_source": "Boxerbook"
-    },
-    {
-      "id": "boxingdata-2027-01-24",
-      "name": "Additional scheduled bouts — Sun 24 Jan",
-      "date": "2027-01-24T12:00:00Z",
-      "bouts": [
-        {
-          "id": "fx_2y81ax7s",
-          "fighter1": "Arnold Barboza Jr",
-          "fighter2": "Oscar Duarte",
-          "date": "2027-01-24",
-          "start_time_utc": "04:00",
-          "start_datetime_utc": "2027-01-24T04:00:00Z",
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        }
-      ],
-      "data_source": "Boxing Data API",
-      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
     }
   ],
   "notice": "Boxerbook supplies confirmed event cards. Additional scheduled bouts from Boxing Data are shown separately by date and are not confirmed promoter cards. Missing times and broadcasters are not guessed."
