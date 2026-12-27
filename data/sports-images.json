@@ -2098,7 +2098,7 @@
       "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
     }
   },
-  "updated_at": "2026-12-27T20:41:21Z",
+  "updated_at": "2026-12-27T21:17:40Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2502,7 +2502,12 @@
     "hideyuki watanabe": "2026-12-26T23:27:53Z",
     "ibraheem sulaimaan": "2026-12-26T23:27:53Z",
     "ionut baluta": "2026-12-26T23:27:53Z",
-    "jacob bank": "2026-12-27T16:52:10Z"
+    "jacob bank": "2026-12-27T16:52:10Z",
+    "jacques tshikubu muvuud": "2026-12-27T21:17:40Z",
+    "jalyn anthony": "2026-12-27T21:17:40Z",
+    "james dicken": "2026-12-27T21:17:40Z",
+    "janibek alimkhanuly": "2026-12-27T21:17:40Z",
+    "jean carlos vargas": "2026-12-27T21:17:40Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2539,24 +2544,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 165,
+    "batch_number": 166,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 818,
+    "cumulative_attempted": 823,
     "cumulative_found": 146,
-    "cumulative_missing": 672,
+    "cumulative_missing": 677,
     "cumulative_rejected": 485,
-    "last_batch_at": "2026-12-27T16:52:10Z",
-    "last_successful_batch_at": "2026-12-27T16:52:10Z",
+    "last_batch_at": "2026-12-27T21:17:40Z",
+    "last_successful_batch_at": "2026-12-27T21:17:40Z",
     "last_rate_limited_at": "2026-12-27T16:52:10Z",
     "history": [
-      {
-        "batch": 136,
-        "at": "2026-12-20T15:07:53Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 137,
         "at": "2026-12-20T19:29:00Z",
@@ -2788,8 +2785,16 @@
         "found": 0,
         "missing": 4,
         "rate_limited": true
+      },
+      {
+        "batch": 166,
+        "at": "2026-12-27T21:17:40Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }
