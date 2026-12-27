@@ -2098,7 +2098,7 @@
       "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
     }
   },
-  "updated_at": "2026-12-27T15:22:08Z",
+  "updated_at": "2026-12-27T16:52:10Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2311,11 +2311,11 @@
     "nora cornolle": "2026-12-20T08:38:19Z",
     "alice pereira": "2026-12-20T08:38:19Z",
     "natalia silva": "2026-12-22T15:39:21Z",
-    "valentina shevchenko": "2026-12-13T19:24:34Z",
+    "valentina shevchenko": "2026-12-27T16:52:10Z",
     "alexa grasso": "2026-11-13T21:55:12Z",
     "manon fiorot": "2026-11-13T21:55:12Z",
     "jasmine jasudavicius": "2026-11-14T02:03:57Z",
-    "erin blanchfield": "2026-12-13T19:24:34Z",
+    "erin blanchfield": "2026-12-27T16:52:10Z",
     "rose namajunas": "2026-11-14T02:03:57Z",
     "maycee barber": "2026-11-14T02:03:57Z",
     "wang cong": "2026-12-15T06:19:43Z",
@@ -2501,7 +2501,8 @@
     "hidehiro nakajima": "2026-12-26T23:27:53Z",
     "hideyuki watanabe": "2026-12-26T23:27:53Z",
     "ibraheem sulaimaan": "2026-12-26T23:27:53Z",
-    "ionut baluta": "2026-12-26T23:27:53Z"
+    "ionut baluta": "2026-12-26T23:27:53Z",
+    "jacob bank": "2026-12-27T16:52:10Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2538,24 +2539,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 164,
+    "batch_number": 165,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 814,
+    "cumulative_attempted": 818,
     "cumulative_found": 146,
-    "cumulative_missing": 668,
+    "cumulative_missing": 672,
     "cumulative_rejected": 485,
-    "last_batch_at": "2026-12-27T09:56:19Z",
-    "last_successful_batch_at": "2026-12-27T09:56:19Z",
-    "last_rate_limited_at": "2026-12-27T09:56:19Z",
+    "last_batch_at": "2026-12-27T16:52:10Z",
+    "last_successful_batch_at": "2026-12-27T16:52:10Z",
+    "last_rate_limited_at": "2026-12-27T16:52:10Z",
     "history": [
-      {
-        "batch": 135,
-        "at": "2026-12-20T08:38:19Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 136,
         "at": "2026-12-20T15:07:53Z",
@@ -2783,6 +2776,14 @@
       {
         "batch": 164,
         "at": "2026-12-27T09:56:19Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 165,
+        "at": "2026-12-27T16:52:10Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,
