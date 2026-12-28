@@ -180,3 +180,27 @@ body.swgoh-mode .app-shell{width:100%;max-width:1680px;margin:0 auto;padding-lef
 .swgoh-roadmap-page .swgoh-todo-content{padding:8px 0 4px}
 .swgoh-roadmap-page .data-health-footer{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:18px 0 30px;padding-top:16px;border-top:1px solid var(--swgoh-line);color:var(--swgoh-muted);font-size:10px}
 @media(max-width:560px){.swgoh-version-history-panel,.swgoh-roadmap-todo{padding:15px}.swgoh-roadmap-page .data-health-footer{align-items:flex-start;flex-direction:column}}
+
+/* Conquest Assistant */
+.conquest-assistant{border-color:rgba(176,139,224,.48);background:linear-gradient(145deg,rgba(43,31,61,.96),rgba(19,18,34,.98))}
+.conquest-assistant-heading{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:16px}
+.conquest-assistant-heading h3{font-size:20px;margin:5px 0;color:#f5edff}
+.conquest-assistant-heading p{margin:0;color:#b9accd;font-size:13px;line-height:1.5}
+.conquest-assistant-kicker{font-size:10px;letter-spacing:1.2px;color:#c5a6f0;font-weight:800}
+.conquest-assistant-mark{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:13px;background:rgba(178,136,235,.16);border:1px solid rgba(194,158,239,.38);color:#e5ceff;font-size:22px}
+.conquest-assistant-prompts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.conquest-assistant-prompts button{border:1px solid #59466f;background:#261d35;color:#e5d7f5;border-radius:999px;padding:8px 11px;font-size:11px;cursor:pointer}
+.conquest-assistant-transcript{display:flex;flex-direction:column;gap:10px;max-height:360px;overflow:auto;padding:12px;border:1px solid rgba(180,151,216,.2);border-radius:12px;background:rgba(7,9,18,.42)}
+.conquest-assistant-message{max-width:92%;padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.conquest-assistant-message b{display:block;font-size:10px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:4px;color:#c8b0e8}
+.conquest-assistant-message p{margin:0}
+.conquest-assistant-message.assistant{align-self:flex-start;background:#211a2d;border:1px solid #49365f;color:#f0eafa}
+.conquest-assistant-message.user{align-self:flex-end;background:#35264a;border:1px solid #76569a;color:#fff}
+.conquest-assistant-message.user b{color:#dfc7ff}
+.conquest-assistant-compose{display:flex;gap:9px;align-items:stretch;margin-top:12px}
+.conquest-assistant-compose textarea{flex:1;min-width:0;resize:vertical;min-height:48px;max-height:140px;border:1px solid #59466f;border-radius:10px;padding:11px;background:#0e1020;color:#fff;font:inherit;font-size:13px}
+.conquest-assistant-compose button{align-self:stretch;white-space:nowrap}
+.conquest-assistant-compose button:disabled{opacity:.6;cursor:wait}
+.conquest-assistant-footnote{font-size:10px;color:#a99bb9;margin-top:9px;line-height:1.45}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:560px){.conquest-assistant-compose{flex-direction:column}.conquest-assistant-compose button{min-height:42px}.conquest-assistant-transcript{max-height:300px}}
