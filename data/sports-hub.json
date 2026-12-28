@@ -6369,66 +6369,70 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 5,
+    "attempted": 4,
     "found": 190,
     "missing": 324,
-    "rejected": 0,
+    "rejected": 1,
     "by_sport": {
-      "boxing fighters": {
-        "attempted": 5,
+      "ufc": {
+        "attempted": 2,
         "found": 0,
-        "missing": 5,
+        "missing": 2,
+        "rejected": 0
+      },
+      "boxing fighters": {
+        "attempted": 2,
+        "found": 0,
+        "missing": 2,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Jacques Tshikubu Muvuud",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Jalyn Anthony",
+        "name": "Tom Nolan",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "James Dicken",
+        "name": "Rafael Fiziev",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Jeremie Parks",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Janibek Alimkhanuly",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Jean Carlos Vargas",
-        "queries": 2,
+        "name": "Jerryanis Morales",
+        "queries": 0,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-27T21:17:40Z",
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-28T01:30:21Z",
     "library_entries": 146,
     "newly_found": 0,
-    "cumulative_attempted": 823,
+    "cumulative_attempted": 827,
     "cumulative_found": 146,
-    "cumulative_missing": 677,
-    "cumulative_rejected": 485,
-    "batch_number": 166,
-    "last_batch_at": "2026-12-27T21:17:40Z",
-    "last_successful_batch_at": "2026-12-27T21:17:40Z",
-    "last_rate_limited_at": "2026-12-27T16:52:10Z",
+    "cumulative_missing": 681,
+    "cumulative_rejected": 486,
+    "batch_number": 167,
+    "last_batch_at": "2026-12-28T01:30:21Z",
+    "last_successful_batch_at": "2026-12-28T01:30:21Z",
+    "last_rate_limited_at": "2026-12-28T01:30:21Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 120,
@@ -6466,7 +6470,7 @@
         "missing": 81
       }
     },
-    "rate_limited": false
+    "rate_limited": true
   },
   "last_updated": "2026-12-27T20:41:21Z"
 }
