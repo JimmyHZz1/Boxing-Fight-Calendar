@@ -13,7 +13,7 @@ const section=document.createElement('section');section.className='conquest-assi
 <div class="conquest-assistant-transcript" id="conquest-assistant-transcript" aria-live="polite"><div class="conquest-assistant-message assistant"><b>Conquest Assistant</b><p>Tell me which feat or battle you're working on. I'll use your synced roster where available. If your roster hasn't been synced, I can still help from the details you provide.</p></div></div>
 <form class="conquest-assistant-compose" id="conquest-assistant-form"><label class="sr-only" for="conquest-assistant-input">Ask a Conquest question</label><textarea id="conquest-assistant-input" rows="2" maxlength="1200" placeholder="e.g. What's my best team for 350 Heal Over Time applications?"></textarea><button class="btn" id="conquest-assistant-send" type="submit">Ask →</button></form>
 <div class="conquest-assistant-footnote" id="conquest-assistant-status">Your Ally Code is never sent. Roster details are used only when you ask a question.</div>`;
-app.appendChild(section);
+app.appendChild(section);if(messages.length)draw();
 }
 function draw(){
 const el=document.getElementById('conquest-assistant-transcript');if(!el)return;
