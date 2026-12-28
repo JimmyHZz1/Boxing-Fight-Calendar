@@ -1528,6 +1528,40 @@
           "result": null,
           "referee": null,
           "bonus": null
+        },
+        {
+          "id": 95792,
+          "ordering": 13,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 579,
+            "slug": "curtis-blaydes",
+            "name": "Curtis Blaydes",
+            "nickname": "Razor",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 516,
+            "slug": "tyrell-fortune",
+            "name": "Tyrell Fortune",
+            "nickname": null,
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null,
+          "fighter1_image": "./assets/images/ufc/curtis-blaydes.png",
+          "fighter1_image_credit": "Wikimedia Commons · MMA Zone · CC BY 3.0"
         }
       ],
       "source": "UFCalendar"
@@ -1662,5 +1696,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-27T20:41:21Z"
+  "last_updated": "2026-12-28T06:39:38Z"
 }
