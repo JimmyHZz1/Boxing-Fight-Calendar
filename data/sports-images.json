@@ -2098,7 +2098,7 @@
       "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
     }
   },
-  "updated_at": "2026-12-28T19:02:55Z",
+  "updated_at": "2026-12-28T20:40:05Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2512,7 +2512,10 @@
     "jerryanis morales": "2026-12-28T09:30:22Z",
     "jerryanis morales perez": "2026-12-28T09:30:22Z",
     "jesus alejandro ramos": "2026-12-28T09:30:22Z",
-    "jesus alejandro ramos jr": "2026-12-28T09:30:22Z"
+    "jesus alejandro ramos jr": "2026-12-28T09:30:22Z",
+    "joe mcgrail": "2026-12-28T20:40:05Z",
+    "joey canoy": "2026-12-28T20:40:05Z",
+    "john cantrell": "2026-12-28T20:40:05Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2549,24 +2552,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 168,
+    "batch_number": 169,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 832,
+    "cumulative_attempted": 836,
     "cumulative_found": 146,
-    "cumulative_missing": 686,
+    "cumulative_missing": 690,
     "cumulative_rejected": 486,
-    "last_batch_at": "2026-12-28T09:30:22Z",
-    "last_successful_batch_at": "2026-12-28T09:30:22Z",
-    "last_rate_limited_at": "2026-12-28T09:30:22Z",
+    "last_batch_at": "2026-12-28T20:40:05Z",
+    "last_successful_batch_at": "2026-12-28T20:40:05Z",
+    "last_rate_limited_at": "2026-12-28T20:40:05Z",
     "history": [
-      {
-        "batch": 139,
-        "at": "2026-12-21T01:55:02Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 140,
         "at": "2026-12-21T08:34:54Z",
@@ -2797,6 +2792,14 @@
         "attempted": 5,
         "found": 0,
         "missing": 5,
+        "rate_limited": true
+      },
+      {
+        "batch": 169,
+        "at": "2026-12-28T20:40:05Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
         "rate_limited": true
       }
     ],
