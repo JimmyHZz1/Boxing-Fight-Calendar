@@ -2098,7 +2098,7 @@
       "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
     }
   },
-  "updated_at": "2026-12-28T06:39:38Z",
+  "updated_at": "2026-12-28T09:30:22Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2508,7 +2508,11 @@
     "james dicken": "2026-12-27T21:17:40Z",
     "janibek alimkhanuly": "2026-12-27T21:17:40Z",
     "jean carlos vargas": "2026-12-27T21:17:40Z",
-    "jeremie parks": "2026-12-28T01:30:21Z"
+    "jeremie parks": "2026-12-28T01:30:21Z",
+    "jerryanis morales": "2026-12-28T09:30:22Z",
+    "jerryanis morales perez": "2026-12-28T09:30:22Z",
+    "jesus alejandro ramos": "2026-12-28T09:30:22Z",
+    "jesus alejandro ramos jr": "2026-12-28T09:30:22Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2545,24 +2549,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 167,
+    "batch_number": 168,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 827,
+    "cumulative_attempted": 832,
     "cumulative_found": 146,
-    "cumulative_missing": 681,
+    "cumulative_missing": 686,
     "cumulative_rejected": 486,
-    "last_batch_at": "2026-12-28T01:30:21Z",
-    "last_successful_batch_at": "2026-12-28T01:30:21Z",
-    "last_rate_limited_at": "2026-12-28T01:30:21Z",
+    "last_batch_at": "2026-12-28T09:30:22Z",
+    "last_successful_batch_at": "2026-12-28T09:30:22Z",
+    "last_rate_limited_at": "2026-12-28T09:30:22Z",
     "history": [
-      {
-        "batch": 138,
-        "at": "2026-12-20T22:44:22Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 139,
         "at": "2026-12-21T01:55:02Z",
@@ -2793,6 +2789,14 @@
         "attempted": 4,
         "found": 0,
         "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 168,
+        "at": "2026-12-28T09:30:22Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
         "rate_limited": true
       }
     ],
