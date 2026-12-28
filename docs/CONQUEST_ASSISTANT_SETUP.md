@@ -1,28 +1,23 @@
-# Conquest Assistant setup
+# Conquest Assistant
 
-The SWGOH Hub Conquest page includes a roster-aware Ask ChatGPT panel.
+The SWGOH Hub Conquest page includes an **Ask ChatGPT** panel that prepares a prompt using the player's saved tracker context and opens ChatGPT.
 
-## Required server secret
+## No API key required
 
-The Edge Function `supabase/functions/conquest-assistant/index.ts` calls OpenAI server-side. The OpenAI API key is never sent to the browser.
+This version uses a manual ChatGPT handoff. It does not call the OpenAI API, require an API key, deploy a Supabase Edge Function, or incur separate API usage charges. The player reviews the prepared prompt and presses Send in ChatGPT. Replies stay in ChatGPT and are not automatically synced back into the Hub.
 
-Before the assistant can answer, configure the Supabase Edge Function secret:
+## Context included
 
-```sh
-supabase secrets set OPENAI_API_KEY=your_openai_api_key --project-ref dyulhgfpbnyotxjstwcq
-```
+- Saved Conquest sector and progress fields, when available.
+- Galactic Power, when available.
+- Up to 120 character names and gear/relic/level/star values from the saved roster.
+- The player's question.
 
-Do not put the OpenAI key in frontend code, GitHub Pages, or a committed file.
+The Ally Code is excluded. Roster context is embedded in the prompt URL sent to ChatGPT. Only include information you are comfortable sharing in that ChatGPT conversation.
 
-## Context sent with each question
+## Limitations
 
-- Saved Conquest sector and progress fields.
-- Galactic Power, if available.
-- Up to 120 character names and gear/relic/level/star values from the last roster sync.
-- The user's question.
-
-The Ally Code is not sent. Conversation history is not persisted. The frontend sends roster context only when the user submits a question.
-
-## Deployment
-
-Deploy the Edge Function after setting the secret, then publish this branch. The function allows the GitHub Pages origin and localhost development origins listed in its source.
+- The prompt is prefilled, not automatically submitted.
+- ChatGPT must be available and the user must be signed in as required by their account.
+- If the browser blocks the new tab, the panel provides a direct link.
+- Answers are not returned to the Hub panel automatically.
