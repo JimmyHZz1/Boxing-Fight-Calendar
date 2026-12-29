@@ -1,14 +1,14 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-29T12:35:34Z",
-  "provider_as_of": "2026-12-29T12:35:34Z",
+  "last_updated": "2026-12-29T22:14:25Z",
+  "provider_as_of": "2026-12-29T22:14:25Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 14,
-  "count_bouts": 53,
+  "count_events": 15,
+  "count_bouts": 54,
   "count_confirmed_events": 10,
   "count_confirmed_bouts": 42,
-  "count_additional_bouts": 11,
-  "count_fighter_photos": 21,
+  "count_additional_bouts": 12,
+  "count_fighter_photos": 22,
   "events": [
     {
       "id": "boxingdata-2026-12-29",
@@ -70,6 +70,27 @@
       "data_source": "Boxerbook"
     },
     {
+      "id": "boxingdata-2026-12-31",
+      "name": "Additional scheduled bouts — Thu 31 Dec",
+      "date": "2026-12-31T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_0pb5728t",
+          "fighter1": "Daija Kira",
+          "fighter2": "Jean Carlos Vargas",
+          "date": "2026-12-31",
+          "start_time_utc": "07:00",
+          "start_datetime_utc": "2026-12-31T07:00:00Z",
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
+    },
+    {
       "id": "boxerbook-23571",
       "source_id": 23571,
       "name": "志成プロモーション event",
@@ -95,7 +116,7 @@
           "fighter2": "Arvin Magramo",
           "fighter1_image": null,
           "fighter2_image": null,
-          "fighter1_nationality": null,
+          "fighter1_nationality": "JP",
           "fighter2_nationality": "PH",
           "record1": null,
           "record2": "3-1-0",

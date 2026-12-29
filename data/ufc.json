@@ -1210,8 +1210,42 @@
           "bonus": null
         },
         {
-          "id": 94216,
+          "id": 95792,
           "ordering": 3,
+          "card_section": "prelims",
+          "sport": "mma",
+          "weight_class": "Heavyweight",
+          "division_slug": "heavyweight",
+          "tournament": null,
+          "is_title": false,
+          "is_main": false,
+          "scheduled_rounds": 3,
+          "status": "announced",
+          "fighter_a": {
+            "id": 579,
+            "slug": "curtis-blaydes",
+            "name": "Curtis Blaydes",
+            "nickname": "Razor",
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "fighter_b": {
+            "id": 516,
+            "slug": "tyrell-fortune",
+            "name": "Tyrell Fortune",
+            "nickname": null,
+            "nationality": "United States",
+            "country_code": "US"
+          },
+          "result": null,
+          "referee": null,
+          "bonus": null,
+          "fighter1_image": "./assets/images/ufc/curtis-blaydes.png",
+          "fighter1_image_credit": "Wikimedia Commons · MMA Zone · CC BY 3.0"
+        },
+        {
+          "id": 94216,
+          "ordering": 4,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Welterweight",
@@ -1243,7 +1277,7 @@
         },
         {
           "id": 94217,
-          "ordering": 4,
+          "ordering": 5,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Middleweight",
@@ -1275,7 +1309,7 @@
         },
         {
           "id": 94218,
-          "ordering": 5,
+          "ordering": 6,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Featherweight",
@@ -1307,7 +1341,7 @@
         },
         {
           "id": 95691,
-          "ordering": 6,
+          "ordering": 7,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Light Heavyweight",
@@ -1339,7 +1373,7 @@
         },
         {
           "id": 94219,
-          "ordering": 7,
+          "ordering": 8,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Middleweight",
@@ -1371,7 +1405,7 @@
         },
         {
           "id": 94220,
-          "ordering": 8,
+          "ordering": 9,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Featherweight",
@@ -1403,7 +1437,7 @@
         },
         {
           "id": 94221,
-          "ordering": 9,
+          "ordering": 10,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Featherweight",
@@ -1435,7 +1469,7 @@
         },
         {
           "id": 94222,
-          "ordering": 10,
+          "ordering": 11,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Women's Strawweight",
@@ -1467,7 +1501,7 @@
         },
         {
           "id": 94223,
-          "ordering": 11,
+          "ordering": 12,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Welterweight",
@@ -1499,7 +1533,7 @@
         },
         {
           "id": 94224,
-          "ordering": 12,
+          "ordering": 13,
           "card_section": "main",
           "sport": "mma",
           "weight_class": "Women's Bantamweight",
@@ -1528,40 +1562,6 @@
           "result": null,
           "referee": null,
           "bonus": null
-        },
-        {
-          "id": 95792,
-          "ordering": 13,
-          "card_section": "prelims",
-          "sport": "mma",
-          "weight_class": "Heavyweight",
-          "division_slug": "heavyweight",
-          "tournament": null,
-          "is_title": false,
-          "is_main": false,
-          "scheduled_rounds": 3,
-          "status": "announced",
-          "fighter_a": {
-            "id": 579,
-            "slug": "curtis-blaydes",
-            "name": "Curtis Blaydes",
-            "nickname": "Razor",
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "fighter_b": {
-            "id": 516,
-            "slug": "tyrell-fortune",
-            "name": "Tyrell Fortune",
-            "nickname": null,
-            "nationality": "United States",
-            "country_code": "US"
-          },
-          "result": null,
-          "referee": null,
-          "bonus": null,
-          "fighter1_image": "./assets/images/ufc/curtis-blaydes.png",
-          "fighter1_image_credit": "Wikimedia Commons · MMA Zone · CC BY 3.0"
         }
       ],
       "source": "UFCalendar"
@@ -1633,7 +1633,7 @@
     {
       "id": 3812,
       "slug": "ufc-fight-night-2027-02-27",
-      "name": "UFC Fight Night",
+      "name": "UFC Fight Night: Fiziev vs Ribovics",
       "date": "2027-02-27",
       "start_at": "2027-02-27T22:00:00.000Z",
       "status": "announced",
@@ -1696,5 +1696,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2026-12-29T12:35:34Z"
+  "last_updated": "2026-12-29T22:14:25Z"
 }
