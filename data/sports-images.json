@@ -2096,9 +2096,24 @@
       "image_match_method": "category:Category:Hasim Rahman",
       "image_verified_at": "2026-12-26T19:36:03Z",
       "image_local_path": "assets/images/boxing-fighters/hasim-rahman.jpg"
+    },
+    "jordan thompson": {
+      "name": "Jordan Thompson",
+      "sport": "boxing fighters",
+      "image_url": "./assets/images/boxing-fighters/jordan-thompson.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:2017_Citi_Open_Tennis_Jordan_Thompson_(35947811600).jpg",
+      "image_credit": "Wikimedia Commons · Keith Allison from Hanover, MD, USA · CC BY-SA 2.0",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source": "Wikimedia Commons",
+      "image_source_class": "licensed-third-party",
+      "image_match_score": 1.0,
+      "image_match_method": "category:Category:Jordan Thompson",
+      "image_verified_at": "2026-12-29T20:18:27Z",
+      "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2026-12-29T12:35:34Z",
+  "updated_at": "2026-12-29T20:18:27Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2518,7 +2533,10 @@
     "john cantrell": "2026-12-28T20:40:05Z",
     "christopher guerrero": "2026-12-29T12:06:50Z",
     "ian green": "2026-12-29T12:06:50Z",
-    "imam khataev": "2026-12-29T12:06:50Z"
+    "imam khataev": "2026-12-29T12:06:50Z",
+    "jonathan munoz": "2026-12-29T20:18:27Z",
+    "jordan thompson": "2026-12-29T20:18:27Z",
+    "juanmita lopez": "2026-12-29T20:18:27Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2555,24 +2573,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 171,
+    "batch_number": 172,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 845,
-    "cumulative_found": 146,
-    "cumulative_missing": 699,
-    "cumulative_rejected": 487,
-    "last_batch_at": "2026-12-29T12:06:50Z",
-    "last_successful_batch_at": "2026-12-29T12:06:50Z",
-    "last_rate_limited_at": "2026-12-29T03:31:11Z",
+    "cumulative_attempted": 849,
+    "cumulative_found": 147,
+    "cumulative_missing": 702,
+    "cumulative_rejected": 507,
+    "last_batch_at": "2026-12-29T20:18:27Z",
+    "last_successful_batch_at": "2026-12-29T20:18:27Z",
+    "last_rate_limited_at": "2026-12-29T20:18:27Z",
     "history": [
-      {
-        "batch": 142,
-        "at": "2026-12-22T01:14:17Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 143,
         "at": "2026-12-22T07:50:24Z",
@@ -2804,8 +2814,16 @@
         "found": 0,
         "missing": 5,
         "rate_limited": false
+      },
+      {
+        "batch": 172,
+        "at": "2026-12-29T20:18:27Z",
+        "attempted": 4,
+        "found": 1,
+        "missing": 3,
+        "rate_limited": true
       }
     ],
-    "last_batch_rate_limited": false
+    "last_batch_rate_limited": true
   }
 }

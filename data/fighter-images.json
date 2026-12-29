@@ -178,6 +178,14 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "source": "Wikimedia Commons"
+    },
+    "jordan thompson": {
+      "url": "./assets/images/boxing-fighters/jordan-thompson.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2017_Citi_Open_Tennis_Jordan_Thompson_(35947811600).jpg",
+      "artist": "Wikimedia Commons · Keith Allison from Hanover, MD, USA · CC BY-SA 2.0",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "Wikimedia Commons"
     }
   },
   "attempted": {
@@ -392,5 +400,5 @@
     "yuberjen martinez": "2026-11-08",
     "yudai nakazato": "2026-11-08"
   },
-  "updated_at": "2026-12-29T12:35:34Z"
+  "updated_at": "2026-12-29T20:18:27Z"
 }

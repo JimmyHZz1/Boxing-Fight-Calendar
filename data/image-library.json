@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:36:03Z",
+  "updated_at": "2026-12-29T20:18:27Z",
   "storage": "repository",
   "policy": "Only use images with documented permission or a licence that allows redistribution. Each record must include source_url, licence, licence_url, creator, attribution and verified_at.",
   "images": {
@@ -1542,6 +1542,17 @@
       "creator": "Wikimedia Commons · Christian Sahm · CC BY 2.0",
       "attribution": "Wikimedia Commons · Christian Sahm · CC BY 2.0",
       "verified_at": "2026-12-26T19:36:03Z",
+      "sport": "boxing fighters"
+    },
+    "jordan thompson": {
+      "name": "Jordan Thompson",
+      "path": "assets/images/boxing-fighters/jordan-thompson.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Citi_Open_Tennis_Jordan_Thompson_(35947811600).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "creator": "Wikimedia Commons · Keith Allison from Hanover, MD, USA · CC BY-SA 2.0",
+      "attribution": "Wikimedia Commons · Keith Allison from Hanover, MD, USA · CC BY-SA 2.0",
+      "verified_at": "2026-12-29T20:18:27Z",
       "sport": "boxing fighters"
     }
   },
