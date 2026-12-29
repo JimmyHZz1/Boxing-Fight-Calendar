@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-28T19:02:55Z",
-  "provider_as_of": "2026-12-28T19:02:55Z",
+  "last_updated": "2026-12-29T02:58:32Z",
+  "provider_as_of": "2026-12-29T02:58:32Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
-  "count_events": 14,
-  "count_bouts": 58,
+  "count_events": 15,
+  "count_bouts": 61,
   "count_confirmed_events": 11,
   "count_confirmed_bouts": 50,
-  "count_additional_bouts": 8,
+  "count_additional_bouts": 11,
   "count_fighter_photos": 21,
   "events": [
     {
@@ -1426,6 +1426,51 @@
         }
       ],
       "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxingdata-2027-01-28",
+      "name": "Additional scheduled bouts — Thu 28 Jan",
+      "date": "2027-01-28T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_xj5jwcq9",
+          "fighter1": "Imam Khataev",
+          "fighter2": "Manuel Gallegos",
+          "date": "2027-01-28",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_ccsbebzq",
+          "fighter1": "Moreno Fendero",
+          "fighter2": "Ian Green",
+          "date": "2027-01-28",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_qjct2gxb",
+          "fighter1": "Christopher Guerrero",
+          "fighter2": "Steve Rolls",
+          "date": "2027-01-28",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
     }
   ],
   "notice": "Boxerbook supplies confirmed event cards. Additional scheduled bouts from Boxing Data are shown separately by date and are not confirmed promoter cards. Missing times and broadcasters are not guessed."
