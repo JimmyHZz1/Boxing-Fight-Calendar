@@ -6369,69 +6369,77 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 4,
-    "found": 189,
-    "missing": 326,
-    "rejected": 1,
+    "attempted": 5,
+    "found": 190,
+    "missing": 325,
+    "rejected": 0,
     "by_sport": {
       "ufc": {
-        "attempted": 4,
+        "attempted": 2,
         "found": 0,
-        "missing": 4,
+        "missing": 2,
+        "rejected": 0
+      },
+      "boxing fighters": {
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
         "rejected": 0
       }
     },
-    "rejection_reasons": {
-      "exact_name_pair_not_matched": 1
-    },
     "search_details": [
       {
-        "name": "Dan Hooker",
-        "queries": 4,
-        "candidate_files": 1,
-        "accepted": 0,
-        "rejections": {
-          "exact_name_pair_not_matched": 1
-        }
-      },
-      {
-        "name": "Wang Cong",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Miranda Maverick",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Karine Silva",
-        "queries": 0,
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Casey O'Neill",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Christopher Guerrero",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Ian Green",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Imam Khataev",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-29T03:31:11Z",
+    "checked_at": "2026-12-29T12:06:50Z",
     "library_entries": 146,
     "newly_found": 0,
-    "cumulative_attempted": 840,
+    "cumulative_attempted": 845,
     "cumulative_found": 146,
-    "cumulative_missing": 694,
+    "cumulative_missing": 699,
     "cumulative_rejected": 487,
-    "batch_number": 170,
-    "last_batch_at": "2026-12-29T03:31:11Z",
-    "last_successful_batch_at": "2026-12-29T03:31:11Z",
+    "batch_number": 171,
+    "last_batch_at": "2026-12-29T12:06:50Z",
+    "last_successful_batch_at": "2026-12-29T12:06:50Z",
     "last_rate_limited_at": "2026-12-29T03:31:11Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 121,
-        "with_image": 2,
-        "missing": 119
+        "with_image": 3,
+        "missing": 118
       },
       "f1 drivers": {
         "total": 25,
@@ -6464,7 +6472,7 @@
         "missing": 81
       }
     },
-    "rate_limited": true
+    "rate_limited": false
   },
   "last_updated": "2026-12-29T02:58:32Z"
 }
