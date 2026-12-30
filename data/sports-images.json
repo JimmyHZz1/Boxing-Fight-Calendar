@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2026-12-29T22:14:25Z",
+  "updated_at": "2026-12-30T01:28:10Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2283,7 +2283,7 @@
     "islam makhachev": "2026-12-01T06:42:28Z",
     "sean strickland": "2026-12-01T06:42:28Z",
     "khamzat chimaev": "2026-12-01T06:42:28Z",
-    "dricus du plessis": "2026-12-16T02:32:55Z",
+    "dricus du plessis": "2026-12-30T01:28:10Z",
     "nassourdine imavov": "2026-12-02T04:08:10Z",
     "brendan allen": "2026-12-17T02:41:36Z",
     "caio borralho": "2026-12-03T04:10:03Z",
@@ -2338,7 +2338,7 @@
     "miranda maverick": "2026-12-29T03:31:11Z",
     "karine silva": "2026-12-29T12:06:50Z",
     "casey o neill": "2026-12-29T12:06:50Z",
-    "eduarda moura": "2026-12-16T02:32:55Z",
+    "eduarda moura": "2026-12-30T01:28:10Z",
     "regina tarin": "2026-12-16T14:03:32Z",
     "zhang weili": "2026-12-16T14:03:32Z",
     "mackenzie dern": "2026-11-14T15:57:49Z",
@@ -2405,7 +2405,7 @@
     "golovkin": "2026-12-19T20:06:31Z",
     "lara": "2026-12-19T23:19:37Z",
     "alimkhanuly": "2026-12-19T23:19:37Z",
-    "david onama": "2026-12-16T02:32:55Z",
+    "david onama": "2026-12-30T01:28:10Z",
     "kevin holland": "2026-11-18T02:14:27Z",
     "amanda nunes": "2026-11-18T02:14:27Z",
     "cp freshmart": "2026-12-19T23:19:37Z",
@@ -2573,24 +2573,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 172,
+    "batch_number": 173,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 849,
+    "cumulative_attempted": 853,
     "cumulative_found": 147,
-    "cumulative_missing": 702,
-    "cumulative_rejected": 507,
-    "last_batch_at": "2026-12-29T20:18:27Z",
-    "last_successful_batch_at": "2026-12-29T20:18:27Z",
-    "last_rate_limited_at": "2026-12-29T20:18:27Z",
+    "cumulative_missing": 706,
+    "cumulative_rejected": 508,
+    "last_batch_at": "2026-12-30T01:28:10Z",
+    "last_successful_batch_at": "2026-12-30T01:28:10Z",
+    "last_rate_limited_at": "2026-12-30T01:28:10Z",
     "history": [
-      {
-        "batch": 143,
-        "at": "2026-12-22T07:50:24Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 144,
         "at": "2026-12-22T15:39:21Z",
@@ -2821,6 +2813,14 @@
         "attempted": 4,
         "found": 1,
         "missing": 3,
+        "rate_limited": true
+      },
+      {
+        "batch": 173,
+        "at": "2026-12-30T01:28:10Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
         "rate_limited": true
       }
     ],
