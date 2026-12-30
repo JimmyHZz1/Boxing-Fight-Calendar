@@ -1,13 +1,13 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-30T16:07:34Z",
-  "provider_as_of": "2026-12-30T16:07:33Z",
+  "last_updated": "2026-12-30T22:06:28Z",
+  "provider_as_of": "2026-12-30T22:06:27Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 18,
-  "count_bouts": 73,
+  "count_bouts": 74,
   "count_confirmed_events": 11,
   "count_confirmed_bouts": 53,
-  "count_additional_bouts": 20,
+  "count_additional_bouts": 21,
   "count_fighter_photos": 22,
   "events": [
     {
@@ -1433,6 +1433,75 @@
       "data_source": "Boxerbook"
     },
     {
+      "id": "boxingdata-2027-01-22",
+      "name": "Additional scheduled bouts — Fri 22 Jan",
+      "date": "2027-01-22T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_mgjm56jc",
+          "fighter1": "Kendrick Ball Jr.",
+          "fighter2": "Elvin Ayala",
+          "date": "2027-01-22",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_3edz1sva",
+          "fighter1": "Wilson Mascarenhas",
+          "fighter2": "Jaylen Green",
+          "date": "2027-01-22",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_th03cvb4",
+          "fighter1": "Josh Alvarado",
+          "fighter2": "Ian Arzu",
+          "date": "2027-01-22",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_zp0p0avw",
+          "fighter1": "Briallan Cervantes",
+          "fighter2": "Tyreek Muhammad",
+          "date": "2027-01-22",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_8xn3d2v2",
+          "fighter1": "Ashbel Aalbilly",
+          "fighter2": "Placido Hoff",
+          "date": "2027-01-22",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
+    },
+    {
       "id": "boxingdata-2027-01-23",
       "name": "Additional scheduled bouts — Sat 23 Jan",
       "date": "2027-01-23T12:00:00Z",
@@ -1602,63 +1671,6 @@
           "fighter1": "Moreno Fendero",
           "fighter2": "Ian Green",
           "date": "2027-01-28",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_qjct2gxb",
-          "fighter1": "Christopher Guerrero",
-          "fighter2": "Steve Rolls",
-          "date": "2027-01-28",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        }
-      ],
-      "data_source": "Boxing Data API",
-      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
-    },
-    {
-      "id": "boxingdata-2027-01-29",
-      "name": "Additional scheduled bouts — Fri 29 Jan",
-      "date": "2027-01-29T12:00:00Z",
-      "bouts": [
-        {
-          "id": "fx_g915fkpv",
-          "fighter1": "Edgar Berlanga",
-          "fighter2": "Connor Coyle",
-          "date": "2027-01-29",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_ehqd86cy",
-          "fighter1": "Andy Hiraoka",
-          "fighter2": "Ricardo Salas",
-          "date": "2027-01-29",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        },
-        {
-          "id": "fx_93kwd5g2",
-          "fighter1": "Cain Sandoval",
-          "fighter2": "Vlad Panin",
-          "date": "2027-01-29",
           "start_time_utc": null,
           "start_datetime_utc": null,
           "weight_class": null,
