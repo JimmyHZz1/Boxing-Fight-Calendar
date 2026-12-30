@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2026-12-30T22:06:28Z",
+  "updated_at": "2026-12-30T22:22:07Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2536,7 +2536,10 @@
     "imam khataev": "2026-12-29T12:06:50Z",
     "jonathan munoz": "2026-12-29T20:18:27Z",
     "jordan thompson": "2026-12-29T20:18:27Z",
-    "juanmita lopez": "2026-12-29T20:18:27Z"
+    "juanmita lopez": "2026-12-29T20:18:27Z",
+    "armando martinez": "2026-12-30T22:22:07Z",
+    "armando martinez rabi": "2026-12-30T22:22:07Z",
+    "armondo reeves": "2026-12-30T22:22:07Z"
   },
   "audit": {
     "last_reviewed_at": "2026-11-09T12:15:00Z",
@@ -2573,24 +2576,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 175,
+    "batch_number": 176,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 861,
+    "cumulative_attempted": 865,
     "cumulative_found": 147,
-    "cumulative_missing": 714,
-    "cumulative_rejected": 509,
-    "last_batch_at": "2026-12-30T16:27:23Z",
-    "last_successful_batch_at": "2026-12-30T16:27:23Z",
-    "last_rate_limited_at": "2026-12-30T16:27:23Z",
+    "cumulative_missing": 718,
+    "cumulative_rejected": 512,
+    "last_batch_at": "2026-12-30T22:22:07Z",
+    "last_successful_batch_at": "2026-12-30T22:22:07Z",
+    "last_rate_limited_at": "2026-12-30T22:22:07Z",
     "history": [
-      {
-        "batch": 146,
-        "at": "2026-12-23T01:36:43Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 147,
         "at": "2026-12-23T08:30:04Z",
@@ -2818,6 +2813,14 @@
       {
         "batch": 175,
         "at": "2026-12-30T16:27:23Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 176,
+        "at": "2026-12-30T22:22:07Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,
