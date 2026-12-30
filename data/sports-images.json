@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2026-12-30T16:07:34Z",
+  "updated_at": "2026-12-30T16:27:23Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2345,9 +2345,9 @@
     "tatiana suarez": "2026-11-14T15:57:49Z",
     "virna jandiroba": "2026-11-14T20:36:38Z",
     "denise gomes": "2026-12-30T08:28:57Z",
-    "gillian robertson": "2026-12-16T22:17:11Z",
-    "fatima kline": "2026-12-16T22:17:11Z",
-    "yan xiaonan": "2026-12-16T22:17:11Z",
+    "gillian robertson": "2026-12-30T16:27:23Z",
+    "fatima kline": "2026-12-30T16:27:23Z",
+    "yan xiaonan": "2026-12-30T16:27:23Z",
     "loopy godinez": "2026-12-17T02:41:36Z",
     "alexia thainara": "2026-12-17T02:41:36Z",
     "tabatha ricci": "2026-12-17T02:41:36Z",
@@ -2573,24 +2573,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 174,
+    "batch_number": 175,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 857,
+    "cumulative_attempted": 861,
     "cumulative_found": 147,
-    "cumulative_missing": 710,
+    "cumulative_missing": 714,
     "cumulative_rejected": 509,
-    "last_batch_at": "2026-12-30T08:28:57Z",
-    "last_successful_batch_at": "2026-12-30T08:28:57Z",
-    "last_rate_limited_at": "2026-12-30T08:28:57Z",
+    "last_batch_at": "2026-12-30T16:27:23Z",
+    "last_successful_batch_at": "2026-12-30T16:27:23Z",
+    "last_rate_limited_at": "2026-12-30T16:27:23Z",
     "history": [
-      {
-        "batch": 145,
-        "at": "2026-12-22T21:16:44Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 146,
         "at": "2026-12-23T01:36:43Z",
@@ -2818,6 +2810,14 @@
       {
         "batch": 174,
         "at": "2026-12-30T08:28:57Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 175,
+        "at": "2026-12-30T16:27:23Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,

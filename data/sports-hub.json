@@ -234,13 +234,33 @@
           "rank": 20,
           "name": "Yuki Tsunoda",
           "team": "RB F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/yuki-tsunoda.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_Macau_2019.jpg",
+          "image_credit": "Wikimedia Commons · Smith007 · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "category:Category:Yuki Tsunoda in 2019",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/yuki-tsunoda.jpg"
         },
         {
           "rank": 21,
           "name": "Ryo Hirakawa",
           "team": "Haas F1 Team",
-          "points": "1"
+          "points": "1",
+          "image_url": "./assets/images/f1-drivers/ryo-hirakawa.jpg",
+          "image_page_url": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg",
+          "image_credit": "Wikimedia Commons · Morio · CC BY-SA 4.0",
+          "image_license": "CC BY-SA 4.0",
+          "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "image_source": "Wikimedia Commons",
+          "image_match_score": 1,
+          "image_match_method": "search:Ryo Hirakawa",
+          "image_verified_at": "2026-11-08T13:28:36Z",
+          "image_local_path": "assets/images/f1-drivers/ryo-hirakawa.jpg"
         },
         {
           "rank": 22,
@@ -5633,7 +5653,17 @@
             {
               "rank": 11,
               "name": "Jéssica Andrade",
-              "image_url": null
+              "image_url": "./assets/images/ufc/jessica-andrade.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Jessica_Andrade_at_UFC_228.jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Jéssica Andrade",
+              "image_verified_at": "2026-11-14T20:52:50Z",
+              "image_local_path": "assets/images/ufc/jessica-andrade.jpg"
             },
             {
               "rank": 12,
@@ -5648,7 +5678,17 @@
             {
               "rank": 14,
               "name": "Angela Hill",
-              "image_url": null
+              "image_url": "./assets/images/ufc/angela-hill.png",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Angela_Hill_honored_by_New_Orleans_City_Council.png",
+              "image_credit": "Wikimedia Commons · Schwartzenberg · CC BY-SA 3.0",
+              "image_license": "CC BY-SA 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Angela Hill",
+              "image_verified_at": "2026-12-17T09:25:00Z",
+              "image_local_path": "assets/images/ufc/angela-hill.png"
             },
             {
               "rank": 15,
@@ -6329,32 +6369,95 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 857,
-    "found": 177,
-    "missing": 404,
-    "rejected": 509,
-    "by_sport": {},
+    "attempted": 4,
+    "found": 188,
+    "missing": 348,
+    "rejected": 0,
+    "by_sport": {
+      "ufc": {
+        "attempted": 3,
+        "found": 0,
+        "missing": 3,
+        "rejected": 0
+      },
+      "boxing fighters": {
+        "attempted": 1,
+        "found": 0,
+        "missing": 1,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Gillian Robertson",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Fatima Kline",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Yan Xiaonan",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Andy Hiraoka",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2026-12-30T16:27:23Z",
+    "library_entries": 147,
     "newly_found": 0,
+    "cumulative_attempted": 861,
+    "cumulative_found": 147,
+    "cumulative_missing": 714,
+    "cumulative_rejected": 509,
+    "batch_number": 175,
+    "last_batch_at": "2026-12-30T16:27:23Z",
+    "last_successful_batch_at": "2026-12-30T16:27:23Z",
+    "last_rate_limited_at": "2026-12-30T16:27:23Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 142,
+        "with_image": 2,
+        "missing": 140
+      },
       "f1 drivers": {
         "total": 25,
-        "with_image": 23,
-        "missing": 2
+        "with_image": 25,
+        "missing": 0
       },
       "f1 constructors": {
         "total": 11,
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 44,
+        "missing": 6
       },
       "ufc": {
         "total": 206,
-        "with_image": 93,
-        "missing": 113
+        "with_image": 95,
+        "missing": 111
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 11,
+        "missing": 10
       },
       "boxing": {
         "total": 81,
@@ -6362,16 +6465,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2026-12-30T16:07:34Z",
-    "library_entries": 147,
-    "cumulative_found": 147,
-    "cumulative_missing": 710,
-    "cumulative_rejected": 509,
-    "batch_number": 174,
-    "last_batch_at": "2026-12-30T08:28:57Z",
-    "last_successful_batch_at": "2026-12-30T08:28:57Z",
-    "last_rate_limited_at": "2026-12-30T08:28:57Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2026-12-30T16:07:34Z"
