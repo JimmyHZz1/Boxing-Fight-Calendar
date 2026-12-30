@@ -1,74 +1,15 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2026-12-29T22:14:25Z",
-  "provider_as_of": "2026-12-29T22:14:25Z",
+  "last_updated": "2026-12-30T06:32:34Z",
+  "provider_as_of": "2026-12-30T06:32:33Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 15,
-  "count_bouts": 54,
+  "count_bouts": 57,
   "count_confirmed_events": 10,
-  "count_confirmed_bouts": 42,
-  "count_additional_bouts": 12,
+  "count_confirmed_bouts": 43,
+  "count_additional_bouts": 14,
   "count_fighter_photos": 22,
   "events": [
-    {
-      "id": "boxingdata-2026-12-29",
-      "name": "Additional scheduled bouts — Tue 29 Dec",
-      "date": "2026-12-29T12:00:00Z",
-      "bouts": [
-        {
-          "id": "fx_k147fz1z",
-          "fighter1": "Jesus Alejandro Ramos Jr.",
-          "fighter2": "Francis Hogan",
-          "date": "2026-12-29",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": null,
-          "rounds": null,
-          "status": "scheduled",
-          "data_source": "Boxing Data API"
-        }
-      ],
-      "data_source": "Boxing Data API",
-      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
-    },
-    {
-      "id": "boxerbook-23902",
-      "source_id": 23902,
-      "name": "sAn Francisco boxing event",
-      "date": "2026-12-29T12:00:00Z",
-      "event_url": "https://boxerbook.com/events/23902/2026-12-29-san-francisco",
-      "promoter": null,
-      "location": null,
-      "city": "sAn Francisco",
-      "country": null,
-      "country_code": null,
-      "start_time_utc": null,
-      "broadcasters": [],
-      "bouts": [
-        {
-          "id": 210232,
-          "fighter1": "Jesus Alejandro Ramos",
-          "fighter2": "Francis Hogan",
-          "fighter1_image": null,
-          "fighter2_image": null,
-          "fighter1_nationality": "US",
-          "fighter2_nationality": "US",
-          "record1": "13-1-0",
-          "record2": "3-1-0",
-          "date": "2026-12-29",
-          "start_time_utc": null,
-          "start_datetime_utc": null,
-          "weight_class": "mid",
-          "rounds": null,
-          "title_text": null,
-          "status": "scheduled",
-          "url": "https://boxerbook.com/bouts/210232/jesus-alejandro-ramos-vs-francis-hogan",
-          "broadcaster": null,
-          "data_source": "Boxerbook"
-        }
-      ],
-      "data_source": "Boxerbook"
-    },
     {
       "id": "boxingdata-2026-12-31",
       "name": "Additional scheduled bouts — Thu 31 Dec",
@@ -399,6 +340,71 @@
           "title_text": null,
           "status": "scheduled",
           "url": "https://boxerbook.com/bouts/209851/michael-mcintosh-vs-kadhim-alkhazaali",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        }
+      ],
+      "data_source": "Boxerbook"
+    },
+    {
+      "id": "boxerbook-24508",
+      "source_id": 24508,
+      "name": "The Heavyweight Factory event",
+      "date": "2027-01-03T12:00:00Z",
+      "event_url": "https://boxerbook.com/events/24508/2027-01-03-hollywood",
+      "promoter": "The Heavyweight Factory",
+      "location": "Hard Rock Live",
+      "city": "Hollywood",
+      "country": "US",
+      "country_code": null,
+      "start_time_utc": "2027-01-03T21:00Z",
+      "broadcasters": [
+        {
+          "name": "CombatVision TV",
+          "region": "worldwide",
+          "url": null
+        }
+      ],
+      "bouts": [
+        {
+          "id": 211815,
+          "fighter1": "Eridson Garcia",
+          "fighter2": "Armando Martinez",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": "DO",
+          "fighter2_nationality": "CU",
+          "record1": "24-2-0",
+          "record2": "19-0-0",
+          "date": "2027-01-03",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "lig",
+          "rounds": 12,
+          "title_text": "WBA lightweight eliminator",
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/211815/eridson-garcia-vs-armando-martinez",
+          "broadcaster": null,
+          "data_source": "Boxerbook"
+        },
+        {
+          "id": 211816,
+          "fighter1": "Samuel Moses",
+          "fighter2": "Jahyden Franklin Britton",
+          "fighter1_image": null,
+          "fighter2_image": null,
+          "fighter1_nationality": null,
+          "fighter2_nationality": null,
+          "record1": "10-1-0",
+          "record2": "11-0-0",
+          "date": "2027-01-03",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": "smid",
+          "rounds": 10,
+          "title_text": "WBA-NABA super middleweight title",
+          "status": "scheduled",
+          "url": "https://boxerbook.com/bouts/211816/samuel-moses-vs-jahyden-franklin-britton",
           "broadcaster": null,
           "data_source": "Boxerbook"
         }
@@ -1291,6 +1297,51 @@
           "fighter1": "Christopher Guerrero",
           "fighter2": "Steve Rolls",
           "date": "2027-01-28",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        }
+      ],
+      "data_source": "Boxing Data API",
+      "source_note": "Additional scheduled bouts — card not confirmed. These individual matchups are listed by Boxing Data and have not been assigned to a confirmed promoter event."
+    },
+    {
+      "id": "boxingdata-2027-01-29",
+      "name": "Additional scheduled bouts — Fri 29 Jan",
+      "date": "2027-01-29T12:00:00Z",
+      "bouts": [
+        {
+          "id": "fx_g915fkpv",
+          "fighter1": "Edgar Berlanga",
+          "fighter2": "Connor Coyle",
+          "date": "2027-01-29",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_ehqd86cy",
+          "fighter1": "Andy Hiraoka",
+          "fighter2": "Ricardo Salas",
+          "date": "2027-01-29",
+          "start_time_utc": null,
+          "start_datetime_utc": null,
+          "weight_class": null,
+          "rounds": null,
+          "status": "scheduled",
+          "data_source": "Boxing Data API"
+        },
+        {
+          "id": "fx_93kwd5g2",
+          "fighter1": "Cain Sandoval",
+          "fighter2": "Vlad Panin",
+          "date": "2027-01-29",
           "start_time_utc": null,
           "start_datetime_utc": null,
           "weight_class": null,
