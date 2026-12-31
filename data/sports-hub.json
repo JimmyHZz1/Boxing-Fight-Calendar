@@ -6369,63 +6369,70 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 4,
-    "found": 188,
-    "missing": 350,
-    "rejected": 3,
+    "attempted": 5,
+    "found": 177,
+    "missing": 361,
+    "rejected": 1,
     "by_sport": {
-      "boxing fighters": {
-        "attempted": 4,
+      "ufc": {
+        "attempted": 5,
         "found": 0,
-        "missing": 4,
+        "missing": 5,
         "rejected": 0
       }
     },
-    "rejection_reasons": {
-      "exact_name_pair_not_matched": 3
-    },
     "search_details": [
       {
-        "name": "Armando Martinez",
-        "queries": 4,
-        "candidate_files": 3,
-        "accepted": 0,
-        "rejections": {
-          "exact_name_pair_not_matched": 3
-        }
-      },
-      {
-        "name": "Armando Martínez Rabí",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Armondo Reeves",
+        "name": "Tagir Ulanbekov",
         "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       },
       {
-        "name": "Ashbel Aalbilly",
-        "queries": 1,
+        "name": "Brendan Allen",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Loopy Godinez",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Alexia Thainara",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Tabatha Ricci",
+        "queries": 3,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-30T22:22:07Z",
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "checked_at": "2026-12-31T02:56:37Z",
     "library_entries": 147,
     "newly_found": 0,
-    "cumulative_attempted": 865,
+    "cumulative_attempted": 870,
     "cumulative_found": 147,
-    "cumulative_missing": 718,
-    "cumulative_rejected": 512,
-    "batch_number": 176,
-    "last_batch_at": "2026-12-30T22:22:07Z",
-    "last_successful_batch_at": "2026-12-30T22:22:07Z",
+    "cumulative_missing": 723,
+    "cumulative_rejected": 513,
+    "batch_number": 177,
+    "last_batch_at": "2026-12-31T02:56:37Z",
+    "last_successful_batch_at": "2026-12-31T02:56:37Z",
     "last_rate_limited_at": "2026-12-30T22:22:07Z",
     "coverage": {
       "boxing fight card fighters": {
@@ -6455,8 +6462,8 @@
       },
       "speedway GP riders": {
         "total": 21,
-        "with_image": 11,
-        "missing": 10
+        "with_image": 0,
+        "missing": 21
       },
       "boxing": {
         "total": 81,
@@ -6464,7 +6471,7 @@
         "missing": 81
       }
     },
-    "rate_limited": true
+    "rate_limited": false
   },
   "last_updated": "2026-12-30T22:06:28Z"
 }

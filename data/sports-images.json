@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2026-12-30T22:22:07Z",
+  "updated_at": "2026-12-31T02:56:37Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2232,7 +2232,7 @@
     "tim elliott": "2026-12-23T01:36:43Z",
     "steve erceg": "2026-12-23T01:36:43Z",
     "sumudaerji": "2026-12-23T08:30:04Z",
-    "tagir ulanbekov": "2026-12-17T23:48:43Z",
+    "tagir ulanbekov": "2026-12-31T02:56:37Z",
     "ciryl gane": "2026-11-25T23:14:05Z",
     "tom aspinall": "2026-12-23T08:30:04Z",
     "alexander volkov": "2026-12-24T01:43:47Z",
@@ -2285,7 +2285,7 @@
     "khamzat chimaev": "2026-12-01T06:42:28Z",
     "dricus du plessis": "2026-12-30T01:28:10Z",
     "nassourdine imavov": "2026-12-02T04:08:10Z",
-    "brendan allen": "2026-12-17T02:41:36Z",
+    "brendan allen": "2026-12-31T02:56:37Z",
     "caio borralho": "2026-12-03T04:10:03Z",
     "joe pyfer": "2026-12-18T04:36:49Z",
     "gregory rodrigues": "2026-12-18T04:36:49Z",
@@ -2348,9 +2348,9 @@
     "gillian robertson": "2026-12-30T16:27:23Z",
     "fatima kline": "2026-12-30T16:27:23Z",
     "yan xiaonan": "2026-12-30T16:27:23Z",
-    "loopy godinez": "2026-12-17T02:41:36Z",
-    "alexia thainara": "2026-12-17T02:41:36Z",
-    "tabatha ricci": "2026-12-17T02:41:36Z",
+    "loopy godinez": "2026-12-31T02:56:37Z",
+    "alexia thainara": "2026-12-31T02:56:37Z",
+    "tabatha ricci": "2026-12-31T02:56:37Z",
     "amanda lemos": "2026-12-17T02:41:36Z",
     "jessica andrade": "2026-11-14T20:52:50Z",
     "amanda ribas": "2026-12-17T09:25:00Z",
@@ -2576,24 +2576,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 176,
+    "batch_number": 177,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 865,
+    "cumulative_attempted": 870,
     "cumulative_found": 147,
-    "cumulative_missing": 718,
-    "cumulative_rejected": 512,
-    "last_batch_at": "2026-12-30T22:22:07Z",
-    "last_successful_batch_at": "2026-12-30T22:22:07Z",
+    "cumulative_missing": 723,
+    "cumulative_rejected": 513,
+    "last_batch_at": "2026-12-31T02:56:37Z",
+    "last_successful_batch_at": "2026-12-31T02:56:37Z",
     "last_rate_limited_at": "2026-12-30T22:22:07Z",
     "history": [
-      {
-        "batch": 147,
-        "at": "2026-12-23T08:30:04Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 148,
         "at": "2026-12-23T15:58:15Z",
@@ -2825,8 +2817,16 @@
         "found": 0,
         "missing": 4,
         "rate_limited": true
+      },
+      {
+        "batch": 177,
+        "at": "2026-12-31T02:56:37Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
+        "rate_limited": false
       }
     ],
-    "last_batch_rate_limited": true
+    "last_batch_rate_limited": false
   }
 }
