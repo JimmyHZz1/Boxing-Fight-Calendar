@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2026-12-31T18:04:27Z",
+  "updated_at": "2026-12-31T23:50:04Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2364,12 +2364,12 @@
     "max fricke": "2026-12-31T18:04:27Z",
     "kacper woryna": "2026-12-31T18:04:27Z",
     "andzejs lebedevs": "2026-12-31T18:04:27Z",
-    "jack holder": "2026-12-17T20:28:36Z",
+    "jack holder": "2026-12-31T23:50:04Z",
     "fredrik lindgren": "2026-11-15T15:28:41Z",
-    "dan bewley": "2026-12-17T20:28:36Z",
+    "dan bewley": "2026-12-31T23:50:04Z",
     "maciej janowski": "2026-11-15T15:28:41Z",
     "kim nilsson": "2026-11-15T16:10:46Z",
-    "rohan tungate": "2026-12-17T20:28:36Z",
+    "rohan tungate": "2026-12-31T23:50:04Z",
     "jason doyle": "2026-11-15T16:10:46Z",
     "anders thomsen": "2026-11-15T16:10:46Z",
     "jan kvech": "2026-12-17T23:48:43Z",
@@ -2576,24 +2576,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 179,
+    "batch_number": 180,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 879,
+    "cumulative_attempted": 883,
     "cumulative_found": 147,
-    "cumulative_missing": 732,
+    "cumulative_missing": 736,
     "cumulative_rejected": 517,
-    "last_batch_at": "2026-12-31T18:04:27Z",
-    "last_successful_batch_at": "2026-12-31T18:04:27Z",
-    "last_rate_limited_at": "2026-12-31T18:04:27Z",
+    "last_batch_at": "2026-12-31T23:50:04Z",
+    "last_successful_batch_at": "2026-12-31T23:50:04Z",
+    "last_rate_limited_at": "2026-12-31T23:50:04Z",
     "history": [
-      {
-        "batch": 150,
-        "at": "2026-12-24T01:43:47Z",
-        "attempted": 5,
-        "found": 1,
-        "missing": 4,
-        "rate_limited": false
-      },
       {
         "batch": 151,
         "at": "2026-12-24T08:29:17Z",
@@ -2821,6 +2813,14 @@
       {
         "batch": 179,
         "at": "2026-12-31T18:04:27Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 180,
+        "at": "2026-12-31T23:50:04Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,

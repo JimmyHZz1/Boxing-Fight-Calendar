@@ -6370,8 +6370,8 @@
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
     "attempted": 4,
-    "found": 181,
-    "missing": 361,
+    "found": 186,
+    "missing": 356,
     "rejected": 0,
     "by_sport": {
       "speedway": {
@@ -6383,45 +6383,45 @@
     },
     "search_details": [
       {
-        "name": "Max Fricke",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Kacper Woryna",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Andzejs Lebedevs",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Jack Holder",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Dan Bewley",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Rohan Tungate",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Jan Kvech",
         "queries": 1,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2026-12-31T18:04:27Z",
+    "checked_at": "2026-12-31T23:50:04Z",
     "library_entries": 147,
     "newly_found": 0,
-    "cumulative_attempted": 879,
+    "cumulative_attempted": 883,
     "cumulative_found": 147,
-    "cumulative_missing": 732,
+    "cumulative_missing": 736,
     "cumulative_rejected": 517,
-    "batch_number": 179,
-    "last_batch_at": "2026-12-31T18:04:27Z",
-    "last_successful_batch_at": "2026-12-31T18:04:27Z",
-    "last_rate_limited_at": "2026-12-31T18:04:27Z",
+    "batch_number": 180,
+    "last_batch_at": "2026-12-31T23:50:04Z",
+    "last_successful_batch_at": "2026-12-31T23:50:04Z",
+    "last_rate_limited_at": "2026-12-31T23:50:04Z",
     "coverage": {
       "boxing fight card fighters": {
         "total": 148,
@@ -6450,8 +6450,8 @@
       },
       "speedway GP riders": {
         "total": 21,
-        "with_image": 5,
-        "missing": 16
+        "with_image": 10,
+        "missing": 11
       },
       "boxing": {
         "total": 81,
