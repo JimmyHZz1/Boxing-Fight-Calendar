@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2027-01-01T12:51:03Z",
+  "updated_at": "2027-01-01T14:46:17Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2292,14 +2292,14 @@
     "anthony hernandez": "2026-12-04T05:28:56Z",
     "israel adesanya": "2026-11-11T17:57:00Z",
     "christian leroy duncan": "2027-01-01T05:56:01Z",
-    "abus magomedov": "2026-12-18T04:36:49Z",
+    "abus magomedov": "2027-01-01T14:46:17Z",
     "jared cannonier": "2026-11-11T17:57:00Z",
     "ikram aliskerov": "2026-11-11T18:26:27Z",
     "bo nickal": "2026-11-11T18:26:27Z",
-    "ian machado garry": "2026-12-18T04:36:49Z",
+    "ian machado garry": "2027-01-01T14:46:17Z",
     "carlos prates": "2026-11-11T22:24:19Z",
-    "michael morales": "2026-12-18T10:59:17Z",
-    "jack della maddalena": "2026-12-18T10:59:17Z",
+    "michael morales": "2027-01-01T14:46:17Z",
+    "jack della maddalena": "2027-01-01T14:46:17Z",
     "gabriel bonfim": "2026-12-18T10:59:17Z",
     "sean brady": "2026-11-12T03:12:25Z",
     "belal muhammad": "2026-11-12T03:12:25Z",
@@ -2576,24 +2576,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 181,
+    "batch_number": 182,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 887,
+    "cumulative_attempted": 892,
     "cumulative_found": 147,
-    "cumulative_missing": 740,
+    "cumulative_missing": 745,
     "cumulative_rejected": 518,
-    "last_batch_at": "2027-01-01T05:56:01Z",
-    "last_successful_batch_at": "2027-01-01T05:56:01Z",
-    "last_rate_limited_at": "2027-01-01T05:56:01Z",
+    "last_batch_at": "2027-01-01T14:46:17Z",
+    "last_successful_batch_at": "2027-01-01T14:46:17Z",
+    "last_rate_limited_at": "2027-01-01T14:46:17Z",
     "history": [
-      {
-        "batch": 152,
-        "at": "2026-12-24T15:53:18Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 153,
         "at": "2026-12-24T21:08:42Z",
@@ -2824,6 +2816,14 @@
         "attempted": 4,
         "found": 0,
         "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 182,
+        "at": "2027-01-01T14:46:17Z",
+        "attempted": 5,
+        "found": 0,
+        "missing": 5,
         "rate_limited": true
       }
     ],
