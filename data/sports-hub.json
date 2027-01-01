@@ -6371,64 +6371,76 @@
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
     "attempted": 5,
-    "found": 184,
-    "missing": 356,
+    "found": 186,
+    "missing": 354,
     "rejected": 0,
     "by_sport": {
       "ufc": {
-        "attempted": 5,
+        "attempted": 1,
         "found": 0,
-        "missing": 5,
+        "missing": 1,
+        "rejected": 0
+      },
+      "speedway": {
+        "attempted": 2,
+        "found": 0,
+        "missing": 2,
+        "rejected": 0
+      },
+      "boxing": {
+        "attempted": 2,
+        "found": 0,
+        "missing": 2,
         "rejected": 0
       }
     },
     "search_details": [
       {
-        "name": "Abus Magomedov",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Ian Machado Garry",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Michael Morales",
-        "queries": 3,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
-        "name": "Jack Della Maddalena",
-        "queries": 2,
-        "candidate_files": 0,
-        "accepted": 0,
-        "rejections": {}
-      },
-      {
         "name": "Gabriel Bonfim",
-        "queries": 0,
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Jan Kvech",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Nazar Parnitskyi",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Inoue",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Moloney",
+        "queries": 2,
         "candidate_files": 0,
         "accepted": 0,
         "rejections": {}
       }
     ],
-    "checked_at": "2027-01-01T14:46:17Z",
+    "checked_at": "2027-01-01T21:37:44Z",
     "library_entries": 147,
     "newly_found": 0,
-    "cumulative_attempted": 892,
+    "cumulative_attempted": 897,
     "cumulative_found": 147,
-    "cumulative_missing": 745,
+    "cumulative_missing": 750,
     "cumulative_rejected": 518,
-    "batch_number": 182,
-    "last_batch_at": "2027-01-01T14:46:17Z",
-    "last_successful_batch_at": "2027-01-01T14:46:17Z",
+    "batch_number": 183,
+    "last_batch_at": "2027-01-01T21:37:44Z",
+    "last_successful_batch_at": "2027-01-01T21:37:44Z",
     "last_rate_limited_at": "2027-01-01T14:46:17Z",
     "coverage": {
       "boxing fight card fighters": {
@@ -6458,8 +6470,8 @@
       },
       "speedway GP riders": {
         "total": 21,
-        "with_image": 9,
-        "missing": 12
+        "with_image": 11,
+        "missing": 10
       },
       "boxing": {
         "total": 81,
@@ -6467,7 +6479,7 @@
         "missing": 81
       }
     },
-    "rate_limited": true
+    "rate_limited": false
   },
   "last_updated": "2027-01-01T12:51:03Z"
 }
