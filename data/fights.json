@@ -1,7 +1,7 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2027-01-01T12:51:03Z",
-  "provider_as_of": "2027-01-01T12:51:03Z",
+  "last_updated": "2027-01-01T22:16:12Z",
+  "provider_as_of": "2027-01-01T22:16:11Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 21,
   "count_bouts": 75,

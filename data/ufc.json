@@ -1619,14 +1619,14 @@
       "slug": "ufc-337-2027-02-20",
       "name": "UFC 337: Strickland vs Imavov 2",
       "date": "2027-02-20",
-      "start_at": "2027-02-20T23:00:00.000Z",
+      "start_at": "2027-02-20T21:00:00.000Z",
       "status": "announced",
       "number": null,
       "is_ppv": true,
       "is_title_card": true,
       "main_card_at": "2027-02-21T01:00:00.000Z",
       "prelims_at": "2027-02-20T23:00:00.000Z",
-      "early_prelims_at": null,
+      "early_prelims_at": "2027-02-20T21:00:00.000Z",
       "fights": [],
       "source": "UFCalendar"
     },
@@ -1696,5 +1696,5 @@
     }
   ],
   "notice": "All upcoming UFC events returned by UFCalendar, with detailed fight cards for the next two events and the latest completed card. Free API allowance: 1,000 requests per month.",
-  "last_updated": "2027-01-01T12:51:03Z"
+  "last_updated": "2027-01-01T22:16:12Z"
 }
