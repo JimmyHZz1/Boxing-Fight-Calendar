@@ -6290,13 +6290,70 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 883,
-    "found": 173,
-    "missing": 408,
-    "rejected": 517,
-    "by_sport": {},
+    "attempted": 4,
+    "found": 176,
+    "missing": 359,
+    "rejected": 1,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rejected": 0
+      }
+    },
+    "rejection_reasons": {
+      "exact_name_pair_not_matched": 1
+    },
+    "search_details": [
+      {
+        "name": "Joe Pyfer",
+        "queries": 4,
+        "candidate_files": 1,
+        "accepted": 0,
+        "rejections": {
+          "exact_name_pair_not_matched": 1
+        }
+      },
+      {
+        "name": "Gregory Rodrigues",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Christian Leroy Duncan",
+        "queries": 2,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Abus Magomedov",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2027-01-01T05:56:01Z",
+    "library_entries": 147,
     "newly_found": 0,
+    "cumulative_attempted": 887,
+    "cumulative_found": 147,
+    "cumulative_missing": 740,
+    "cumulative_rejected": 518,
+    "batch_number": 181,
+    "last_batch_at": "2027-01-01T05:56:01Z",
+    "last_successful_batch_at": "2027-01-01T05:56:01Z",
+    "last_rate_limited_at": "2027-01-01T05:56:01Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 141,
+        "with_image": 0,
+        "missing": 141
+      },
       "f1 drivers": {
         "total": 25,
         "with_image": 25,
@@ -6307,15 +6364,20 @@
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 44,
+        "missing": 6
       },
       "ufc": {
         "total": 206,
         "with_image": 87,
         "missing": 119
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 9,
+        "missing": 12
       },
       "boxing": {
         "total": 81,
@@ -6323,16 +6385,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2027-01-01T01:24:51Z",
-    "library_entries": 147,
-    "cumulative_found": 147,
-    "cumulative_missing": 736,
-    "cumulative_rejected": 517,
-    "batch_number": 180,
-    "last_batch_at": "2026-12-31T23:50:04Z",
-    "last_successful_batch_at": "2026-12-31T23:50:04Z",
-    "last_rate_limited_at": "2026-12-31T23:50:04Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2027-01-01T01:24:51Z"
