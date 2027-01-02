@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2027-01-02T06:21:16Z",
+  "updated_at": "2027-01-02T09:32:19Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2311,12 +2311,12 @@
     "joaquin buckley": "2027-01-02T02:29:17Z",
     "daniel rodriguez": "2026-11-12T19:47:10Z",
     "kayla harrison": "2026-11-12T19:47:10Z",
-    "joselyne edwards": "2026-12-19T05:37:36Z",
+    "joselyne edwards": "2027-01-02T09:32:19Z",
     "julianna pena": "2026-11-12T19:47:10Z",
-    "ailin perez": "2026-12-19T05:37:36Z",
+    "ailin perez": "2027-01-02T09:32:19Z",
     "norma dumont": "2026-11-13T00:39:21Z",
     "luana santos": "2026-11-13T00:39:21Z",
-    "yana santos": "2026-12-19T05:37:36Z",
+    "yana santos": "2027-01-02T09:32:19Z",
     "raquel pennington": "2026-11-13T07:41:42Z",
     "jacqueline cavalcanti": "2026-12-19T05:37:36Z",
     "karol rosa": "2026-12-20T08:38:19Z",
@@ -2576,24 +2576,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 184,
+    "batch_number": 185,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 901,
+    "cumulative_attempted": 905,
     "cumulative_found": 147,
-    "cumulative_missing": 754,
+    "cumulative_missing": 758,
     "cumulative_rejected": 518,
-    "last_batch_at": "2027-01-02T02:29:17Z",
-    "last_successful_batch_at": "2027-01-02T02:29:17Z",
-    "last_rate_limited_at": "2027-01-02T02:29:17Z",
+    "last_batch_at": "2027-01-02T09:32:19Z",
+    "last_successful_batch_at": "2027-01-02T09:32:19Z",
+    "last_rate_limited_at": "2027-01-02T09:32:19Z",
     "history": [
-      {
-        "batch": 155,
-        "at": "2026-12-25T08:44:31Z",
-        "attempted": 4,
-        "found": 0,
-        "missing": 4,
-        "rate_limited": true
-      },
       {
         "batch": 156,
         "at": "2026-12-25T16:21:22Z",
@@ -2821,6 +2813,14 @@
       {
         "batch": 184,
         "at": "2027-01-02T02:29:17Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
+      },
+      {
+        "batch": 185,
+        "at": "2027-01-02T09:32:19Z",
         "attempted": 4,
         "found": 0,
         "missing": 4,

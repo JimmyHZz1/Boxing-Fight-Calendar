@@ -5162,7 +5162,17 @@
             {
               "rank": 3,
               "name": "Julianna Peña",
-              "image_url": null
+              "image_url": "./assets/images/ufc/julianna-pena.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · MMAnytt · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Julianna Peña",
+              "image_verified_at": "2026-11-12T19:47:10Z",
+              "image_local_path": "assets/images/ufc/julianna-pena.jpg"
             },
             {
               "rank": 4,
@@ -5172,7 +5182,17 @@
             {
               "rank": 5,
               "name": "Luana Santos",
-              "image_url": null
+              "image_url": "./assets/images/ufc/luana-santos.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Luana_Santos_at_the_UFC_by_Maritza_Sanchez_01.jpg",
+              "image_credit": "Wikimedia Commons · Maritza Sanchez · CC BY 3.0",
+              "image_license": "CC BY 3.0",
+              "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Luana Santos",
+              "image_verified_at": "2026-11-13T00:39:21Z",
+              "image_local_path": "assets/images/ufc/luana-santos.jpg"
             },
             {
               "rank": 6,
@@ -5192,7 +5212,17 @@
             {
               "rank": 9,
               "name": "Raquel Pennington",
-              "image_url": null
+              "image_url": "./assets/images/ufc/raquel-pennington.jpg",
+              "image_page_url": "https://commons.wikimedia.org/wiki/File:Raquel_Pennington_MCCS_Twentynine_Palms_presents_an_action-packed_MMA_Fight_Night_Live_at_The_Combat_Center_(5)_(cropped).jpg",
+              "image_credit": "Wikimedia Commons · Lance Cpl. Enge You · Public domain",
+              "image_license": "Public domain",
+              "image_license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+              "image_source": "Wikimedia Commons",
+              "image_source_class": "licensed-third-party",
+              "image_match_score": 1.0,
+              "image_match_method": "category:Category:Raquel Pennington",
+              "image_verified_at": "2026-11-13T07:41:42Z",
+              "image_local_path": "assets/images/ufc/raquel-pennington.jpg"
             },
             {
               "rank": 10,
@@ -6340,13 +6370,65 @@
   },
   "provider": "Jolpica F1, Darts API, UFCalendar and Open Boxing",
   "image_diagnostics": {
-    "attempted": 901,
-    "found": 178,
-    "missing": 403,
-    "rejected": 518,
-    "by_sport": {},
+    "attempted": 4,
+    "found": 186,
+    "missing": 354,
+    "rejected": 0,
+    "by_sport": {
+      "ufc": {
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rejected": 0
+      }
+    },
+    "search_details": [
+      {
+        "name": "Joselyne Edwards",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Ailin Perez",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Yana Santos",
+        "queries": 3,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      },
+      {
+        "name": "Bia Mesquita",
+        "queries": 1,
+        "candidate_files": 0,
+        "accepted": 0,
+        "rejections": {}
+      }
+    ],
+    "checked_at": "2027-01-02T09:32:19Z",
+    "library_entries": 147,
     "newly_found": 0,
+    "cumulative_attempted": 905,
+    "cumulative_found": 147,
+    "cumulative_missing": 758,
+    "cumulative_rejected": 518,
+    "batch_number": 185,
+    "last_batch_at": "2027-01-02T09:32:19Z",
+    "last_successful_batch_at": "2027-01-02T09:32:19Z",
+    "last_rate_limited_at": "2027-01-02T09:32:19Z",
     "coverage": {
+      "boxing fight card fighters": {
+        "total": 146,
+        "with_image": 0,
+        "missing": 146
+      },
       "f1 drivers": {
         "total": 25,
         "with_image": 25,
@@ -6357,15 +6439,20 @@
         "with_image": 11,
         "missing": 0
       },
-      "darts": {
-        "total": 258,
-        "with_image": 50,
-        "missing": 208
+      "darts top 50": {
+        "total": 50,
+        "with_image": 44,
+        "missing": 6
       },
       "ufc": {
         "total": 206,
-        "with_image": 92,
-        "missing": 114
+        "with_image": 95,
+        "missing": 111
+      },
+      "speedway GP riders": {
+        "total": 21,
+        "with_image": 11,
+        "missing": 10
       },
       "boxing": {
         "total": 81,
@@ -6373,16 +6460,6 @@
         "missing": 81
       }
     },
-    "checked_at": "2027-01-02T06:21:16Z",
-    "library_entries": 147,
-    "cumulative_found": 147,
-    "cumulative_missing": 754,
-    "cumulative_rejected": 518,
-    "batch_number": 184,
-    "last_batch_at": "2027-01-02T02:29:17Z",
-    "last_successful_batch_at": "2027-01-02T02:29:17Z",
-    "last_rate_limited_at": "2027-01-02T02:29:17Z",
-    "enrichment_status": "paused after rate limit",
     "rate_limited": true
   },
   "last_updated": "2027-01-02T06:21:16Z"
