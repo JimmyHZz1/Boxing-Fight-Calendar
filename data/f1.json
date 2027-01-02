@@ -4473,5 +4473,5 @@
   "notice": "F1 data provided by the community-maintained Jolpica F1 API.",
   "last_updated": "2026-12-31T16:26:29Z",
   "sync_warning": "Jolpica F1 returned an empty or incomplete race schedule; keeping the last published snapshot.",
-  "sync_attempted_at": "2027-01-01T22:16:12Z"
+  "sync_attempted_at": "2027-01-02T06:21:16Z"
 }

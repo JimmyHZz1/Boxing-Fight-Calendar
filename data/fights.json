@@ -1,7 +1,7 @@
 {
   "provider": "Boxerbook confirmed cards + Boxing Data additional bouts",
-  "last_updated": "2027-01-01T22:16:12Z",
-  "provider_as_of": "2027-01-01T22:16:11Z",
+  "last_updated": "2027-01-02T06:21:16Z",
+  "provider_as_of": "2027-01-02T06:21:15Z",
   "attribution": "Confirmed cards from Boxerbook; additional scheduled bouts from Boxing Data API.",
   "count_events": 21,
   "count_bouts": 75,
@@ -1098,7 +1098,7 @@
           "fighter1_nationality": "JP",
           "fighter2_nationality": "US",
           "record1": "8-2-0",
-          "record2": "20-2-1",
+          "record2": "19-2-1",
           "date": "2027-01-11",
           "start_time_utc": null,
           "start_datetime_utc": null,
