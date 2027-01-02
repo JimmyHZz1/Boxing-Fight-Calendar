@@ -2113,7 +2113,7 @@
       "image_local_path": "assets/images/boxing-fighters/jordan-thompson.jpg"
     }
   },
-  "updated_at": "2027-01-01T22:16:12Z",
+  "updated_at": "2027-01-02T02:29:17Z",
   "attempted": {
     "abisai torres diaz": "2026-11-08T12:34:52Z",
     "adam azim": "2026-11-08T12:34:52Z",
@@ -2306,9 +2306,9 @@
     "leon edwards": "2026-11-12T03:12:25Z",
     "mike malott": "2026-12-19T00:18:48Z",
     "kamaru usman": "2026-11-12T11:37:10Z",
-    "uros medic": "2026-12-19T00:18:48Z",
-    "yaroslav amosov": "2026-12-19T00:18:48Z",
-    "joaquin buckley": "2026-12-19T00:18:48Z",
+    "uros medic": "2027-01-02T02:29:17Z",
+    "yaroslav amosov": "2027-01-02T02:29:17Z",
+    "joaquin buckley": "2027-01-02T02:29:17Z",
     "daniel rodriguez": "2026-11-12T19:47:10Z",
     "kayla harrison": "2026-11-12T19:47:10Z",
     "joselyne edwards": "2026-12-19T05:37:36Z",
@@ -2576,24 +2576,16 @@
     }
   },
   "enrichment": {
-    "batch_number": 183,
+    "batch_number": 184,
     "baseline_at": "2026-11-09T12:15:00Z",
-    "cumulative_attempted": 897,
+    "cumulative_attempted": 901,
     "cumulative_found": 147,
-    "cumulative_missing": 750,
+    "cumulative_missing": 754,
     "cumulative_rejected": 518,
-    "last_batch_at": "2027-01-01T21:37:44Z",
-    "last_successful_batch_at": "2027-01-01T21:37:44Z",
-    "last_rate_limited_at": "2027-01-01T14:46:17Z",
+    "last_batch_at": "2027-01-02T02:29:17Z",
+    "last_successful_batch_at": "2027-01-02T02:29:17Z",
+    "last_rate_limited_at": "2027-01-02T02:29:17Z",
     "history": [
-      {
-        "batch": 154,
-        "at": "2026-12-25T01:36:38Z",
-        "attempted": 5,
-        "found": 0,
-        "missing": 5,
-        "rate_limited": false
-      },
       {
         "batch": 155,
         "at": "2026-12-25T08:44:31Z",
@@ -2825,8 +2817,16 @@
         "found": 0,
         "missing": 5,
         "rate_limited": false
+      },
+      {
+        "batch": 184,
+        "at": "2027-01-02T02:29:17Z",
+        "attempted": 4,
+        "found": 0,
+        "missing": 4,
+        "rate_limited": true
       }
     ],
-    "last_batch_rate_limited": false
+    "last_batch_rate_limited": true
   }
 }
